@@ -1,0 +1,355 @@
+[
+  {
+    "source": "pubmed",
+    "pmid": "43107572",
+    "doi": "10.1007/s11030-026-11770-5",
+    "pmcid": "",
+    "title": "AIRepurposer: an integrated multi-layer framework for AI-assisted drug repurposing.",
+    "authors": "Mahjoub G, Mahjoub R, Khamessi O et al.",
+    "journal": "Mol Divers",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "Drug repurposing offers a cost and time-efficient strategy for expanding the therapeutic landscape, yet conventional single-paradigm tools often suffer from evidence-layer biases and limited interpretability. To overcome these challenges, we introduce AIRepurposer, an end-to-end, multi-layer computational framework that integrates quantitative structure-activity relationship (QSAR) machine learning, molecular docking, protein-protein interaction network analysis, and automated literature mining into a cohesive consensus-ranking system with flexible stepwise execution. We evaluated AIRepurposer across four disease-relevant targets: epidermal growth factor receptor (EGFR) in non-small cell lung cancer, Janus kinase 3 (JAK3) in rheumatoid arthritis, dipeptidyl peptidase - 4 in type 2 diabetes mellitus, and HIV-1 protease in HIV infection. In our primary EGFR case study, the integrated ensemble model achieved an R2 of 0.683 on a scaffold-based held-out test set, successfully prioritizing Lapatinib as the top-ranked candidate (consensus score = 0.868). Across secondary targets, AIRepurposer recovered established target-relevant therapeutics, including Upadacitinib for JAK3, while multiple established HIV-1 protease inhibitors were retained among the top-ranked candidates. Crucially, AIRepurposer's multi-layered architecture provides a transparent modular framework that captures target-dependent differences in network scoring, docking pose reproduction, and QSAR applicability-domain coverage. By harmonizing complementary computational streams into a unified prioritization pipeline, AIRepurposer provides an extensible platform for data-driven drug-repurposing candidate prioritization and subsequent experimental investigation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107572/",
+    "searches": [
+      "egfr-nsclc",
+      "lung-key-evidence",
+      "lung-repurposed"
+    ],
+    "keys": [
+      "pmid:43107572",
+      "doi:10.1007/s11030-026-11770-5"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43107001",
+    "doi": "10.1177/11795549261504626",
+    "pmcid": "PMC13815438",
+    "title": "Erlotinib Plus Ramucirumab Therapy After Osimertinib Treatment: A Multicenter Observational Study.",
+    "authors": "Hamai K, Kato Y, Chikamori K et al.",
+    "journal": "Clin Med Insights Oncol",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Although osimertinib is widely used and is the most recommended drug worldwide for epidermal growth factor receptor (EGFR)-mutated lung cancer, treatment strategies post-osimertinib failure remain unclear. A previous report showed that if administered to patients previously treated with EGFR-tyrosine kinase inhibitors (TKIs), erlotinib or gefitinib plus bevacizumab resulted in an objective response rate (ORR) of 13%, disease control rate (DCR) of 88%, median progression-free survival (PFS) of 4.1 months, and median overall survival (OS) of 13.5 months. However, the efficacy of erlotinib plus ramucirumab therapy in patients previously treated with EGFR-TKIs has not been reported.\nMETHODS: This retrospective study was designed to exploratorily evaluate the efficacy and safety of erlotinib plus ramucirumab therapy after osimertinib treatment in clinical practice. Forty-three patients with EGFR-mutated lung cancer were enrolled from 14 centers. The primary endpoint was PFS of erlotinib plus ramucirumab therapy. The secondary endpoints were time to treatment failure (TTF), OS, ORR, DCR, and safety of erlotinib plus ramucirumab therapy.\nRESULTS: The median PFS for erlotinib plus ramucirumab therapy was 7.1 months, median TTF 4.8 months, median OS 14.4 months, ORR 31.7%, and DCR 87.8%. In the group in which osimertinib was discontinued because of disease progression, the median PFS was 3.8 months and one-year PFS rate was 19.0%. In the group in which osimertinib was discontinued owing to adverse events, the median PFS was 11.1 months and one-year PFS rate was 48.3%, and treatment was continued without serious adverse events.\nCONCLUSIONS: Erlotinib plus ramucirumab therapy may be a promising treatment option for patients with EGFR-mutated lung cancer who received initial treatment with osimertinib, especially in cases in which osimertinib was discontinued owing to adverse events.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107001/",
+    "searches": [
+      "egfr-nsclc"
+    ],
+    "keys": [
+      "pmid:43107001",
+      "doi:10.1177/11795549261504626"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43106948",
+    "doi": "10.1016/j.jtocrr.2026.101082",
+    "pmcid": "PMC13815360",
+    "title": "Radiological Surveillance Strategies After Curative Resection of Lung Cancer: A Systematic Review and Meta-Analysis.",
+    "authors": "Fuentes-Martín Á, Martínez-Hernández NJ, López Castro R et al.",
+    "journal": "JTO Clin Res Rep",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "abstract": "Postoperative radiological surveillance after curative-intent resection of lung cancer aims to detect recurrences and second primary lung cancers at a treatable stage. Nevertheless, the optimal surveillance strategy remains uncertain owing to limited high-quality evidence. We evaluated whether intensive radiological surveillance improves overall survival (OS) compared with less intensive strategies. We systematically searched MEDLINE, Scopus, and The Cochrane Library (January 2000-December 2025) for comparative studies evaluating postoperative surveillance strategies after lung cancer resection. The primary outcome was OS. Random-effects meta-analyses were performed for surveillance frequency and imaging modality comparisons. Risk of bias was assessed with the Cochrane Risk of Bias 2.0 tool and the Newcastle-Ottawa Scale; certainty of evidence was rated using the Grading of Recommendations Assessment, Development and Evaluation (GRADE) approach. The protocol was registered in the International Prospective Register of Systematic Reviews (CRD420251272449). Fourteen studies (four randomized controlled trials and 10 observational cohorts) were included. For surveillance frequency (four studies; n = 14,992), the pooled hazard ratio (HR) was 1.07 (95% CI: 1.00-1.14; I2 = 0%), indicating no OS benefit from high-frequency surveillance. For imaging modality (two studies; n = 20,181), the pooled HR was 1.01 (95% CI: 0.93-1.10; I2 = 14%), indicating no OS difference between computed tomography-based and non-computed tomography-based strategies. A sensitivity analysis restricted to stage I disease confirmed these findings (HR = 1.07; 95% CI: 0.96-1.20). Certainty, assessed using GRADE, was very low for frequency and low for modality comparisons. Intensification of postoperative radiological surveillance was not associated with improved OS in resected NSCLC. These findings support a transition toward risk-stratified, personalized surveillance strategies rather than uniform intensive protocols. Protocol Registration: PROSPERO: CRD420251272449.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106948/",
+    "searches": [
+      "lung-key-evidence"
+    ],
+    "keys": [
+      "pmid:43106948",
+      "doi:10.1016/j.jtocrr.2026.101082"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43106340",
+    "doi": "10.1007/s11030-026-11766-1",
+    "pmcid": "",
+    "title": "Integrated multi‑omics, interpretable machine learning, network toxicology, and molecular docking reveal potential mechanisms underlying tobacco-specific nitrosamines‑associated lung adenocarcinoma.",
+    "authors": "Li C",
+    "journal": "Mol Divers",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "Lung adenocarcinoma (LUAD) exhibits early invasion and metastasis, resulting in unsatisfactory clinical prognosis and treatment outcomes. Tobacco-specific nitrosamines (TSNAs), major carcinogens derived from tobacco, are pivotal drivers of smoking-associated LUAD tumorigenesis, with representative components including N‑nitrosonornicotine (NNN), 4‑(N‑nitrosomethylamino)‑1‑(3‑pyridyl)‑1‑butanone (NNK), N‑nitrosoanatabine (NAT), and N‑nitrosoanabasine (NAB). However, the precise toxicological targets and mechanistic basis of TSNAs in LUAD pathogenesis remain poorly characterized. In this study, LUAD-related targets were systematically screened from the Comparative Toxicogenomics Database (CTD), GeneCards, and OMIM databases, while TSNA-related targets were systematically screened via ChEMBL, SwissTargetPrediction and PharmMapper platforms. Overlapping genes were further analyzed through protein-protein interaction (PPI) analysis and molecular docking. A total of 127 algorithm combinations combined with SHapley Additive exPlanations (SHAP) analysis were applied to screen key carcinogenic genes. By integrating multi-omics data and ten clustering algorithms, we identified stable LUAD molecular subtypes and ultimately constructed a consensus TSNA-related signature (CTSNARS) based on three machine learning frameworks. In total, 787 TSNA-related LUAD targets were identified, which were mainly enriched in the PI3K-Akt, HIF-1 and chemical carcinogenesis signaling pathways. Eight core genes were screened, among which JUN possessed the optimal diagnostic efficacy. On this basis, we built TSNA-related toxic classifiers alongside the newly‑developed CTSNARS prognostic signature, which supplies reliable analytical resources for clinical risk stratification and personalized therapeutic decision‑making among LUAD patients. In addition, we have observed that, with the exception of Axitinib and BMS-754807, the high CTSNARS patients were sensitive to most chemotherapeutic drugs. Collectively, this study reveals a putative computationally inferred association between TSNA exposure signatures and the malignant progression of LUAD. These findings provide a preliminary computational theoretical reference for exploring the environmental prevention and precise clinical management of smoking-associated LUAD.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106340/",
+    "searches": [
+      "lung-key-evidence"
+    ],
+    "keys": [
+      "pmid:43106340",
+      "doi:10.1007/s11030-026-11766-1"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43107473",
+    "doi": "10.1002/dta.70199",
+    "pmcid": "",
+    "title": "Typical Antemortem and Postmortem Blood Concentrations of Nicotine in Context With Fatal Intravenous Injection of E-Liquid.",
+    "authors": "Ketola RA",
+    "journal": "Drug Test Anal",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "Nicotine concentrations in postmortem and antemortem samples analyzed in our laboratory from 2005 to 2026 were reviewed. The nicotine concentration of antemortem whole blood and postmortem femoral venous blood samples from medicolegal autopsies was measured with gas chromatography-mass spectrometry (GC-MS). The review contained data from all cases including all causes of death (N = 2886). Median nicotine levels across all sample types were approximately 0.16 mg/L, far above typical smoker baselines but rarely associated with fatality. Nicotine-cased fatalities were common due to subsequent illnesses such as lung cancer, but acute nicotine overdoses by ingestion or injecting were rare. Concentrations exceeding 1 mg/L in the postmortem blood samples were not common and typically not linked to nicotine-related deaths as acute poisoning. To contextualize the typical concentrations, a case of fatal intravenous nicotine intoxication is presented. A 29-year-old woman who injected intravenously approximately 10 mL of e-liquid while also ingesting diazepam and alcohol. Antemortem blood analysis of this fatal case showed a nicotine concentration of 1.8 mg/L, a level consistent with reported fatal ranges, particularly given the rapid rise associated with intravenous administration. Although benzodiazepine concentrations were within therapeutic limits and no ethanol was detected, the estimated injected nicotine dose (100-200 mg) was sufficient to cause acute respiratory paralysis and cardiovascular collapse. This case demonstrates that intravenous exposure, rather than absolute concentration alone, can precipitate fatal nicotine toxicity.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107473/",
+    "searches": [
+      "lung-nonpharm"
+    ],
+    "keys": [
+      "pmid:43107473",
+      "doi:10.1002/dta.70199"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43106882",
+    "doi": "10.1016/j.omton.2026.201378",
+    "pmcid": "PMC13815189",
+    "title": "Novel TCR-T cells targeting WT137-45 demonstrating anti-cancer reactivity.",
+    "authors": "Gore S, Gloss B, Sutrave G et al.",
+    "journal": "Mol Ther Oncol",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "T cell receptor (TCR) therapy is a rapidly evolving immunotherapeutic modality for targeting of intracellular antigens. Wilms tumor 1 (WT1) antigen is highly expressed and linked to poor clinical outcomes in several cancers, including acute myeloid leukemia and ovarian cancer, serving as an ideal candidate for TCR therapies. We have identified four previously unreported TCRs against the immunogenic epitope HLA-A∗02:01/WT137-45, and generated TCR T-cells with several original molecular features. We have included C-terminal leucine zippers which promoted correct TCR pairing without compromising reactivity and the need for endogenous TCR deletion. A modified dual-function tEGFR-based tool for in vitro expansion has also been included in the TCR-T cells. The leading TCR-T cell candidate (VLD1) demonstrated epitope- and HLA-specific functional response against peptide-pulsed and endogenously WT1-expressing target cell lines, with comparable response to a previously published benchmark TCR targeting the same epitope. The newly developed TCR-T cells show promise for further validation as a therapeutic for WT1-expressing cancers. The molecular tools described in this study for TCR T cell generation, adapted for non-viral transposon vectors, will enable rapid and cost-effective in vitro testing of newly identified TCR sequences.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106882/",
+    "searches": [
+      "car-t-solid"
+    ],
+    "keys": [
+      "pmid:43106882",
+      "doi:10.1016/j.omton.2026.201378"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43106619",
+    "doi": "10.1038/s41416-026-03648-y",
+    "pmcid": "",
+    "title": "Co-mutations in ctDNA impact clinical outcomes in Danish EML4-ALK-positive NSCLC patients.",
+    "authors": "Ulhøi MP, Sonderbek ER, Maansson CT et al.",
+    "journal": "Br J Cancer",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Outcomes for patients with EML4-ALK-positive non-small cell lung cancer (NSCLC) remain variable despite first-line (1 L) ALK tyrosine kinase inhibitor (TKI) therapy. We investigated whether co-mutations detected in circulating tumor DNA (ctDNA) are associated with clinical outcomes.\nMETHODS: Seventy-two patients with EML4-ALK-positive NSCLC receiving 1 L ALK TKI therapy (alectinib, n = 42; brigatinib, n = 30) underwent targeted next-generation sequencing of baseline and on-treatment ctDNA to evaluate EML4-ALK status and co-mutations.\nRESULTS: Baseline TP53 mutations (TP53mt) were identified in 22.5% (16/71) of patients and were associated with a shorter time to treatment discontinuation (TTD)(6.21 vs. 37.98 months, p = 0.0035) and overall survival (OS)(12.25 months vs. not estimated (NE), p = 0.00016) than TP53-wildtype (TP53wt) patients. Among TP53mt patients, those treated with brigatinib had shorter TTD (4.96 vs. 16.17 months, p = 0.11) and OS (5.42 vs. 37.37 months, p = 0.21) compared to alectinib. TP53mt detected after treatment initiation also predicted worse TTD (7.13 vs. 35.81 months, p = 0.0087) and OS (10.05 months vs NE, p = 0.0059) compared to TP53wt patients.\nCONCLUSIONS: The presence of TP53mt in ctDNA, observed both at baseline and after treatment initiation, is associated with poorer outcomes in EML4-ALK-positive NSCLC, particularly for patients treated with brigatinib. TP53 may function as a prognostic biomarker within this context.\nCLINICAL TRIAL REGISTRATION: Not applicable. A cohort study of patients with EML4-ALK-positive NSCLC treated with alectinib or brigatinib as first-line therapy. NGS analysis of ctDNA from blood samples was performed to investigate if co-mutations were associated with clinical outcomes. The TP53mt was correlated with poorer clinical outcomes, particularly among patients receiving brigatinib therapy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106619/",
+    "searches": [
+      "nsclc-drivers",
+      "lung-ctdna-mrd",
+      "lung-nordic"
+    ],
+    "keys": [
+      "pmid:43106619",
+      "doi:10.1038/s41416-026-03648-y"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43106353",
+    "doi": "10.1007/s10147-026-03259-w",
+    "pmcid": "",
+    "title": "Deciphering somatic mutational processes and transcriptomic signatures reveals determinants of response or resistance to immune checkpoint blockade in NSCLC.",
+    "authors": "Zhang W, Li X, Lyu J et al.",
+    "journal": "Int J Clin Oncol",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Immune checkpoint blockade (ICB) therapy for non-small cell lung cancer (NSCLC) has demonstrated durable efficacy. However, ICB therapy remains insensitive to most patients. This study intends to explore novel molecular biomarkers for the ICB efficacy in NSCLC from both genomic mutational process and transcriptomic perspectives.\nMETHODS: A total of 418 NSCLC patients with data on somatic mutations, copy number variations (CNVs), gene expression, as well as clinical response to ICB therapy were included in this study. Genomic analysis of immunotherapy involved extraction of mutational process signatures, identification of significantly mutated genes (SMGs) and CNVs. Transcriptomic analysis included screening of differentially expressed genes (DEGs) and significantly enriched pathways, and identification of molecular subtypes.\nRESULTS: A total of seven mutational process signatures were extracted in this study. Among them, smoking-related SBS4 (characterized by C > A mutations) was observed to associate with response to ICB therapy, while SBS6 (featured by C > T mutations) related to DNA repair deficiency was associated with treatment resistance. In addition to the well-known SMGs in NSCLC, this study identified that mutations in ANK2 and OVCH1 were linked with favorable ICB prognosis and response. In the CNV analysis, 15q, 4p16.3, and ROS1 variations were proven to be indicators related to the ICB efficacy. One NSCLC molecular subtype based on the expression profile of response-related genes showed better immunotherapeutic efficacy and immunogenicity.\nCONCLUSION: This study identified potential determinants of therapeutic efficacy, providing a basis for the conduct of subsequent clinical trials and the update of treatment strategies.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106353/",
+    "searches": [
+      "nsclc-drivers"
+    ],
+    "keys": [
+      "pmid:43106353",
+      "doi:10.1007/s10147-026-03259-w"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43107141",
+    "doi": "10.1016/j.jtocrr.2026.101074",
+    "pmcid": "PMC13815681",
+    "title": "EGFR-Mutated Transformed SCLC: A Protean Conundrum.",
+    "authors": "Yap D, Arulananda S",
+    "journal": "JTO Clin Res Rep",
+    "year": "2026",
+    "pub_types": [
+      "Editorial"
+    ],
+    "abstract": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107141/",
+    "searches": [
+      "sclc"
+    ],
+    "keys": [
+      "pmid:43107141",
+      "doi:10.1016/j.jtocrr.2026.101074"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43106304",
+    "doi": "10.1007/s00259-026-08307-1",
+    "pmcid": "",
+    "title": "Postoperative adjuvant immunotherapy after neoadjuvant chemoimmunotherapy in resectable NSCLC: Exploratory analysis of pathological response combined with ctDNA or PET/CT.",
+    "authors": "Xu J, Zhao J, Wang K et al.",
+    "journal": "Eur J Nucl Med Mol Imaging",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "PURPOSE: The incremental value of postoperative adjuvant immunotherapy (AIT) after neoadjuvant chemoimmunotherapy (NCIT) and surgery in resectable non-small cell lung cancer (NSCLC) remains uncertain. We evaluated AIT-survival associations and treatment-effect heterogeneity using pathological, molecular, and metabolic response markers.\nMETHODS: We included 107 patients with resectable stage IIA-IIIB NSCLC treated with NCIT followed by surgery. Paired PET/CT data were available for 80 patients, paired circulating tumour DNA (ctDNA) samples for 52, and both modalities for 25. Disease-free survival (DFS) and overall survival (OS) were calculated from surgery. AIT was modelled as a time-dependent exposure, with landmark analyses as sensitivity analyses. Treatment-by-biomarker interactions were examined, and two exploratory dual-marker analyses combined pathological response with either preoperative ctDNA status or PET/CT metabolic response.\nRESULTS: Forty-nine patients received postoperative AIT and 58 did not. AIT was not significantly associated with DFS (adjusted HR, 0.63; 95% CI, 0.31-1.29; P = 0.207) or OS (adjusted HR, 0.51; 95% CI, 0.21-1.23; P = 0.132). Exploratory analyses suggested more favourable AIT-survival associations in patients with non-MPR, preoperative ctDNA positivity, and limited PET/CT metabolic response. Dual-marker classifications identified high-risk subgroups with numerically lower AIT-associated HRs than corresponding low-risk groups. The pathological-response/PET classification showed suggestive treatment-by-risk interaction signals, particularly for DFS (BH-adjusted P = 0.065), whereas the pathological-response/ctDNA interaction was not estimable because of sparse events.\nCONCLUSION: Exploratory dual-marker analyses combining pathological response with either preoperative ctDNA status or PET/CT metabolic response suggested potential differences in AIT-survival associations, warranting further prospective validation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106304/",
+    "searches": [
+      "nsclc-immunotherapy",
+      "lung-ctdna-mrd"
+    ],
+    "keys": [
+      "pmid:43106304",
+      "doi:10.1007/s00259-026-08307-1"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43106954",
+    "doi": "10.1016/j.chpulm.2026.100290",
+    "pmcid": "PMC13815362",
+    "title": "Implications for Emphysema in Lung Cancer Screening Results: Screening in a High-Burden COPD Population.",
+    "authors": "Tanni SE, Núñez ER",
+    "journal": "CHEST Pulm",
+    "year": "2026",
+    "pub_types": [
+      "Editorial",
+      "Comment"
+    ],
+    "abstract": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106954/",
+    "searches": [
+      "lung-screening"
+    ],
+    "keys": [
+      "pmid:43106954",
+      "doi:10.1016/j.chpulm.2026.100290"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43106883",
+    "doi": "10.1016/j.jlb.2026.100670",
+    "pmcid": "PMC13814928",
+    "title": "Molecular testing of solid tumors using liquid biopsy: a position paper of Italian Scientific Societies.",
+    "authors": "Gristina V, Del Re M, Normanno N et al.",
+    "journal": "J Liq Biopsy",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "abstract": "Liquid biopsy (LBx) has rapidly emerged as a fundamental tool in precision oncology, enabling the minimally invasive molecular characterization of solid tumors through the analysis of circulating tumor-derived analytes, particularly circulating tumor DNA (ctDNA). Over the past decade, ctDNA testing has progressively entered routine clinical practice, providing clinically actionable information for treatment selection, resistance monitoring, and longitudinal disease assessment across multiple tumor types. Nevertheless, the widespread implementation of LBx requires harmonization of pre-analytical, analytical, and post-analytical procedures to ensure reliable and clinically meaningful results. This position paper, developed through a multidisciplinary collaboration among the Italian Scientific Societies AIOM, SIAPEC-IAP, SIBioC, SIC, and SIF, provides updated recommendations for the execution, interpretation, and clinical integration of ctDNA-based molecular testing in oncology. The document reviews the biological principles, advantages, and limitations of LBx, with particular attention to technical and clinical challenges such as low ctDNA shedding, clonal hematopoiesis of indeterminate potential (CHIP), germline variant interpretation, and assay sensitivity. Specific recommendations are provided for sample collection, processing, storage, cfDNA extraction, and the adoption of analytical platforms including digital PCR and next-generation sequencing. The paper also summarizes current and emerging clinical applications of LBx across major solid tumors, including non-small cell lung cancer, colorectal cancer, breast cancer, biliary tract cancer, prostate cancer, and bladder cancer. Established indications include the identification of actionable genomic alterations for targeted therapies and resistance mechanisms, whereas emerging applications involve minimal residual disease detection and dynamic molecular monitoring. Overall, this position paper aims to support the standardized implementation of LBx in clinical practice, promote multidisciplinary interpretation of molecular data, and facilitate the integration of ctDNA testing into evidence-based precision oncology pathways.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106883/",
+    "searches": [
+      "lung-ctdna-mrd"
+    ],
+    "keys": [
+      "pmid:43106883",
+      "doi:10.1016/j.jlb.2026.100670"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43107340",
+    "doi": "10.1016/j.ijpt.2026.101973",
+    "pmcid": "PMC13815712",
+    "title": "Isodose-Prescribed Proton Pencil Beam Scanning Stereotactic Body Radiotherapy for Central Lung Tumors: Comparison With Volumetric Modulated Arc Therapy.",
+    "authors": "Tominaga Y, Endo H, Kato T et al.",
+    "journal": "Int J Part Ther",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "PURPOSE: To evaluate the feasibility of proton pencil beam scanning (PBS) stereotactic body radiotherapy (SBRT) using an isodose prescription for centrally located lung cancers by comparing dose distribution and robustness with volumetric modulated arc therapy (VMAT).\nMETHODS: Ten patients with centrally located early-stage or oligometastatic lung tumors were retrospectively selected. Treatment plans prescribed 60 Gy(RBE) in 8 fractions and were normalized to the 80% isodose line relative to the maximum dose. Multi-field optimization (MFO) and single-field optimization (SFO) PBS plans were generated and compared with VMAT plans. Target coverage, organ-at-risk (OAR) doses, and robustness under ±5 mm setup and ±3.5% range uncertainties were evaluated.\nRESULTS: MFO achieved significantly higher gross tumor volume (GTV) D98% than both SFO and VMAT (P < .05). Compared with VMAT, both PBS techniques significantly reduced low-dose lung exposure (V5 Gy-V15 Gy, P < .05), whereas VMAT showed lower middle- to high-dose lung volumes (V25 Gy-V60 Gy, P < .05). Mean doses to all evaluated OARs were significantly lower with both PBS techniques than with VMAT (P < .05). Under worst-case robustness conditions, MFO demonstrated the smallest GTV D98% error, whereas VMAT showed the largest error. However, for several OARs, PBS plans exhibited larger dose increases under perturbed conditions than VMAT, with statistically significant differences observed for some structures (P < .05).\nCONCLUSIONS: PBS-based SBRT using an isodose prescription provided superior target coverage and reduced OAR doses compared with VMAT for centrally located lung tumors. Although additional assessment of OAR robustness remains necessary, PBS appears to be a promising treatment strategy for risk-adapted central lung SBRT.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107340/",
+    "searches": [
+      "lung-local-therapy"
+    ],
+    "keys": [
+      "pmid:43107340",
+      "doi:10.1016/j.ijpt.2026.101973"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43107021",
+    "doi": "10.1016/j.rmcr.2026.102547",
+    "pmcid": "PMC13815503",
+    "title": "Concordant λ light-chain findings suggest an association between nodular pulmonary AL amyloidosis and pulmonary mucosa-associated lymphoid tissue lymphoma.",
+    "authors": "Ozeki K, Fujikawa R, Tachibana M et al.",
+    "journal": "Respir Med Case Rep",
+    "year": "2026",
+    "pub_types": [
+      "Case Reports",
+      "Journal Article"
+    ],
+    "abstract": "Primary pulmonary mucosa-associated lymphoid tissue (MALT) lymphoma is uncommon and rarely associated with nodular pulmonary amyloidosis. Both entities can mimic lung cancer on imaging. A 76-year-old Japanese man was referred for evaluation of an enlarging pulmonary nodule. Chest computed tomography (CT) showed a 22-mm solid nodule in the left lower lobe that had enlarged over 3 years. A ground-glass nodule was also observed in the left lingular segment, and a part-solid nodule was observed in the right upper lobe. No hilar or mediastinal lymphadenopathy was observed. Bronchoscopic biopsy or wedge resection of the left lower lobe nodule was considered difficult because of its location. For suspected multiple primary lung cancers, the patient underwent left lower lobectomy with lymph node dissection and wedge resection of the lingular lesion. Histopathology of the left lower lobe lesion revealed amyloid light-chain (AL)-type nodular pulmonary amyloidosis with predominant λ light-chain deposition. A lymphoid infiltrate adjacent to the amyloid deposits was also identified, showing CD20 positivity and λ light-chain restriction, consistent with MALT lymphoma. The lingular lesion showed CD20-positive lymphoid infiltration with lymphoepithelial lesions and λ light-chain restriction, consistent with pulmonary MALT lymphoma. Congo red staining of the lingular lesion was negative. We initiated rituximab monotherapy, with no recurrence at 12 months. Pulmonary MALT lymphoma associated with nodular AL amyloidosis can mimic lung cancer on imaging, making preoperative differentiation difficult. Surgical resection enabled definitive histopathological diagnosis and immunohistochemical evaluation. Concordant λ light-chain findings suggest a possible pathological relationship between MALT lymphoma and amyloid deposition.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107021/",
+    "searches": [
+      "lung-local-therapy"
+    ],
+    "keys": [
+      "pmid:43107021",
+      "doi:10.1016/j.rmcr.2026.102547"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43106683",
+    "doi": "10.1002/anie.1183209",
+    "pmcid": "",
+    "title": "Carbon Radical Cascades Enable Iron-Independent Ferroptosis for Overcoming Tumor Adaptive Resistance.",
+    "authors": "Ying L, Lu Y, Chen C et al.",
+    "journal": "Angew Chem Int Ed Engl",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "Ferroptosis is a promising strategy for targeting refractory tumors, yet its conventional iron-dependent lipid peroxidation mechanism limits its efficacy in iron-deficient tumors. Here, we propose a radical messenger strategy that establishes an iron-independent ferroptosis mediated by carbon radical-initiated lipid peroxidation. We demonstrate that sublethal heat stress induced by radiofrequency ablation (RFA) depletes intracellular iron in non-small cell lung cancer (NSCLC) cells by upregulating HSPB1. We develop a thermal-responsive nanoplatform (M-AI-A), composed of mesoporous organosilica nanoparticles co-loaded with 2,2'-azobis[2-(2-imidazolin-2-yl) propane] dihydrochloride (AIPH) and arachidonic acid (AA). Upon mild hyperthermia (≥ 43°C), M-AI-A generates alkyl radicals that initiate spatially confined addition reactions and H-abstraction reactions to form lipid-peroxidated AA, effectively inducing ferroptosis even under iron-deficient conditions. Mechanistically, carbon radicals activate the p53/SAT1 axis, amplifying lipid peroxidation and cell death in resistant tumor cells. In tumor-bearing mice, M-AI-A combined with RFA achieved complete NSCLC tumor eradication without recurrence for at least 21 days and prolonged median survival to 50 days. This work establishes carbon radical-triggered, iron-independent ferroptosis as a new therapeutic paradigm and introduces a chemically programmable radical reaction strategy to regulate intracellular biochemical processes and cellular behaviors, providing new design principles for functional nanomedicines.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106683/",
+    "searches": [
+      "lung-local-therapy"
+    ],
+    "keys": [
+      "pmid:43106683",
+      "doi:10.1002/anie.1183209"
+    ]
+  },
+  {
+    "source": "web",
+    "url": "https://www.ema.europa.eu/ga/node/289111",
+    "doi": "",
+    "title": "CHMP positive opinion: Aumseqa (aumolertinib) for NSCLC",
+    "summary": "Positive opinion 12 November 2026 recommending marketing authorisation; applicant SFL Pharmaceuticals Deutschland GmbH (page mapping per search summary, unverified).",
+    "published": "2026-11-12",
+    "searches": [
+      "approvals-access"
+    ],
+    "keys": [
+      "url:https://www.ema.europa.eu/ga/node/289111"
+    ]
+  }
+]

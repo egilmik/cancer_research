@@ -1,0 +1,66 @@
+{
+ "pmid:43107572": {
+  "relevance": "low",
+  "reason": "In-silico AI drug-repurposing framework (EGFR docking/QSAR); no clinical data."
+ },
+ "pmid:43107001": {
+  "relevance": "medium",
+  "reason": "Retrospective n=43 multicentre series of erlotinib+ramucirumab after osimertinib: median PFS 7.1 mo, ORR 31.7%; exploratory, uncontrolled."
+ },
+ "pmid:43106948": {
+  "relevance": "medium",
+  "reason": "Meta-analysis (14 studies, 4 RCTs) finds no OS benefit of intensive post-resection radiological surveillance (HR 1.07, 1.00-1.14)."
+ },
+ "pmid:43106340": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43107473": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43106882": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43106619": {
+  "relevance": "medium",
+  "reason": "Danish n=72 ALK+ NSCLC ctDNA cohort: baseline TP53 mutation linked to shorter TTD and OS; small, retrospective."
+ },
+ "pmid:43106353": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43107141": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43106304": {
+  "relevance": "medium",
+  "reason": "Retrospective n=107 exploratory analysis of adjuvant immunotherapy after neoadjuvant chemoimmunotherapy; no significant DFS/OS association (OS aHR 0.51, 0.21-1.23)."
+ },
+ "pmid:43106954": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43106883": {
+  "relevance": "medium",
+  "reason": "Italian multi-society position paper on ctDNA/liquid biopsy testing recommendations across solid tumours."
+ },
+ "pmid:43107340": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43107021": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43106683": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "url:https://www.ema.europa.eu/ga/node/289111": {
+  "relevance": "high",
+  "reason": "CHMP positive opinion (12 Nov 2026) for aumolertinib (Aumseqa) in NSCLC; indication wording and pivotal trial not given in the item, so not rated practice-changing."
+ }
+}
