@@ -1,0 +1,82 @@
+{
+ "pmid:43139049": {
+  "relevance": "high",
+  "reason": "Lancet commentary on post-osimertinib standard of care in EGFR-mutated NSCLC; no abstract available, commentary rather than primary data."
+ },
+ "pmid:43139048": {
+  "relevance": "high",
+  "reason": "Phase 3 SYNSTAR01 (n=399): EGFR ADC SYS6010 vs platinum-pemetrexed after EGFR-TKI, IRC PFS HR 0.36 at interim; China-only, immature, no OS, no approval, so not rated practice-changing."
+ },
+ "pmid:43139028": {
+  "relevance": "medium",
+  "reason": "Preclinical/translational study of keratin 17+ drug-tolerant persisters in EGFR-TKI resistance."
+ },
+ "pmid:43139027": {
+  "relevance": "high",
+  "reason": "Cancer Cell: snRNA-seq of 83 EGFR-mutant samples defines MAPK-reactivation vs lineage-plasticity resistance modes and an MRD bottleneck; translational, not clinical."
+ },
+ "pmid:43139026": {
+  "relevance": "medium",
+  "reason": "Commentary on MAPK output and lineage plasticity in EGFR-targeted therapy."
+ },
+ "pmid:43138923": {
+  "relevance": "medium",
+  "reason": "Guardant360 cfDNA analysis (n=2369) of reciprocal ALK/ROS1/RET fusions; hypothesis-generating, no treatment-outcome link."
+ },
+ "pmid:43139330": {
+  "relevance": "high",
+  "reason": "Meta-analysis of 108 studies/16,873 patients: pooled ADC ILD incidence 6% (NSCLC 8%; T-DXd 11%, TROP2 ADCs 2%); relevant to ADC use post-EGFR-TKI."
+ },
+ "pmid:43139114": {
+  "relevance": "low",
+  "reason": "Educational guide to foundational thoracic surgery evidence."
+ },
+ "pmid:43138974": {
+  "relevance": "medium",
+  "reason": "Translational analysis (n=82) of Platin-DRP signature in SPLENDOUR; small, exploratory."
+ },
+ "pmid:43138759": {
+  "relevance": "medium",
+  "reason": "Systematic review of 4 retrospective studies on consecutive vs non-consecutive SBRT; no significant difference after study adjustment."
+ },
+ "pmid:43140176": {
+  "relevance": "low",
+  "reason": "Framework for target selection across immune-cold cancers; conceptual."
+ },
+ "pmid:43138827": {
+  "relevance": "low",
+  "reason": "Immuno-epigenetic T-cell landscape in prostate cancer; not lung."
+ },
+ "doi:10.64898/2026.12.01.769934": {
+  "relevance": "low",
+  "reason": "Pan-cancer single-cell atlas preprint; not lung-specific."
+ },
+ "pmid:43139971": {
+  "relevance": "medium",
+  "reason": "Retrospective n=45 lorlatinib TDM study: higher exposure with more grade >=3 AEs (not significant), dose reduction kept disease control."
+ },
+ "pmid:43139946": {
+  "relevance": "low",
+  "reason": "Two-patient sotorasib CNS pharmacokinetic study."
+ },
+ "pmid:43138758": {
+  "relevance": "low",
+  "reason": "Citizen-science radon measurement project in Poland."
+ },
+ "pmid:43139138": {
+  "relevance": "medium",
+  "reason": "Multimodal deep-learning model for post-SBRT recurrence; development study."
+ },
+ "pmid:43139482": {
+  "relevance": "medium",
+  "reason": "Nomogram for grade >=2 radiation pneumonitis; prediction model."
+ },
+ "pmid:43140033": {
+  "relevance": "low",
+  "reason": "Environmental toxicology of mineral fibers and arsenic in Nevada."
+ },
+ "url:https://www.ajmc.com/guidelines/nsclc-guideline-updates-2026": {
+  "relevance": "high",
+  "reason": "Trade-press report (27 Oct 2026) that zidesamtinib was added to NCCN guidelines for pretreated ROS1+ NSCLC; version and recommendation details unverified."
+ }
+}
