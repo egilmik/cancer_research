@@ -1,0 +1,134 @@
+{
+ "pmid:43180965": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43180424": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43179793": {
+  "relevance": "high",
+  "reason": "Phase II SAVANNAH PRO analysis (n=80) of osimertinib+savolitinib after osimertinib progression with MET overexpression/amplification: clinically meaningful symptom improvement, though single-arm."
+ },
+ "pmid:43178077": {
+  "relevance": "medium",
+  "reason": "US real-world Flatiron cohort (n=19,378): biomarker testing in resected stage IB-IIIA NSCLC rising but NGS only 45.2% by 2024."
+ },
+ "pmid:43178181": {
+  "relevance": "medium",
+  "reason": "Meta-analysis of 19 RCTs (8,683 pts): TROP2 IHC does not reliably predict ADC benefit (OS RHR 0.86, 0.65-1.13); inconclusive."
+ },
+ "pmid:43180809": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43178994": {
+  "relevance": "medium",
+  "reason": "Systematic review: heart dose and cardiotoxicity after thoracic RT; very low certainty, median follow-up 2.3 y; lung HR/Gy 1.05 (1.00-1.10)."
+ },
+ "pmid:43178187": {
+  "relevance": "high",
+  "reason": "Network meta-analysis of 34 RCTs (18,065 pts) comparing ICI pneumonitis risk; indirect, differences vary by regimen (grade 3-5 absolute 0.45-4.13%)."
+ },
+ "pmid:43178472": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43178880": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43178804": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43178342": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "doi:10.64898/2026.12.10.26370125": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "doi:10.64898/2026.12.07.772109": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "doi:10.64898/2026.12.10.773013": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43178391": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43178357": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43180161": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43180683": {
+  "relevance": "medium",
+  "reason": "Preclinical/retrospective tumor-naive cfDNA MRD assay; NSCLC cohort included but mixed solid tumors, no prospective validation."
+ },
+ "pmid:43179999": {
+  "relevance": "high",
+  "reason": "Phase I PUMA (n=30): MR-guided online adaptive RT with isotoxic escalation in LA-NSCLC feasible (96.7% completion; grade>=3 toxicity 13.3%); no efficacy data."
+ },
+ "pmid:43179886": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43179792": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43178744": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43178507": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "pmid:43178318": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "doi:10.64898/2026.12.12.26370016": {
+  "relevance": "low",
+  "reason": ""
+ },
+ "url:https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026": {
+  "relevance": "high",
+  "reason": "CHMP Dec 2026 meeting highlights: positive opinion for taletrectinib (Talemqi) in ROS1+ NSCLC per secondary summary; EC decision pending, so rated high not practice-changing."
+ },
+ "url:https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026": {
+  "relevance": "medium",
+  "reason": "CHMP Nov 2026 highlights: positive opinions reported for aumolertinib and sintilimab in NSCLC (secondary summary)."
+ },
+ "url:https://profiles.foxchase.org/en/publications/nonsmall-cell-lung-cancer-version-42026": {
+  "relevance": "medium",
+  "reason": "NCCN NSCLC v4.2026 listing; specific changes not in the item."
+ },
+ "url:https://www.helsedirektoratet.no/retningslinjer/lungekreft-mesoteliom-og-thymom-handlingsprogram": {
+  "relevance": "high",
+  "reason": "Norwegian handlingsprogram lung cancer: 2026 revisions incl. Oct 2026 allowing amivantamab+lazertinib first-line EGFR+ (per search summary); relevant for Norwegian practice but details not in item."
+ },
+ "url:https://www.targetedonc.com/view/esmo-2026-presidential-symposium-i-late-breaking-recap": {
+  "relevance": "medium",
+  "reason": "ESMO 2026 presidential symposium recap; trade-press summary, trial details not in item."
+ },
+ "url:https://lungsummit.org/articles/wclc26-day-3-monday-round-up": {
+  "relevance": "high",
+  "reason": "WCLC 2026 day-3 roundup: ADAURA 8-yr OS 79% vs 64% (HR 0.52), PAPILLON final OS HR 0.87 NS, DESTINY-Lung04; secondary coverage only, so not rated practice-changing."
+ },
+ "url:https://www.targetedonc.com/view/2026-asco-plenary-delivers-practice-changing-progress": {
+  "relevance": "medium",
+  "reason": "ASCO 2026 plenary recap: LIBRETTO-432 adjuvant selpercatinib and HARMONi-6 ivonescimab OS; secondary coverage."
+ }
+}
