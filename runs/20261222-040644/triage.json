@@ -1,0 +1,134 @@
+{
+ "pmid:43222645": {
+  "relevance": "high",
+  "reason": "Randomised phase 2 (n=90): osimertinib continued with platinum-pemetrexed after extracranial progression improved PFS (HR 0.49) and CNS control, with more grade ≥3 toxicity and no OS difference so far."
+ },
+ "pmid:43221994": {
+  "relevance": "low",
+  "reason": "Narrative review of ADCs in NSCLC without new data."
+ },
+ "pmid:43220107": {
+  "relevance": "low",
+  "reason": "Crystallography of osimertinib solvates, no clinical content."
+ },
+ "pmid:43217860": {
+  "relevance": "medium",
+  "reason": "Network meta-analysis of five phase 3 RCTs (n=1,663): amivantamab-chemotherapy ranked highest for PFS; brain-metastasis signal for zipalertinib-chemotherapy is exploratory and indirect."
+ },
+ "nct:NCT08004490": {
+  "relevance": "medium",
+  "reason": "New single-arm phase 2 registration (n=18, investigator-sponsored) of intestinal low-dose radiotherapy, chemotherapy and PD-1/CTLA-4 blockade in ICI-resistant NSCLC; too small to do more than generate a signal."
+ },
+ "pmid:43221995": {
+  "relevance": "medium",
+  "reason": "Meta-analysis of four RCTs (n=1,397) of ICI with chemoradiotherapy in LS-SCLC: no pooled OS gain (HR 0.95, 0.75-1.21); only ADRIATIC durvalumab consolidation showed an OS benefit."
+ },
+ "pmid:43219675": {
+  "relevance": "low",
+  "reason": "Case report."
+ },
+ "pmid:43219469": {
+  "relevance": "low",
+  "reason": "Single-centre retrospective diagnostic study; little difference between methods in lung cancer (100% vs 92.9%, p=0.06)."
+ },
+ "pmid:43218742": {
+  "relevance": "medium",
+  "reason": "Small RCT (n=52) of wearable-monitored prehabilitation after neoadjuvant therapy: better 6-minute walk distance, no difference in complications or length of stay; retrospectively registered."
+ },
+ "pmid:43218836": {
+  "relevance": "low",
+  "reason": "FAERS comparison by approval pathway; reporting patterns only, no incidence or causal estimates, and not a non-drug intervention."
+ },
+ "pmid:43218700": {
+  "relevance": "medium",
+  "reason": "Propensity-matched cohort (4,655 pairs) of high-risk lobectomy patients: 90-day pulmonary morbidity 13.8% with either approach; retrospective database study."
+ },
+ "pmid:43218558": {
+  "relevance": "low",
+  "reason": "Early preclinical natural-product PD-L1 inhibitor study, not a non-drug intervention."
+ },
+ "pmid:43222442": {
+  "relevance": "low",
+  "reason": "In vitro only and haematological target."
+ },
+ "pmid:43221509": {
+  "relevance": "low",
+  "reason": "Narrative review of base and prime editing in CAR-T cells."
+ },
+ "nct:NCT08004776": {
+  "relevance": "low",
+  "reason": "Melanoma checkpoint-inhibitor trial, no engineered cell therapy; outside scope."
+ },
+ "doi:10.64898/2026.12.18.26370668": {
+  "relevance": "medium",
+  "reason": "Preprint: virtual spatial transcriptomics from H&E; exploratory link between predicted TIM-3 heterogeneity and PFS on first-line pembrolizumab in 121 NSCLC patients (HR 1.77, p=0.042)."
+ },
+ "doi:10.64898/2026.12.18.26370911": {
+  "relevance": "low",
+  "reason": "Preprint on CSF liquid biopsy for CNS tumours; not lung cancer specific."
+ },
+ "doi:10.64898/2026.12.14.773839": {
+  "relevance": "low",
+  "reason": "Preprint on Merkel cell carcinoma, not lung cancer."
+ },
+ "doi:10.64898/2026.12.18.775341": {
+  "relevance": "low",
+  "reason": "Preprint, lipid profiling in five patients, no significant findings after adjustment."
+ },
+ "pmid:43219786": {
+  "relevance": "medium",
+  "reason": "Artesunate plus trametinib inhibited tumour growth in a syngeneic KRAS G12C mouse model; single preclinical model of a repurposed drug, no clinical data."
+ },
+ "pmid:43219352": {
+  "relevance": "low",
+  "reason": "False hit: SCLC here means space-charge-limited conduction."
+ },
+ "pmid:43218496": {
+  "relevance": "low",
+  "reason": "Narrative review of biomarkers in IPF and lung cancer."
+ },
+ "pmid:43217825": {
+  "relevance": "low",
+  "reason": "Narrative imaging review."
+ },
+ "pmid:43222102": {
+  "relevance": "low",
+  "reason": "Dual-energy CT model for invasiveness without external validation or treatment outcomes."
+ },
+ "pmid:43219283": {
+  "relevance": "low",
+  "reason": "Single-centre retrospective series (n=72)."
+ },
+ "pmid:43219370": {
+  "relevance": "low",
+  "reason": "Narrative review."
+ },
+ "doi:10.64898/2026.12.14.773948": {
+  "relevance": "low",
+  "reason": "Preprint on CAR-T manufacturing vectors with haematological targets."
+ },
+ "doi:10.64898/2026.12.14.774046": {
+  "relevance": "medium",
+  "reason": "Preprint: CD99-directed CAR-T with partial CD99 knockdown cleared diffuse midline glioma models in vivo; preclinical only."
+ },
+ "url:https://www.mdlinx.com/article/nccn-guideline-preview-5-upcoming-changes-every-oncologist-should-know/1o3Fa7gQpG0MsTZzRUQ0lD": {
+  "relevance": "low",
+  "reason": "March 2026 news preview, superseded by published NCCN versions."
+ },
+ "url:https://trial.medpath.com/news/esmo-2026-guidelines-reshape-targeted-treatment-sequencing-in-oncogene-addicted-nsclc": {
+  "relevance": "medium",
+  "reason": "Secondary coverage of ESMO living guideline v1.4, already recorded from another site; page not accessible and not verified against the guideline."
+ },
+ "url:https://oncodaily.com/lung-oncology/esmo-2026-lung-oncology": {
+  "relevance": "medium",
+  "reason": "Conference roundup from ESMO 2026; judged from the search snippet only, which gives no effect sizes."
+ },
+ "url:https://www.curetoday.com/view/top-5-takeaways-from-asco-2026-that-patients-should-know": {
+  "relevance": "low",
+  "reason": "Patient-oriented roundup of a June 2026 meeting."
+ },
+ "url:https://finance.yahoo.com/sectors/healthcare/articles/asco26-bispecific-antibody-ret-fusion-004430767.html": {
+  "relevance": "medium",
+  "reason": "News coverage of ASCO 2026 lung data; judged from the search snippet only, which gives no effect sizes."
+ }
+}
