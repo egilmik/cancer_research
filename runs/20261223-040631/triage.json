@@ -1,0 +1,194 @@
+{
+ "pmid:43226846": {
+  "relevance": "low",
+  "reason": "Single case report."
+ },
+ "pmid:43225116": {
+  "relevance": "medium",
+  "reason": "Retrospective multicentre cohort (n=707): starting adjuvant EGFR-TKI alone more than 48 days after surgery was associated with shorter DFS (adjusted RMST difference -6.44 months); the cutoff is data-derived and unvalidated."
+ },
+ "pmid:43224455": {
+  "relevance": "low",
+  "reason": "Hospital-based case-control risk study with no treatment angle."
+ },
+ "pmid:43224367": {
+  "relevance": "medium",
+  "reason": "Single-arm phase 2 (n=28) of micellar paclitaxel, platinum and sintilimab in non-squamous NSCLC: ORR 78.6%, median PFS 18.2 months; one fatal immune-related pneumonitis."
+ },
+ "pmid:43224295": {
+  "relevance": "low",
+  "reason": "Single-centre retrospective LDH prognostic study (n=223)."
+ },
+ "pmid:43223976": {
+  "relevance": "high",
+  "reason": "Prospective cohort (n=132) of a tumour-informed MRD assay with recurrence outcomes: landmark ctDNA positivity HR 17.14, with a very wide CI."
+ },
+ "pmid:43223349": {
+  "relevance": "high",
+  "reason": "Phase 1/1b cohort (n=49) with OS at 31.3 months' median follow-up for first-line amivantamab-lazertinib in atypical EGFR mutations: median OS 41.0 months; single-arm."
+ },
+ "pmid:43222865": {
+  "relevance": "high",
+  "reason": "Single-arm phase 2 (n=42) of first-line firmonertinib plus icotinib in EGFR-mutant NSCLC: median PFS 21.9 months; OS immature."
+ },
+ "pmid:43225970": {
+  "relevance": "medium",
+  "reason": "Clinical pharmacology review of telisotuzumab vedotin supporting the approved 1.9 mg/kg every-2-weeks dose; strong CYP3A4 inhibitors raise modelled MMAE exposure by 43%."
+ },
+ "pmid:43227027": {
+  "relevance": "low",
+  "reason": "Narrative review of surgical de-escalation, no new data."
+ },
+ "pmid:43226818": {
+  "relevance": "medium",
+  "reason": "Single-arm phase 2 (n=30) of hypofractionated radiotherapy then atezolizumab in relapsed SCLC: modest activity (atezolizumab ORR 16.7%, median PFS 2.5 months); immune correlates are exploratory."
+ },
+ "pmid:43225859": {
+  "relevance": "low",
+  "reason": "Meta-analysis of four small retrospective studies."
+ },
+ "pmid:43225729": {
+  "relevance": "low",
+  "reason": "Small heterogeneous review across chronic respiratory diseases, high risk of bias."
+ },
+ "pmid:43224240": {
+  "relevance": "low",
+  "reason": "Nodule prevalence in breast cancer patients, not lung cancer treatment."
+ },
+ "pmid:43223368": {
+  "relevance": "medium",
+  "reason": "Single-arm phase 2 (n=35) of durvalumab concurrent with chemoradiotherapy in stage III NSCLC: grade ≥3 imAEs 14.3%, grade ≥3 pneumonitis 17.1%, median PFS 14.4 months; no comparator."
+ },
+ "pmid:43222866": {
+  "relevance": "medium",
+  "reason": "Systematic review of 26 studies of microbiome exposures with ICIs: antibiotics associated with worse OS in five NSCLC cohorts (HR 1.38, 1.14-1.67); observational, so confounding by indication is possible."
+ },
+ "pmid:43223350": {
+  "relevance": "medium",
+  "reason": "Exploratory paired imaging study (n=25) of a same-day DLL3 nanobody PET tracer in SCLC: uptake tracked tissue DLL3 (ρ=0.92, 17 patients) and 2 of 15 extensive-stage patients were reclassified as limited-stage."
+ },
+ "pmid:43226836": {
+  "relevance": "medium",
+  "reason": "Single-site UK pan-cancer ICI cohort (n=4,329): season of ICI start not associated with OS; vitamin D deficiency was (aHR 2.38, among 1,206 tested), with likely confounding."
+ },
+ "pmid:43226449": {
+  "relevance": "low",
+  "reason": "Genetic risk association study."
+ },
+ "pmid:43225511": {
+  "relevance": "low",
+  "reason": "Diet and lung cancer risk in people without cancer; associations vanished with finer smoking adjustment."
+ },
+ "pmid:43225119": {
+  "relevance": "low",
+  "reason": "Narrative review."
+ },
+ "pmid:43226838": {
+  "relevance": "low",
+  "reason": "Narrative review."
+ },
+ "pmid:43224634": {
+  "relevance": "low",
+  "reason": "In vitro aptamer chemistry."
+ },
+ "pmid:43227042": {
+  "relevance": "low",
+  "reason": "Review of a stromal target, CAR-T only in passing."
+ },
+ "pmid:43226825": {
+  "relevance": "low",
+  "reason": "Work in cell lines and patient-derived tumoroids only, no in vivo data."
+ },
+ "pmid:43226257": {
+  "relevance": "medium",
+  "reason": "Preclinical: AI-optimised PD-L1 and EGFR CAR-T cells had better tumour selectivity and in vivo activity in mice; no clinical data."
+ },
+ "pmid:43223762": {
+  "relevance": "low",
+  "reason": "Narrative review."
+ },
+ "doi:10.64898/2026.12.21.26371144": {
+  "relevance": "low",
+  "reason": "Preprint, radiomics model in 132 patients without external validation."
+ },
+ "pmid:43223913": {
+  "relevance": "medium",
+  "reason": "Preclinical: KEAP1-mutant tumours depend on pyruvate carboxylase under KRAS G12C inhibition, and its ablation restored sensitivity in STK11/KEAP1 co-mutant models."
+ },
+ "pmid:43226729": {
+  "relevance": "low",
+  "reason": "In vitro electrophysiology."
+ },
+ "pmid:43226728": {
+  "relevance": "low",
+  "reason": "Short commentary."
+ },
+ "pmid:43225548": {
+  "relevance": "low",
+  "reason": "Single-centre retrospective series of 12 patients."
+ },
+ "pmid:43225495": {
+  "relevance": "low",
+  "reason": "Prognostic signature without reported validation; abstract truncated."
+ },
+ "pmid:43225300": {
+  "relevance": "medium",
+  "reason": "Retrospective cohort (n=201) of durvalumab vs atezolizumab with chemotherapy in ES-SCLC: no significant difference in PFS or OS (OS HR 0.70, 0.48-1.02)."
+ },
+ "pmid:43225278": {
+  "relevance": "low",
+  "reason": "Expression study without treatment consequence."
+ },
+ "nct:NCT08007012": {
+  "relevance": "medium",
+  "reason": "New registration (n=22, City of Hope, phase not applicable) of SBRT added to maintenance immunotherapy in oligoprogressive SCLC; very small."
+ },
+ "nct:NCT08008195": {
+  "relevance": "medium",
+  "reason": "New phase 2 registration (n=20, Hunan Cancer Hospital) of tislelizumab-chemotherapy then stereotactic radiotherapy for ≤10 asymptomatic SCLC brain metastases; very small."
+ },
+ "pmid:43226817": {
+  "relevance": "low",
+  "reason": "Early preclinical adjuvant work in a mouse model."
+ },
+ "pmid:43225152": {
+  "relevance": "medium",
+  "reason": "Preclinical: B7-H4×4-1BB bispecific ABL103 showed target-dependent T-cell activation and added activity with anti-PD-1 and a taxane in vivo; no clinical data."
+ },
+ "pmid:43225719": {
+  "relevance": "low",
+  "reason": "Editorial."
+ },
+ "pmid:43223974": {
+  "relevance": "medium",
+  "reason": "Taiwan registry analysis 2011-2020: 50.7% of new lung cancers were in never-smokers, with incidence rising in both sexes (AAPC 2.1 in men, 4.5 in women); descriptive."
+ },
+ "pmid:43224917": {
+  "relevance": "low",
+  "reason": "Small retrospective surgical cohort (n=159)."
+ },
+ "pmid:43226254": {
+  "relevance": "low",
+  "reason": "In vitro compound screening."
+ },
+ "pmid:43225053": {
+  "relevance": "low",
+  "reason": "Narrative review of mesothelioma aetiology."
+ },
+ "pmid:43223999": {
+  "relevance": "low",
+  "reason": "Single-cell study with ex vivo work only, no in vivo treatment data."
+ },
+ "pmid:43223854": {
+  "relevance": "low",
+  "reason": "Single case report."
+ },
+ "url:https://www.labiotech.eu/trends-news/wclc-2026": {
+  "relevance": "medium",
+  "reason": "News coverage of WCLC 2026; judged from search results only, page not opened."
+ },
+ "url:https://ascopost.com/articles/2026/10-october/lung-cancer-specialist-apar-kishor-ganti-md-shares-his-insights": {
+  "relevance": "low",
+  "reason": "Expert commentary, judged from the search result only."
+ }
+}
