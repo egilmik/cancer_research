@@ -1,0 +1,130 @@
+{
+ "pmid:43233234": {
+  "relevance": "medium",
+  "reason": "Markov cost-effectiveness model (China) of second-line sacituzumab tirumotecan vs platinum doublet in EGFR-mutant NSCLC, built on OptiTROP-Lung04 survival: CNY 418,592 per QALY, above the CNY 298,995 threshold; modelled over 5 years, China-specific prices."
+ },
+ "pmid:43231584": {
+  "relevance": "medium",
+  "reason": "Preclinical: an IL-10/PD-L1 loop drives regulatory B cells in TKI-resistant EGFR-mutant lung cancer, and targeting PD-L1 plus PLK2 overcame resistance in models; no clinical data."
+ },
+ "pmid:43231423": {
+  "relevance": "low",
+  "reason": "Case series of four patients with amivantamab-induced digital fissures."
+ },
+ "pmid:43231093": {
+  "relevance": "low",
+  "reason": "Docking, synthesis and in vitro testing only."
+ },
+ "pmid:43231506": {
+  "relevance": "low",
+  "reason": "Validation of an AI tutor for medical students with synthetic data; not lung cancer research."
+ },
+ "pmid:43230737": {
+  "relevance": "low",
+  "reason": "Cachexia prevalence review for orphan-disease status; no intervention or outcome data."
+ },
+ "pmid:43230585": {
+  "relevance": "low",
+  "reason": "Survey of lung cancer workforce and infrastructure in 89 Australian and New Zealand institutions; no patient outcomes."
+ },
+ "pmid:43230117": {
+  "relevance": "low",
+  "reason": "Expression of concern about a silica exposure review; no abstract."
+ },
+ "pmid:43228352": {
+  "relevance": "low",
+  "reason": "Narrative review of COPD comorbidities."
+ },
+ "pmid:43231252": {
+  "relevance": "low",
+  "reason": "Enrolment-procedure analysis from a smoking cessation trial in a screening population; no cessation outcomes."
+ },
+ "pmid:43233067": {
+  "relevance": "medium",
+  "reason": "Preclinical: BRAF V600E tumours deplete proline and impair CD8+ T cells; CAR-T cells co-expressing the proline transporter SLC6A20 had better antitumour activity and prolonged survival in mouse solid tumour models."
+ },
+ "pmid:43231305": {
+  "relevance": "low",
+  "reason": "Narrative review of CAR-T delivery in solid tumours."
+ },
+ "pmid:43230263": {
+  "relevance": "medium",
+  "reason": "Descriptive analysis of 123 CAR-cell trials registered with China's NMPA: 68.3% in haematological malignancies, with solid tumour trials covering 11 antigens; no efficacy data."
+ },
+ "pmid:43228033": {
+  "relevance": "low",
+  "reason": "Narrative review of CLDN18.2 in gastrointestinal cancers; the satri-cel trial it cites is already recorded in this repo."
+ },
+ "doi:10.64898/2026.12.21.26370687": {
+  "relevance": "medium",
+  "reason": "Preprint, not peer reviewed: tumour-informed WGS MRD assay using 2 ng cfDNA; 93% sensitivity (51/55 plasma samples) at ~95% specificity, but 54% for lung at 0.001% tumour fraction in vitro; no outcome data."
+ },
+ "pmid:43229029": {
+  "relevance": "low",
+  "reason": "Single-centre retrospective radiomics study (n=200); no added discrimination over clinical and volume-based models."
+ },
+ "pmid:43227473": {
+  "relevance": "low",
+  "reason": "Breast cancer cohort; off topic."
+ },
+ "pmid:43228043": {
+  "relevance": "low",
+  "reason": "Cervical neuroendocrine carcinoma; off topic."
+ },
+ "pmid:43227694": {
+  "relevance": "low",
+  "reason": "Diffuse large B-cell lymphoma; off topic."
+ },
+ "pmid:43231899": {
+  "relevance": "low",
+  "reason": "Imaging feasibility study in 10 patients."
+ },
+ "pmid:43231835": {
+  "relevance": "low",
+  "reason": "Technical nodule-classification paper without clinical validation."
+ },
+ "pmid:43230649": {
+  "relevance": "medium",
+  "reason": "News item, no abstract: asbestos-exposed lung cancer screening in Friuli Venezia Giulia, from the SINTESI project to regional legislation; a regional screening policy item, rated from the title only."
+ },
+ "pmid:43230650": {
+  "relevance": "low",
+  "reason": "Asbestos-exposure epidemiology with no treatment angle."
+ },
+ "pmid:43230424": {
+  "relevance": "low",
+  "reason": "Expression of concern about asbestos threshold modelling; no abstract."
+ },
+ "pmid:43230170": {
+  "relevance": "low",
+  "reason": "Ocular myasthenia gravis cohort; thymoma only as a covariate."
+ },
+ "pmid:43228452": {
+  "relevance": "low",
+  "reason": "Commentary on reporting numbers at risk in single-arm trial abstracts, using a thymic carcinoma trial as the example."
+ },
+ "pmid:43227630": {
+  "relevance": "low",
+  "reason": "Preclinical thymic ageing study; off topic."
+ },
+ "pmid:43227607": {
+  "relevance": "medium",
+  "reason": "Retrospective cohort (n=174) in pleural mesothelioma: higher baseline CYFRA 21-1 was associated with worse survival (HR 1.34 per doubling, 95% CI 1.19-1.51) and did not modify the effect of first-line regimen; needs independent validation."
+ },
+ "doi:10.64898/2026.12.17.774920": {
+  "relevance": "low",
+  "reason": "Preprint on lamprey immune receptors; off topic."
+ },
+ "doi:10.64898/2026.12.21.775747": {
+  "relevance": "low",
+  "reason": "Preprint, not peer reviewed: in vitro-only comparison of a VHH-based B7-H3 CAR-T with an scFv benchmark in paediatric brain tumour lines."
+ },
+ "url:https://develop.fhi.no/globalassets/publikasjoner-og-rapporter/inspire/inspire_lungekreft_evaluering-av-pilotprosjekt.pdf": {
+  "relevance": "low",
+  "reason": "2021 evaluation of a Norwegian Cancer Registry data-collection pilot; old, and the PDF was not opened."
+ },
+ "url:https://lifesciencedaily.news/esmo-2026-five-results": {
+  "relevance": "medium",
+  "reason": "News coverage of ESMO 2026; the page could not be opened, so it is rated from its title and contributes no findings."
+ }
+}
