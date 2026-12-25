@@ -1,0 +1,1496 @@
+[
+  {
+    "source": "pubmed",
+    "pmid": "43239951",
+    "doi": "10.4103/lungindia.lungindia_135_26",
+    "pmcid": "",
+    "title": "Integrated Transcriptomic and epigenetic analysis in lung adenocarcinoma.",
+    "authors": "Arora B, Arora S, Ish P et al.",
+    "journal": "Lung India",
+    "year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Lung adenocarcinoma (LUAD) exhibits molecular heterogeneity that influences therapeutic response and disease progression. Although tumor stage remains the primary prognostic factor, integrated multiomics characterization may reveal biologically distinct subtypes with therapeutic implications.\nMETHODS: We integrated RNA expression and DNA methylation data from The Cancer Genome Atlas (TCGA)-LUAD ( n = 508) using unsupervised clustering, identifying four molecular subtypes. Dimensionality-reduced features capturing 27.2% and 39.9% of variance from expression and methylation data, respectively, were jointly clustered using k-means; the optimal number of clusters ( k = 4) was selected through composite biological scoring.\nRESULTS: All evaluated pathways showed significant differences across subtypes (Kruskal-Wallis: EGFR signaling P = 0.0002, p53 pathway P = 0.0254, cell cycle P < 0.0001, EMT P < 0.0001), and immune microenvironment analysis revealed heterogeneity across multiple cell populations (false discovery rate < 0.05). Multivariate Cox regression confirmed stage as the dominant prognostic factor (hazard ratio = 1.62, 95% confidence interval 1.41-1.88, P = 5.1 × 10⁻¹¹), with molecular subtypes showing context-dependent survival associations (TCGA log-rank P = 0.295). Exploratory projection to GSE72094 ( n = 398) demonstrated cross-platform subtype transfer challenges, with severe imbalance (91% assigned to single subtype) and inconsistent parameter-dependent associations ( P = 0.028-0.074), precluding validation. Alternative analytical frameworks including stage-specific clustering, proliferation-immune stratification, continuous immune scores and integrated pathway risk modeling were systematically evaluated, yielding evidence of stage dominance ( P = 0.078-0.890) across approaches.\nCONCLUSION: These findings demonstrate that integrating transcriptomic and epigenetic profiles identifies biologically distinct LUAD subtypes with differential pathway and immune features. Although stage remains the primary clinical determinant, these subtypes provide a biological framework for understanding heterogeneity and may inform predictive biomarker development for therapy pending prospective validation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239951/",
+    "searches": [
+      "egfr-nsclc"
+    ],
+    "keys": [
+      "pmid:43239951",
+      "doi:10.4103/lungindia.lungindia_135_26"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43237620",
+    "doi": "10.1093/jncics/pkag151",
+    "pmcid": "",
+    "title": "Neighborhood deprivation and survival in lung cancer: differences by EGFR mutation status.",
+    "authors": "Wong M, Cui L, Lu D et al.",
+    "journal": "JNCI Cancer Spectr",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Deprived neighborhood characteristics have been linked to poorer survival, but evidence in lung cancer remains limited. We evaluated the association between neighborhood deprivation and overall survival among lung cancer survivors using a large real-world data and explored whether association differ by EGFR status, hypothesizing that the adverse impact of neighborhood disadvantage may be greater among EGFR-positive patients in the era of molecularly guided therapies.\nMETHODS: We conducted a retrospective study of 5,509 patients diagnosed with lung cancer from a large catchment area in New York City. Neighborhood deprivation was measured using census block group-level area deprivation index (ADI) and categorized into tertiles based on the study population. The primary outcome was 10-year overall survival (OS), assessed using multivariable Cox proportional hazards models adjusted for tumor characteristics, smoking status, treatment, and diagnosis year. We evaluated effect modification by testing the interaction between ADI and EGFR status.\nRESULTS: Residence in more deprived neighborhoods (second and third ADI tertiles) was associated with higher mortality compared with the least deprived (first ADI tertile), with adjusted hazard ratios of 1.08 (95% CI: 0.96-1.22) and 1.14 (95% CI: 1.01-1.29), respectively. In a model including an interaction term, the adverse association between neighborhood deprivation and survival appeared more pronounced among EGFR-positive patients (interaction aHR = 1.41, 95% CI: 1.00-1.99; P = 0.050).\nCONCLUSIONS: Neighborhood deprivation was associated with worse overall survival in lung cancer, with a trend toward a stronger association in EGFR-positive disease, possibly reflecting disparities in access to emerging therapies and warranting further investigation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237620/",
+    "searches": [
+      "egfr-nsclc"
+    ],
+    "keys": [
+      "pmid:43237620",
+      "doi:10.1093/jncics/pkag151"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43237269",
+    "doi": "10.2174/0113862073502593261102045250",
+    "pmcid": "",
+    "title": "Mechanism of Total Flavonoids from Radix Tetrastigmatis in Alleviating EGFR-TKI-Associated Diarrhea: Integration of Network Pharmacology and 16S rRNA Sequencing.",
+    "authors": "Lin X, Yang H, Yang Z et al.",
+    "journal": "Comb Chem High Throughput Screen",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "INTRODUCTION: Diarrhea induced by Epidermal Growth Factor Receptor-Tyrosine Kinase Inhibitors (EGFR-TKIs) represents a common adverse reaction that may compromise the efficacy of targeted therapy for Non-small Cell Lung Cancer (NSCLC) and worsen patients' quality of life. Its core pathological mechanisms include intestinal epithelial injury and gut microbial dysbiosis, whereas effective targeted therapeutic strategies remain limited. This study aimed to systematically explore the integrated mechanisms of total flavonoids from Radix Tetrastigmatis (RTF), a medicinal herb used by the She ethnic minority, in the treatment of EGFR-TKI-related diarrhea.\nMETHODS: This research combined animal experiments, network pharmacology, molecular docking, and 16S rRNA gene sequencing of the V3-V4 region. An afatinib-induced diarrhea rat model was established, and therapeutic efficacy was evaluated via fecal scoring and Hematoxylin- Eosin (H&E) staining of colon tissues. Potential targets of RTF were screened by network pharmacology and further analyzed via functional enrichment analysis. Molecular docking was conducted to assess the binding affinity between the principal RTF bioactive constituents and hub targets. Moreover, 16S rRNA gene sequencing was adopted to characterize alterations in the intestinal microbiota.\nRESULTS: RTF treatment markedly decreased the diarrhea score (P < 0.05) and alleviated colonic histopathological lesions in model rats. Mechanistic investigations indicated that the core bioactive components of RTF exhibited favorable binding affinity (binding energy < -7.0 kcal/mol) with pivotal targets of the PI3K/AKT signaling cascade. In addition, RTF efficiently reversed gut microbiota dysbiosis, increased the abundance of beneficial bacteria such as Lactobacillus, and normalized the disturbed microbial community structure.\nDISCUSSION: This integrated study demonstrates that network pharmacology-derived predictions and gut microbiota alterations can be mechanistically linked to explain the multi-target efficacy of RTF against EGFR-TKI-induced diarrhea, providing a methodological framework for investigating ethnic herbal medicines against targeted therapy-related gastrointestinal toxicities Conclusion: The present study suggests that RTF may alleviate EGFR-TKI-associated diarrhea through synergistic modulation of the PI3K/AKT signaling cascade and remodeling of the gut microbiota. These findings provide a pharmacological basis for further exploration of RTF as a potential adjuvant approach for managing this adverse reaction.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237269/",
+    "searches": [
+      "egfr-nsclc"
+    ],
+    "keys": [
+      "pmid:43237269",
+      "doi:10.2174/0113862073502593261102045250"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43237184",
+    "doi": "10.2174/0113816128524949261130124516",
+    "pmcid": "",
+    "title": "Anti-Lung Cancer Theobromine Derivative: Integrated Computational and Experimental Insights Targeting the EGFR Protein.",
+    "authors": "Metwaly AM, Elkady H, Othman MA et al.",
+    "journal": "Curr Pharm Des",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "INTRODUCTION/OBJECTIVE: The development of epidermal growth factor receptor (EGFR) inhibitors with improved efficacy and safety remains a major strategy for treating EGFR-driven lung cancer. This study aimed to design, semi-synthesize, and biologically evaluate a novel theobromine-based derivative, 2-(3,7- dimethyl-2,6-dioxo-2,3,6,7-tetrahydro-1H-purin-1-yl)-N-(o-tolyl)acetamide (T-1-OTA), as a potential EGFRtargeted anticancer agent.\nMETHODS: T-1-OTA was designed and semi-synthesized, followed by density functional theory (DFT) calculations to investigate its electronic properties. Molecular docking and 100 ns molecular dynamics (MD) simulations were performed to evaluate its binding to EGFR. ADMET and toxicity profiles were predicted computationally. Biological evaluation included EGFR enzyme inhibition, cytotoxicity against A549 lung cancer and WI-38 normal fibroblast cells, fluorescence microscopy for EGFR protein expression, wound healing assay, acridine orange/ethidium bromide (AO/EB) staining, and apoptosis-related biomarker analysis.\nRESULTS: DFT calculations demonstrated favorable electronic characteristics supporting the stability and reactivity of T-1-OTA. Docking and MD simulations confirmed stable binding within the EGFR ATP-binding pocket. ADMET analysis predicted favorable pharmacokinetic behavior with low toxicity. T-1-OTA exhibited potent EGFR inhibitory activity (IC50 = 0.089 ± 0.004 μM), significantly suppressed EGFR protein expression, and showed selective cytotoxicity against A549 cells (IC50 = 6.4 ± 0.5 μM) with a high selectivity index over WI-38 fibroblasts. The compound also markedly inhibited cell migration and induced apoptosis, as evidenced by increased Bax and caspase-3 levels and decreased Bcl-2 expression.\nDISCUSSION: The combined computational and experimental findings demonstrate that T-1-OTA effectively targets EGFR while exhibiting selective anticancer activity and favorable predicted pharmacokinetic and safety profiles. These results support the potential of theobromine-derived scaffolds as promising candidates for EGFR-targeted lung cancer therapy.\nCONCLUSION: T-1-OTA represents a potent and selective EGFR inhibitor with significant anti-lung cancer activity supported by computational, biochemical, and cellular evidence. These findings identify T-1-OTA as a promising lead compound for the future development of safer and more effective therapies for EGFR-driven cancers.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237184/",
+    "searches": [
+      "egfr-nsclc"
+    ],
+    "keys": [
+      "pmid:43237184",
+      "doi:10.2174/0113816128524949261130124516"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43237133",
+    "doi": "10.1021/acssensors.6c04757",
+    "pmcid": "",
+    "title": "Target-Responsive DNA Nanonet Enables Structure-Regulated Electrochemical Signal Transduction for Circulating Tumor DNA Analysis.",
+    "authors": "Xiong Y, Kang X, Qu R et al.",
+    "journal": "ACS Sens",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "Sensitive detection of low-abundance circulating tumor DNA (ctDNA) requires efficient transduction of sequence-specific recognition into measurable signals. Here, we developed a programmable DNA nanonet-based electrochemical strategy for homogeneous detection of epidermal growth factor receptor exon 19 deletion (exon 19del). Constructed through hybridization chain reaction and streptavidin-biotin crosslinking, the nanonet integrates split G-quadruplex motifs to regulate intrinsically electroactive Pb2+. Target recognition induces structural reconfiguration and disassembly of the nanonet, altering G-quadruplex-mediated Pb2+ sequestration and thereby translating molecular recognition into a concentration-dependent electrochemical response. The assay achieved a detection limit at the aM level with high sequence specificity for exon 19del. Analysis of plasma samples from 42 lung cancer patients and 10 healthy donors enabled effective discrimination between the two groups, with an area under the curve of 0.93, while showing good agreement with quantitative real-time polymerase chain reaction and clinical evaluations. By integrating target recognition, structural reconfiguration, and reporter regulation without nucleic acid extraction or electrode modification, this strategy provides a programmable framework for homogeneous nucleic acid sensing toward minimally invasive molecular diagnostics.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237133/",
+    "searches": [
+      "egfr-nsclc",
+      "lung-ctdna-mrd"
+    ],
+    "keys": [
+      "pmid:43237133",
+      "doi:10.1021/acssensors.6c04757"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43236801",
+    "doi": "10.1002/mco2.71272",
+    "pmcid": "PMC13898674",
+    "title": "Computed Patient-Specific Signaling Signatures Guide Personalized Therapies to Overcome EGFR Resistance and Enhance Antitumor Immunity in Lung Cancer.",
+    "authors": "Shian D, Vasudevan S, Chowdhury SR et al.",
+    "journal": "MedComm (2020)",
+    "year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "Lung cancer is a leading cause of cancer-related mortality. Resistance to epidermal growth factor receptor (EGFR)-targeted therapies remains a major obstacle, complicated by tumor signaling heterogeneity and immune modulation. Mutation-based treatment selection does not capture the functional signaling state of individual tumors. This study investigated whether personalized combination therapies, guided by patient-specific signaling profiles, could overcome resistance and enhance antitumor immunity. Using an information-theoretic approach, we derived Patient-Specific Signaling Signatures (PaSSS) from proteomic data of non-small cell lung cancer (NSCLC) and small cell lung cancer (SCLC) models to predict drug combinations. In vitro and in vivo validation, including humanized mouse models, showed that PaSSS-predicted therapies suppressed tumor growth where EGFR inhibitor monotherapy or mismatched combinations failed. These treatments altered the immune landscape, increasing T cell populations with activation potential while decreasing those with inhibitory features. PaSSS revealed combination regimens not identified by mutation-based therapy matching, and, when applied to plasma proteomic data from an independent NSCLC cohort, PaSSS predicted response to immunotherapy better than baseline PD-L1 expression. These results suggest that PaSSS-guided combination therapies may overcome resistance to targeted treatments and promote antitumor immunity. This approach provides a framework for precision oncology in diverse lung cancer subtypes, which requires clinical validation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236801/",
+    "searches": [
+      "egfr-nsclc",
+      "sclc"
+    ],
+    "keys": [
+      "pmid:43236801",
+      "doi:10.1002/mco2.71272"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43235685",
+    "doi": "10.3760/cma.j.cn112152-20260331-00170",
+    "pmcid": "",
+    "title": "[Evaluation of a droplet digital PCR-based detection system for EGFR mutations in lung adenocarcinoma].",
+    "authors": "Wang LJ, Hu N, Li HY et al.",
+    "journal": "Zhonghua Zhong Liu Za Zhi",
+    "year": "2026",
+    "pub_types": [
+      "English Abstract",
+      "Journal Article"
+    ],
+    "abstract": "Objective: To validate a droplet digital PCR (ddPCR) assay for detecting epidermal growth factor receptor (EGFR) exon 19 deletion (19del), exon 20 T790M, and exon 21 L858R mutations based on an optimized probe design, and to evaluate its analytical performance, thereby providing evidence for the clinical application of a laboratory-developed test (LDT) for multi-site mutation detection. Methods: Tumor tissue samples were collected from 34 patients with lung adenocarcinoma (LUAD) at the Cancer Hospital, Chinese Academy of Medical Sciences, from June 2014 to February 2016, and DNA was extracted. Positive control, negative control, and DNA from three LUAD reference cell lines, namely LCA, NCI-H1975, and HCC827, were included. In the optimized ddPCR assay, 19del was detected using a total probe and a wild-type probe, whereas T790M and L858R were detected using mutation-specific probes. The limit of blank (LoB) and limit of detection (LoD) were calculated. Results: The LoB values of the optimized ddPCR assay for 19del, T790M, and L858R were 0.12, 0.28, and 0.31 cp/µl, respectively, and the corresponding LoD values were 0.62, 0.81, and 0.68 cp/µl, respectively. Among the 34 LUAD tissue DNA samples, 19del mutations were detected in 15 cases (44.12%), L858R mutations in 9 cases (26.47%), and T790M mutations in 1 case (2.94%). Among the 27 samples with available real-time quantitative PCR (qPCR) results, the ddPCR assay yielded results concordant with the qPCR-positive findings and additionally detected EGFR mutations in 9 qPCR-negative samples. Conclusions: The optimized ddPCR assay can be used to detect EGFR 19del, T790M, and L858R mutations and demonstrated higher sensitivity. This assay may provide experimental evidence for performance validation of ddPCR-based EGFR hotspot mutation detection and for exploring the clinical application of LDT.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235685/",
+    "searches": [
+      "egfr-nsclc"
+    ],
+    "keys": [
+      "pmid:43235685",
+      "doi:10.3760/cma.j.cn112152-20260331-00170"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43235676",
+    "doi": "10.3760/cma.j.cn112152-20260528-00252",
+    "pmcid": "",
+    "title": "[Research progress on the clinicopathological features of sarcomatoid transformation after treatment for lung adenocarcinoma].",
+    "authors": "Li XL, Hua RR",
+    "journal": "Zhonghua Zhong Liu Za Zhi",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review",
+      "English Abstract"
+    ],
+    "abstract": "Lung cancer has the highest incidence and mortality rates worldwide, and lung adenocarcinoma is its predominant subtype. Acquired resistance is a key factor limiting long-term survival in patients, and histological transformation represents a specific form of resistance. Sarcomatoid transformation refers to acquired sarcomatoid morphological changes in lung adenocarcinoma after systemic therapy, with pathological and molecular testing confirming clonal relatedness to the primary lung cancer; this phenomenon can also occur in other non-small cell lung cancer (NSCLC) subtypes. Although rare, sarcomatoid transformation is highly aggressive and has a poor prognosis. Its essence is an ecological adaptation strategy achieved by tumor cells through lineage plasticity under therapeutic pressure, rather than a simple genetic mutational event. This article systematically reviews its definition, clinical features, driver genes, pathology, molecular mechanisms, treatment, and prognosis, and summarizes the clinicopathological characteristics of 43 cases. The incidence of sarcomatoid transformation is approximately 1%-5%. It is predominantly seen in young, never-smoking patients with advanced lung adenocarcinoma harboring epidermal growth factor receptor (EGFR) mutations, with a median time to transformation of approximately 13.9 months. After transformation, tumors usually retain the original driver mutations, often accompanied by TP53 mutations, mesenchymal-epithelial transition factor (MET) amplification, and activation of the PI3K/AKT/mTOR pathway. Pathologically, it is characterized by spindle and/or giant cell morphology, decreased expression of CK and TTF-1, loss of E-cadherin, vimentin positivity, and high expression of programmed death-ligand 1 (PD-L1). At the molecular level, TP53 inactivation, MET activation, and epithelial-mesenchymal transition (EMT)-related signaling pathways synergistically drive the conversion of adenocarcinoma to a sarcomatoid carcinoma phenotype, without mandatory co-deletion of TP53 and RB1. From an eco-evolutionary perspective, targeted therapy eliminates sensitive clones and vacates ecological niches for drug-resistant subclones; EMT represents active niche switching by cancer cells. Prior targeted therapy is usually ineffective; platinum-based chemotherapy remains the mainstay, while immune checkpoint inhibitors combined with chemotherapy have shown potential benefit. The prognosis is extremely poor, with a median overall survival after transformation of approximately 4.0 months. Dynamic re-biopsy is indispensable, and future studies should focus on dynamic EMT monitoring, intervention strategies, and multi-targeted combination therapy. Based summarizing the above information, we aim to improve clinical understanding of sarcomatoid transformation after treatment for lung adenocarcinoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235676/",
+    "searches": [
+      "egfr-nsclc",
+      "nsclc-resistance-nextgen",
+      "nsclc-drivers",
+      "lung-screening"
+    ],
+    "keys": [
+      "pmid:43235676",
+      "doi:10.3760/cma.j.cn112152-20260528-00252"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43234777",
+    "doi": "10.1097/JCMA.0000000000001460",
+    "pmcid": "",
+    "title": "Early mortality in stage IV lung adenocarcinoma: A real-world Taiwanese cohort.",
+    "authors": "Lin YT, Liao YT, Huang HC et al.",
+    "journal": "J Chin Med Assoc",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Lung adenocarcinoma (LUAD) is one of the leading causes of death. The introduction of novel therapies in reducing early mortality remains unclear. We aim to identify the prognostic factors associated with early mortality in the era of targeted therapy and immunotherapy.\nMETHODS: Patients who were first diagnosed with stage IV LUAD between 2019 and 2021 were retrospectively included in this study. After excluding patients who did not receive any anti-cancer treatment, we compared variables including age, gender, ECOG performance status, BMI, smoking status, cancer stage, genetic mutations, PD-L1 expression, and treatment strategies between those who died within first three months of diagnosis and those who survived longer.\nRESULTS: A total of 781 patients were included in this study, with 7.8% died within three months, defined as early mortality. The early mortality rate was significantly higher in patients older than 65 years (OR 2.64, 95% CI 1.29-5.42, p = 0.008), ECOG ≥2 (OR 5.54, 95% CI 2.99-10.2, p < 0.001), T4 stage (OR 3.31; 95% CI 1.11-9.91, p = 0.032), and without EGFR or ALK mutations (OR 2.24, 95% CI 1.25-4.00, p = 0.007). There was a trend toward higher three-month mortality in underweight patients (BMI<18.5 kg/m 2 ), but this was not statistically significant. Among patients with wild-type LUAD, immunotherapy, whether administrated alone or combined with chemotherapy, did not improve the early mortality. The level of PD-L1 expression was not associated with the early mortality rate.\nCONCLUSION: Our findings show that elder age, poor performance status, T4 stage and absence of driver mutations having higher mortality within three months of diagnosis. The impact of PD-L1 expression and immunotherapy are not significant. This information may guide clinicians to early introduce the multidisciplinary intervention to improve the quality of life in patients at risk of early death.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234777/",
+    "searches": [
+      "egfr-nsclc",
+      "nsclc-drivers"
+    ],
+    "keys": [
+      "pmid:43234777",
+      "doi:10.1097/jcma.0000000000001460"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43233922",
+    "doi": "10.1016/j.esmoop.2026.108626",
+    "pmcid": "",
+    "title": "Toxicity profiles and management of FDA-approved bispecific antibodies in solid tumors: a practical review.",
+    "authors": "Jani CT, Hereford W, Jani RT et al.",
+    "journal": "ESMO Open",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "abstract": "Bispecific antibodies (BsAbs) represent a transformative advancement in immunotherapy, expanding treatment options across both hematologic and solid tumors. While initially developed for hematologic malignancies, recent Food and Drug Administration (FDA) approvals in non-small-cell lung cancer, small-cell lung cancer, and uveal melanoma underscore their growing impact in solid tumor oncology. As their clinical use expands, understanding and managing the unique toxicity profile of BsAbs becomes increasingly important. In this review, we outline the mechanisms, clinical efficacy, and toxicity management strategies associated with FDA-approved BsAbs in solid tumors, focusing on tebentafusp, tarlatamab, amivantamab, zanidatamab, and zenocutumab. These agents are associated with distinct immune-related adverse events, including cytokine release syndrome (CRS), immune effector cell-associated neurotoxicity syndrome (ICANS), infusion-related reactions (IRRs), dermatologic toxicities, and pyrexia. CRS and ICANS, primarily driven by T-cell activation, require early recognition, grading, and targeted intervention with interleukin-6 inhibitors and corticosteroids. IRRs, commonly seen with amivantamab can often be mitigated through premedication, split dosing, and slower infusion rates. Rash is frequently observed with all three agents and warrants a structured prophylactic and therapeutic dermatologic approach. Differentiating febrile CRS from infection remains critical, particularly in immunocompromised patients, to ensure timely and appropriate management. We also highlight practical frameworks for outpatient administration, such as institutional protocols for tarlatamab, involving step-up dosing, postinfusion monitoring, home vital sign tracking, and multidisciplinary coordination. These strategies are vital for expanding access while maintaining patient safety. As BsAbs become more widely integrated into oncology practice, comprehensive toxicity management, multidisciplinary education, and structured care pathways are essential to ensure safe and effective delivery. This review provides a practical guideline to manage the toxicities of BsAb therapy and optimize outcomes for patients with advanced solid tumors.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233922/",
+    "searches": [
+      "egfr-nsclc",
+      "lung-key-evidence",
+      "lung-repurposed",
+      "nsclc-immunotherapy",
+      "lung-toxicity"
+    ],
+    "keys": [
+      "pmid:43233922",
+      "doi:10.1016/j.esmoop.2026.108626"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43233720",
+    "doi": "10.1016/j.ctarc.2026.101603",
+    "pmcid": "",
+    "title": "Preoperative imaging practices in EGFR-mutant non-small cell lung cancer: a multicenter retrospective review.",
+    "authors": "Lee JW, Rafizadeh M, Bogdan S et al.",
+    "journal": "Cancer Treat Res Commun",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: The ADAURA trial demonstrated an overall survival benefit with adjuvant osimertinib in epidermal growth factor receptor-mutant (EGFR-mut) non-small cell lung cancer (NSCLC). As only 51% of patients underwent a preoperative brain MRI scan and PET-CT rates were not reported, concerns were raised that suboptimal staging could have led to the inclusion of patients with metastatic disease. There are, however, limited data on the real-world rates of preoperative PET-CTs and brain MRIs in patients with EGFR-mut NSCLC. We sought to characterize preoperative imaging rates and their impact on staging.\nPATIENTS AND METHODS: We retrospectively analyzed patients with EGFR-mut NSCLC who were evaluated for surgery at 3 academic New York hospitals from 2016-2021.\nRESULTS: Between 2016 and 2021,109 patients with EGFR-mut NSCLC underwent preoperative evaluation. Of these patients, 107 underwent a PET-CT and 15 (14%) were found to have stage 4 disease. Sites of metastatic disease were bone (11), pleura (2), liver (1), and intrapulmonary (1). Thirty-nine patients underwent a brain MRI, which revealed brain metastases in 8 patients. Five of the 8 patients with brain metastases did not have evidence of metastases on preoperative PET-CT. In total, the use of PET-CT and brain MRIs for patients evaluated for surgery upstaged 19% (20/107) of patients to metastatic disease and resulted in 84% (90/107) of patients undergoing surgery.\nCONCLUSIONS: The use of preoperative PET-CTs and brain MRIs led to the detection of metastatic disease in 19% of patients with EGFR-mut NSCLC. These findings underscore the role of comprehensive preoperative imaging for patients with EGFR-mut NSCLC.\nMICROABSTRACT: Several recent clinical trials have changed the management of non-metastatic, EGFR-mutant non-small cell lung cancer (NSCLC). However, several of these pivotal trials did not require preoperative PET-CT and brain MRI imaging. Criticisms were raised that patients were suboptimally staged according to real-world practices, leading to the inclusion of patients with metastatic disease. A key gap in the debate is establishing real-world imaging practices in EGFR-mutant NSCLC. To resolve this, we investigated the use of preoperative PET-CT and brain MRI imaging for patients with EGFR-mutant NSCLC who were evaluated for surgical resection at 3 academic medical centers.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233720/",
+    "searches": [
+      "egfr-nsclc"
+    ],
+    "keys": [
+      "pmid:43233720",
+      "doi:10.1016/j.ctarc.2026.101603"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43236462",
+    "doi": "10.3389/fimmu.2026.2013612",
+    "pmcid": "PMC13897168",
+    "title": "DLL3-directed and emerging antigen-targeted therapies in small cell lung cancer: antigen selection, immune escape and a testable translational framework.",
+    "authors": "Xiong L, Zhou H, Guo J et al.",
+    "journal": "Front Immunol",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "abstract": "Small cell lung cancer (SCLC) disseminates early, relapses rapidly, and often lacks functional intratumoral T cells. Tarlatamab, a DLL3-directed T-cell engager (TCE), has established randomized survival benefit after platinum-based chemotherapy. Evidence for emerging targets and modalities remains less mature. We evaluate antigen properties, tumor state and immune context across TCEs, antibodies and antibody-drug conjugates (ADCs), including B7-H3, SEZ6, TROP2 and fucosyl-GM1. We distinguish randomized clinical evidence from uncontrolled clinical signals, preclinical mechanisms and hypotheses. We propose a provisional research scheme that measures the three biological axes before treatment, during early exposure and at progression, with pharmacology, disease distribution and toxicity treated as contextual variables. The scheme uses prespecified mechanism-based profiles rather than an unvalidated weighted score, separates biological resistance from inadequate exposure, and defines tests of incremental predictive value. It is intended for prospective validation and does not establish a clinical treatment-selection algorithm or a preferred sequence of TCEs and ADCs.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236462/",
+    "searches": [
+      "nsclc-resistance-nextgen",
+      "lung-key-evidence",
+      "sclc",
+      "nsclc-immunotherapy"
+    ],
+    "keys": [
+      "pmid:43236462",
+      "doi:10.3389/fimmu.2026.2013612"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43236442",
+    "doi": "10.3389/fimmu.2026.2015041",
+    "pmcid": "PMC13897100",
+    "title": "Molecular mechanisms and pan-cancer clinical development of ivonescimab as a PD-1/VEGF bispecific antibody for solid tumors.",
+    "authors": "He Y, Zhou Q, Diao H et al.",
+    "journal": "Front Immunol",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "abstract": "The clinical application of immune checkpoint inhibitors has considerably improved treatment outcomes in solid tumors. Nevertheless, the limited efficacy of monotherapy and the emergence of primary or acquired resistance remain substantial impediments to their broader utility. Vascular endothelial growth factor not only drives tumor angiogenesis but also orchestrates an immunosuppressive microenvironment through multiple pathways, furnishing a mechanistic rationale for the concurrent blockade of the PD-1/PD-L1 and VEGF axes. However, the additive toxicities associated with conventional combination regimens of PD-1/PD-L1 inhibitors and anti-VEGF agents have restricted their widespread clinical adoption. Ivonescimab, the first globally approved PD-1/VEGF bispecific antibody, features a tetravalent IgG-scFv configuration and an Fc-silent engineering design, enabling synergistic inhibition of both PD-1 and VEGF-A. This review systematically delineates the mechanism of action of ivonescimab, pivotal clinical data from non-small cell lung cancer studies, and its overarching pan-cancer clinical development strategy. In the NSCLC setting, ivonescimab has established a comprehensive evidence-based framework spanning from first-line to later-line therapies. Regarding pan-cancer expansion, clinical investigations have been initiated across more than 20 solid tumor types, encompassing malignancies of the digestive tract, breast, thorax, head and neck, gynecology, and urinary system, thereby underscoring its expansive therapeutic potential beyond lung cancer. With respect to safety, the tolerability profile of ivonescimab as monotherapy or in combination with chemotherapy remains generally manageable. As ongoing global phase III trials mature and additional data across diverse tumor types accumulate, ivonescimab holds promise for reshaping the standard-of-care paradigms for multiple solid tumors. In addition, combinatorial strategies that integrate ivonescimab with antibody-drug conjugates, CD47 inhibitors, and locoregional therapies represent promising avenues for future clinical investigation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236442/",
+    "searches": [
+      "nsclc-resistance-nextgen",
+      "lung-key-evidence",
+      "nsclc-immunotherapy"
+    ],
+    "keys": [
+      "pmid:43236442",
+      "doi:10.3389/fimmu.2026.2015041"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43235691",
+    "doi": "10.3760/cma.j.cn112152-20260525-00249",
+    "pmcid": "",
+    "title": "[Historical evolution of the diagnosis and treatment of leptomeningeal metastasis in lung cancer].",
+    "authors": "Zhao Q, Chen HY, Zhang RL et al.",
+    "journal": "Zhonghua Zhong Liu Za Zhi",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review",
+      "English Abstract"
+    ],
+    "abstract": "Leptomeningeal metastasis (LM) is a pathological process in which tumor cells invade the leptomeninges (including the arachnoid and pia mater) and disseminate within the subarachnoid space and cerebrospinal fluid (CSF). As patients with lung cancer live longer, the prevalence of LM has gradually increased, and because of its extremely poor prognosis, LM has become one of the most severe challenges in clinical practice. CSF cytology is the gold standard for the diagnosis of LM. Since the 1980s, magnetic resonance imaging (MRI) has gradually become an important tool for evaluating the distribution and extent of LM lesions. In recent years, liquid biopsy, represented by circulating tumor cells and circulating tumor DNA in CSF, has provided new avenues for molecular profiling and dynamic monitoring of LM. The treatment of LM in lung cancer has shifted from palliative and conservative management to systemic precision therapy. From early systemic chemotherapy, whole-brain radiotherapy, and intrathecal methotrexate injection to the application of third-generation targeted agents that overcome the blood-brain barrier limitation, the survival of some patients with LM has improved. Currently, the treatment of LM increasingly emphasizes the deep integration of local and systemic therapy. Under multidisciplinary collaboration, local therapies such as intrathecal pharmacotherapy and proton craniospinal irradiation are combined with systemic therapies such as targeted therapy, immunotherapy, and antibody-drug conjugates to formulate individualized comprehensive treatment plans. By systematically reviewing the evolution of the diagnosis and treatment of LM in lung cancer, this article aims to provide in-depth reflections from a historical perspective to inform a contemporary multidisciplinary model of care throughout the disease course.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235691/",
+    "searches": [
+      "nsclc-resistance-nextgen",
+      "lung-ctdna-mrd",
+      "lung-local-therapy"
+    ],
+    "keys": [
+      "pmid:43235691",
+      "doi:10.3760/cma.j.cn112152-20260525-00249"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43235677",
+    "doi": "10.3760/cma.j.cn112152-20260608-00269",
+    "pmcid": "",
+    "title": "[Application of nanotechnology-enhanced circulating tumor DNA detection in lung cancer].",
+    "authors": "Ji CE, Liu JQ, Zhang CP",
+    "journal": "Zhonghua Zhong Liu Za Zhi",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review",
+      "English Abstract"
+    ],
+    "abstract": "Lung cancer is the leading cause of cancer-related death worldwide. The high heterogeneity of lung cancer and the possible emergence of acquired resistance during treatment are major challenges in its systemic therapy. Early screening and accurate diagnosis are of great significance for improving patient prognosis. Circulating tumor DNA (ctDNA) is one of the biomarkers used in liquid biopsy; it can carry genetic and epigenetic information related to the primary tumor and is characterized by low invasiveness and repeatability. Detection of ctDNA in blood and other body fluids may provide potential alternative or adjunctive approaches for screening of high-risk populations for lung cancer, identification of therapeutic targets, detection of resistance mechanisms and medication guidance, monitoring of treatment responses, and prediction of recurrence. However, ctDNA is present at low levels in body fluids and is highly fragmented, so its accurate detection remains challenging. Conventional polymerase chain reaction (PCR)-based detection methods are mainly used for known mutations, while next-generation sequencing (NGS)-based assays have limitations in sensitivity, cost, and turnaround time. In recent years, nanomaterials have been increasingly applied in fields such as ctDNA capture, enrichment, and signal amplification and have promoted the development of multiplexed parallel detection and integrated and point-of-care testing platforms. This article reviews the research progress of nanotechnology-supported ctDNA detection in the field of lung cancer, introduces the main technical strategies of nanomaterials in ctDNA capture and enrichment, signal amplification, and integrated and point-of-care testing platforms, and summarizes their potential clinical application value. At the same time, the challenges and prospects of translating this technology from research into clinical application are discussed, with the aim of providing a reference for clinicians to further understand the application value and limitations of nanotechnology-supported ctDNA detection in the field of lung cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235677/",
+    "searches": [
+      "nsclc-resistance-nextgen",
+      "lung-ctdna-mrd"
+    ],
+    "keys": [
+      "pmid:43235677",
+      "doi:10.3760/cma.j.cn112152-20260608-00269"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43233930",
+    "doi": "10.1016/j.canlet.2026.219062",
+    "pmcid": "",
+    "title": "Decoding neuroendocrine lineage plasticity in genitourinary cancers: molecular reprogramming and therapeutic opportunities.",
+    "authors": "Cheng B, Wang R, Chen P et al.",
+    "journal": "Cancer Lett",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "abstract": "Lineage plasticity, the treatment-associated erosion of tumor-cell identity, is an increasingly recognized mechanism of resistance in uro-oncology. Its most extensively characterized manifestation is treatment-emergent neuroendocrine prostate cancer, but small-cell bladder carcinoma and rare renal tumors with neuroendocrine differentiation share partially overlapping transcriptional and therapeutic features. Here, we synthesize recent genomic, epigenomic, single-cell and clinical-trial evidence into an evidence-calibrated, non-linear framework for neuroendocrine transdifferentiation across urologic malignancies. The framework integrates pre-existing genetic permissiveness (notably RB1/TP53 alterations), therapeutic selection, context-dependent PRC2/EZH2-DNMT chromatin regulation, REV-ERBα-BRD4/p300 transcriptional coordination, lineage-factor programmes and neuroendocrine phenotype execution marked by DLL3, synaptophysin, chromogranin A, androgen-receptor independence and aggressive metastatic behaviour. We distinguish mechanisms strongly supported in prostate cancer and small-cell lung cancer from emerging or limited evidence in bladder and renal neuroendocrine disease. We critically evaluate lineage-specific vulnerabilities, including DLL3-directed T-cell engagers, BET and AURKA targeting, investigational chromatin-directed interventions, antibody-drug conjugates and platinum-based treatment; EZH2/PRC2 blockade is discussed as context dependent rather than a uniformly beneficial strategy. Finally, we discuss cell-free DNA methylation, cell-free RNA profiling and circulating tumor-cell phenotyping as emerging molecular-state monitoring approaches, while acknowledging that prospective interception strategies remain unvalidated. This Review proposes a biomarker-driven, cross-cancer roadmap for translating lineage-plasticity biology into subtype-matched therapy and prospective, biomarker-defined clinical trials.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233930/",
+    "searches": [
+      "nsclc-resistance-nextgen",
+      "lung-ctdna-mrd"
+    ],
+    "keys": [
+      "pmid:43233930",
+      "doi:10.1016/j.canlet.2026.219062"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43238884",
+    "doi": "10.3390/jpm16120642",
+    "pmcid": "",
+    "title": "Extracellular Vesicles in Lung Disease: A Registry Analysis of Clinical Trials and a Biofluid Framework for Translation.",
+    "authors": "Kotsiou OS, Balatsos NAA, Rouka E et al.",
+    "journal": "J Pers Med",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "abstract": "Background/Objectives: Extracellular vesicles (EVs) recovered from blood, sputum, bronchoalveolar lavage fluid (BALF) or pleural effusion are candidate tools for minimally invasive diagnosis and therapy in lung disease. The primary objective was to determine which biofluids registered lung-disease EV studies sample; the secondary objective was to interpret these designs against the published clinical evidence. Methods: We combined a structured narrative review of PubMed, Scopus and Web of Science with an original analysis of all lung-disease EV studies registered on ClinicalTrials.gov (searched 16 October 2026), classified by disease, purpose, phase, status and biofluid. Results: Of 175 records, 102 were included: 68 biomarker studies, 33 therapeutic trials and one mechanistic study. Two-thirds of the biomarker studies (68%) measured EVs in blood alone, 19% sampled a lung-derived fluid, and only five (7%) paired a lung-derived fluid with a systemic fluid from the same patients. No registered biomarker study in interstitial lung disease (ILD) sampled sputum or BALF, although most published idiopathic pulmonary fibrosis EV signatures were discovered in these fluids, and the only two EV-guided treatment trials selected patients using BALF EV DNA. Therapeutic products were mostly derived from mesenchymal stromal cells (79%) and are shifting from COVID-19 towards inhaled treatment of ILD; one trial has reached phase 3, and three have posted results. Conclusions: Registered lung EV studies rarely sample the lung directly or pair lung-derived and systemic fluids, so most cannot establish whether a lung-derived signal persists in a fluid suitable for scalable testing. Paired-fluid designs, standardized methods, prospective validation and complete registry reporting are now priorities.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238884/",
+    "searches": [
+      "lung-key-evidence",
+      "lung-ctdna-mrd",
+      "lung-toxicity"
+    ],
+    "keys": [
+      "pmid:43238884",
+      "doi:10.3390/jpm16120642"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43238000",
+    "doi": "10.3390/curroncol33120728",
+    "pmcid": "",
+    "title": "Percutaneous Cryoablation for Pulmonary Malignancy: Expanding the Therapeutic Landscape Toward a Long-Term Oncological Strategy in Selected Patients.",
+    "authors": "Pagliaro R, Carrubba C, Scialò F et al.",
+    "journal": "Curr Oncol",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "abstract": "BACKGROUND: Percutaneous cryoablation (CA) is increasingly being investigated as a lung-sparing local treatment for selected patients with pulmonary malignancies who are unsuitable for surgery or require repeatable local therapy. In addition to direct tumor destruction, CA may exert immunomodulatory effects through the preservation of tumor antigens and the release of damage-associated molecular patterns. However, the clinical relevance of these effects remains uncertain.\nMETHODS: This narrative review summarizes current evidence on the use of CA for primary and metastatic pulmonary malignancies, focusing on local tumor control, long-term oncological outcomes, safety in comorbid and high-risk patients, repeatability, and potential integration with immune checkpoint inhibitors and cellular immunotherapies.\nRESULTS: In selected patients, CA provides high short-term local tumor control, although long-term outcomes are mainly supported by retrospective series and single-arm studies. Repeat treatment may allow management of selected recurrent or newly developed pulmonary lesions while limiting the functional impact of repeated surgery. CA is generally well tolerated, but the risk profile is influenced by lesion characteristics, procedural factors, pulmonary reserve, and comorbidities, particularly interstitial lung disease. Early studies of CA combined with immune checkpoint inhibitors or cellular immunotherapies have reported encouraging clinical or immunological signals, but are limited by small sample sizes, heterogeneous treatment regimens, and non-randomized designs.\nCONCLUSIONS: CA represents a valuable local treatment option for carefully selected patients with pulmonary malignancies, particularly when surgery is unsuitable or repeated local treatment is anticipated. Its most established potential benefits are local tumor control, limited invasiveness, and repeatability. The immunomodulatory effects of CA provide a biologically plausible rationale for combination with systemic immunotherapy, but cryo-immunotherapy remains investigational. Prospective comparative trials are needed to define patient selection, treatment sequencing, clinically meaningful endpoints, and the long-term oncological value of this approach.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238000/",
+    "searches": [
+      "lung-key-evidence",
+      "lung-toxicity"
+    ],
+    "keys": [
+      "pmid:43238000",
+      "doi:10.3390/curroncol33120728"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43237759",
+    "doi": "10.3390/arm94060081",
+    "pmcid": "",
+    "title": "Preoperative Body Composition and Inflammatory-Nutritional Status as Prognostic Determinants in Adults with Non-Small-Cell Lung Cancer Undergoing Curative-Intent Anatomical Pulmonary Resection: A Systematic Review and Meta-Analysis.",
+    "authors": "Katsiotis E, Kasti AN, Mitsos S et al.",
+    "journal": "Adv Respir Med",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis",
+      "Review"
+    ],
+    "abstract": "Background and Objectives: Preoperative skeletal muscle depletion and inflammatory-nutritional indices have each been associated with survival after resection of non-small-cell lung cancer (NSCLC). Registered primary outcomes were overall survival (OS), complications and length of stay; we asked whether the muscle association persists when both enter one multivariable model (integrated phenotype), and mapped the evidence in patients receiving neoadjuvant therapy. Materials and Methods: PubMed/MEDLINE, Embase, CENTRAL and Scopus were searched from inception to 18 May 2026 (PROSPERO CRD420261401871) for adults undergoing curative-intent anatomical resection for stage I-III NSCLC. Multivariable-adjusted hazard ratios (HRs) for dichotomised exposures were pooled (restricted maximum likelihood, Hartung-Knapp-Sidik-Jonkman) where ≥3 estimates were compatible; the remainder were presented narratively. QUIPS and GRADE were applied. Results: Of 179 studies, 34 entered the quantitative synthesis. Muscle depletion modelled with an inflammatory-nutritional marker, a comparison we identified in no previous synthesis, remained associated with OS (5 cohorts, 3934 patients; HR 1.82, 95% CI 1.17-2.82; low certainty). Elevated neutrophil-to-lymphocyte ratio (1.54, 1.39-1.71; very low certainty, funnel-plot asymmetry), low prognostic nutritional index (1.71, 1.36-2.16), low lymphocyte-to-monocyte ratio (1.75, 1.19-2.57) and plain muscle depletion (1.93, 1.43-2.59) were each associated with worse OS. For recurrence-free survival, the estimate from the same cohorts was heterogeneous and imprecise (1.96, 0.81-4.75; very low certainty). Complications and length of stay were not poolable. Most thresholds were cohort-derived; no pooled comparison supplied an estimate for patients treated before surgery, and we identified no mutually adjusted study reporting incremental discrimination. Conclusions: The muscle association with OS was not accounted for by the inflammatory-nutritional markers measured alongside it. Based on low-certainty, retrospective, mostly East Asian evidence, this supports a prognostic association, not added prediction or decision rule. Prospective studies should measure both domains before induction and again before resection, enter them continuously with any threshold pre-specified, and report incremental discrimination in the neoadjuvant setting, where we identified no mutually adjusted estimate.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237759/",
+    "searches": [
+      "lung-key-evidence",
+      "lung-nonpharm"
+    ],
+    "keys": [
+      "pmid:43237759",
+      "doi:10.3390/arm94060081"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43237618",
+    "doi": "10.1093/oncolo/oyag505",
+    "pmcid": "",
+    "title": "Correlation of probiotic use with immunotherapy efficacy in cancer patients receiving gastric acid suppressants: a systematic review and meta-analysis.",
+    "authors": "Uemura A, Kawazoe H, Okada A et al.",
+    "journal": "Oncologist",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Proton pump inhibitors (PPIs) have been associated with poorer survival outcomes in patients with cancer receiving immune checkpoint inhibitors (ICIs). Conversely, emerging evidence suggests probiotics may be associated with improved ICI outcomes. This meta-analysis aimed to evaluate the association between probiotic use and survival outcomes in patients receiving both ICIs and gastric acid suppressants (GASs), including PPIs and potassium-competitive acid blockers (P-CABs).\nMETHODS: PubMed, Embase, Web of Science, and the Cochrane Library were searched through August 2026. Eligible studies compared progression-free survival (PFS) and overall survival (OS) between probiotic users and non-users receiving ICIs and GASs. Pooled hazard ratios (HRs) and 95% confidence intervals (CIs) were calculated using random-effects models. Risk of bias was assessed using ROBINS-E.\nRESULTS: Five retrospective studies involving 446 patients were included. Probiotic use was significantly associated with longer PFS (HR, 0.66; 95% CI, 0.51-0.84; P = 0.0009), but not OS (HR, 0.65; 95% CI, 0.28-1.53; P = 0.33). Subgroup analyses suggested favorable PFS associations in patients with non-small cell lung cancer and those receiving Clostridium butyricum-containing probiotics. In leave-one-out sensitivity analyses, the PFS association was no longer statistically significant after excluding any one of three studies. All studies had a high overall risk of bias, and the certainty of evidence was very low for both outcomes.\nCONCLUSIONS: Concomitant probiotic use may be associated with longer PFS in patients with cancer receiving ICIs and GASs. However, given the very low certainty of the evidence and sensitivity to individual studies, prospective studies are warranted.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237618/",
+    "searches": [
+      "lung-key-evidence",
+      "lung-repurposed"
+    ],
+    "keys": [
+      "pmid:43237618",
+      "doi:10.1093/oncolo/oyag505"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43236797",
+    "doi": "10.1016/j.xjon.2026.102132",
+    "pmcid": "PMC13898748",
+    "title": "Positron emission tomography/computed tomography radiomic subtypes in clinical stage IA pure-solid non-small cell lung cancer.",
+    "authors": "Yan H, Sumiya R, Suzuki S et al.",
+    "journal": "JTCVS Open",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "OBJECTIVE: Clinical stage IA non-small cell lung cancer (NSCLC) with pure-solid appearance on computed tomography (CT) lacks additional reliable imaging biomarkers beyond tumor size and maximum standardized uptake value (SUVmax). This study aimed to identify subtypes of clinical stage IA pure-solid NSCLC using positron emission tomography (PET)/CT-based radiomics and to assess their radiological, pathological, and prognostic differences.\nMETHODS: This retrospective study included patients who underwent curative-intent resection for clinical stage IA pure-solid NSCLC with preoperative PET/CT. Radiomic features were extracted from tumors on PET/CT images. Robust, nonredundant, survival-related features were retained using intraclass correlation coefficient, Spearman correlation, and univariate Cox regression for recurrence-free survival (RFS). Consensus clustering was then applied to identify radiomic subtypes, which were comprehensively compared.\nRESULTS: Among 231 patients, 2 PET/CT radiomic subtypes, type 1 (N = 114) and type 2 (N = 117), were identified. Compared with type 1, type 2 showed higher CT attenuation and SUVmax, along with more frequent cavitation, air bronchogram, and pleural attachment (all P < .05). Type 2 exhibited more aggressive pathology, including higher pathological stage and more frequent occult lymph node metastasis and lymphovascular invasion (all P < .05). Type 2 was associated with worse RFS in the overall cohort (P = .005) and in subgroups with high SUVmax (P = .016) or larger tumors (P = .019). PET-derived large dependence emphasis was the most discriminative feature for type 2 (area under the curve, 0.887).\nCONCLUSIONS: PET/CT radiomics distinguishes 2 clinical stage IA pure-solid NSCLC subtypes with distinct radiological, pathological, and prognostic profiles.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236797/",
+    "searches": [
+      "lung-key-evidence"
+    ],
+    "keys": [
+      "pmid:43236797",
+      "doi:10.1016/j.xjon.2026.102132"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43236459",
+    "doi": "10.3389/fphar.2026.1970510",
+    "pmcid": "PMC13897209",
+    "title": "Assessment of pharmacogenetic variants for the prediction of lung cancer risk and clinical outcomes in a Cuban cohort.",
+    "authors": "Reyes Reyes E, Cuétara Lugo E, Herrera Isidron J et al.",
+    "journal": "Front Pharmacol",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "INTRODUCTION: To date, Lung cancer remains a public health challenge as the leading cause of oncology-related morbidity and mortality in Cuba and worldwide. In this study, we aimed to investigate the associations of pharmacogenetic variants with lung cancer risk, first-line chemotherapy response, and 5-year overall survival in a Cuban cohort.\nMETHODS: The study included 300 Cuban lung cancer patients and 300 controls. A candidate panel of 37 single-nucleotide variants located in 22 pharmacogenetic-related genes and 34 ancestry-informative markers was sequenced. Analyses were carried out in two phases. Phase 1 used repeated nested cross-validation to evaluate the full predictive procedure of building a cross-validated pharmacogenetic risk score (CV_PharmRS). Phase 2 characterized the variant selection stability across models fitted in Phase 1, and a score based on the consistently selected variants (PharmRS) was built as a descriptive candidate for further investigation.\nRESULTS: In Phase 1, the CV_PharmRSs showed association with lung cancer risk (median OR: 1.56, interquartile range (IQR): 1.34-1.70), treatment response (median OR: 4.18, IQR: 3.58-5.13), and 5-year overall survival (median HR: 1.55, IQR: 1.22-2.79) across training sets, but this did not translate into incremental predictive value in held-out data. The single-nucleotide variation (SNV) selection across elastic net models was highly variable (median Jaccard index for lung cancer risk: 0.14, treatment response: 0.35, and survival: 0.20), whereas a small set of variants was frequently selected across repetitions, reaching moderate-to-high reproducibility of the overall selection pattern (median weighted Jaccard index for lung cancer risk: 0.47, treatment response: 0.67, and survival: 0.43). The variants with consistent effect direction and highest selection frequencies were used to build a score for each endpoint (PharmRS_risk, PharmRS_response, and PharmRS_SV). In internal repeated cross-validation, PharmRS_risk had a modest contribution to model discrimination beyond risk factors and population genetic structure (ΔAUC = 0.003 [0.0003-0.0039]) and did not improve global performance (ΔBrier score: 0.001 [-0.0004 to 0.0019]) or net reclassification index (median NRI = 0.002 [-0.014 to 0.030]). Meanwhile, the PharmRS_response and PharmRS_SV improved baseline model discrimination (ΔAUC = 0.105 [0.093-0.113] and ΔC-index = 0.05 [0.04-0.07]) and lowered prediction error (ΔBrier score: 0.02 [0.02-0.03] and ΔBrier score: 0.01 [0.003-0.013], respectively).\nCONCLUSION: The candidate variants identified in this exploratory study are hypothesis-generating, and the PharmRSs should be validated in larger, independent cohorts, particularly in underrepresented admixed populations.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236459/",
+    "searches": [
+      "lung-key-evidence"
+    ],
+    "keys": [
+      "pmid:43236459",
+      "doi:10.3389/fphar.2026.1970510"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43235681",
+    "doi": "10.3760/cma.j.cn112152-20260616-00280",
+    "pmcid": "",
+    "title": "[Hippocampal avoidance versus conventional prophylactic cranial irradiation in small-cell lung cancer: a meta-analysis].",
+    "authors": "Li X, Lian Z",
+    "journal": "Zhonghua Zhong Liu Za Zhi",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Meta-Analysis",
+      "English Abstract"
+    ],
+    "abstract": "Objectives: To compare hippocampus-avoidance prophylactic cranial irradiation (HA-PCI) with conventional prophylactic cranial irradiation (PCI) in terms of intracranial recurrence, neurocognitive adverse effects, and overall survival (OS) in patients with small-cell lung cancer (SCLC). Methods: PubMed, Embase, Web of Science, Cochrane Library, ClinicalTrials.gov and the China National Knowledge Infrastructure (CNKI) were comprehensively searched. Randomized controlled trials (RCTs) comparing HA-PCI with conventional PCI for SCLC were included for meta-analysis. The Cochrane RoB 2 tool was used to assess the methodological quality of the included RCTs. WebPlotDigitizer 5.0 was applied to extract Kaplan-Meier curve data from the original publications, and the IPDfromKM tool was adopted to reconstruct individual patient data (IPD). Pooled Kaplan-Meier survival curves were generated based on the reconstructed IPD. Results: Three RCTs involving 711 SCLC patients were finally enrolled, with 355 patients in the conventional PCI group and 356 patients in the HA-PCI group. The risk of intracranial recurrence was comparable between the HA-PCI group and conventional PCI group (2-year intracranial recurrence rate: RR=0.93, 95% CI: 0.79-1.08, P=0.316; HR for cumulative incidence of brain metastasis: 0.94, 95% CI: 0.65-1.34, P=0.719). Regarding neurocognitive impairment, the incidence of delayed recall and total recall impairment in the HA-PCI group was numerically lower than or similar to that in the conventional PCI group, but the between-group differences were not statistically significant. When global neurocognitive dysfunction was adopted as a composite endpoint, HA-PCI significantly reduced the risk of cognitive impairment (HR=0.78, 95% CI: 0.61-0.99, P=0.044). For OS, pooled results from the three studies showed no statistically significant difference in OS between the two groups (HR=0.89, 95% CI: 0.74-1.09, P=0.258). Survival curves generated from the reconstructed IPD showed a median OS of 20.2 months (95% CI: 17.9-28.8 months) in the HA-PCI group and 23.0 months (95% CI: 19.2-30.0 months) in the conventional PCI group, indicating similar survival outcomes between the two groups (χ2＜0.01, P=0.966). Sensitivity analyses confirmed that the robustness of the results, and the risk of publication bias was low. Conclusions: In patients with SCLC, current evidence does not show that HA-PCI increase the risk of intracranial recurrence or reduces OS compared with conventional PCI. HA-PCI may reduce some radiotherapy-related cognitive impairment without compromising intracranial tumor control of OS; however, further studies with longer follow-up and unified neurocognitive assessment criteria are still needed for validation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235681/",
+    "searches": [
+      "lung-key-evidence",
+      "sclc"
+    ],
+    "keys": [
+      "pmid:43235681",
+      "doi:10.3760/cma.j.cn112152-20260616-00280"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43235307",
+    "doi": "10.1186/s12875-026-03582-1",
+    "pmcid": "",
+    "title": "Family physicians' competencies for early lung cancer detection in an atypical epidemiological context in Cuba: a mixed-methods study.",
+    "authors": "Wilson Laurencio Y",
+    "journal": "BMC Prim Care",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Early detection of lung cancer is essential to reduce mortality. This study assessed the competencies (knowledge, clinical practices, and attitudes) of family physicians for such detection in Guantánamo, Cuba, a region with an atypical epidemiological profile (93% of cases in non-smokers; 67.5% linked to occupational exposure).\nMETHODS: A mixed-methods study with methodological triangulation. An adapted validated questionnaire (pilot subscales α = 0.82-0.91; overall α = 0.91) was administered to 279 family physicians, 532 clinical records were reviewed, two focus groups with 14 physicians and eleven semi-structured interviews with administrators were conducted, and an observation guide was applied. Data were analysed using descriptive statistics and thematic analysis.\nRESULTS: A total of 92.7% of participants showed favourable attitudes toward early detection. However, only 47.3% knew the clinical guidelines and 34.7% correctly identified occupational risk factors. A total of 92% of clinical records were outdated and systematic follow-up was evident in only 3.8% of cases. Triangulation revealed substantial agreement across data sources (kappa > 0.75).\nCONCLUSIONS: There is a marked dissociation between favourable attitudes and adequate clinical practice. These findings support the implementation of cancer education strategies in primary health care.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235307/",
+    "searches": [
+      "lung-key-evidence",
+      "lung-screening"
+    ],
+    "keys": [
+      "pmid:43235307",
+      "doi:10.1186/s12875-026-03582-1"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43233773",
+    "doi": "10.1016/j.cllc.2026.11.020",
+    "pmcid": "",
+    "title": "Phase II Study of Atezolizumab Plus Carboplatin and Nab-Paclitaxel in Patients With Advanced Non-Squamous Non-Small-Cell Lung Cancer and ECOG Performance Status 2.",
+    "authors": "Kodama H, Akamatsu H, Yamamoto K et al.",
+    "journal": "Clin Lung Cancer",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Patients with non-small cell lung cancer (NSCLC) and an Eastern Cooperative Oncology Group performance status (ECOG PS) 2 constitute a vulnerable population with limited treatment options. Immune checkpoint inhibitor monotherapy in this group has modest efficacy, and concerns regarding early disease progression highlight the need to balance disease control and safety. Prospective evidence for platinum-doublet chemoimmunotherapy remains limited.\nPATIENTS AND METHODS: This multicenter, single-arm phase II study evaluated atezolizumab plus dose-modified carboplatin and nab-paclitaxel in patients with advanced non-squamous NSCLC and ECOG PS 2. Patients received atezolizumab (1200 mg, day 1), carboplatin (AUC 5, day 1), and nab-paclitaxel (75 mg/m², days 1 and 8) every 3 weeks for 4 cycles, followed by maintenance atezolizumab. The primary endpoint was overall response rate (ORR).\nRESULTS: Twenty patients were enrolled, and 19 were evaluable for efficacy. The primary endpoint was met: ORR was 36.8% (90% confidence interval [CI], 18.8-58.2), exceeding the prespecified threshold of 10%. Median progression-free survival and overall survival were 3.5 and 9.6 months, respectively. Notably, 10 of 19 patients (52.6%; 95% CI, 28.9-75.6) improved from ECOG PS 2 to 1. Grade ≥ 3 adverse events occurred in 45% of patients, with no treatment-related deaths.\nCONCLUSION: Atezolizumab plus carboplatin and nab-paclitaxel showed antitumor activity and improvement in ECOG PS with a manageable safety profile in patients with non-squamous NSCLC and ECOG PS 2. These findings support the feasibility of chemoimmunotherapy in patients with ECOG PS 2 and warrant further investigation in this underrepresented population.\nTRIAL REGISTRATION: jRCTs041210030.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233773/",
+    "searches": [
+      "lung-key-evidence"
+    ],
+    "keys": [
+      "pmid:43233773",
+      "doi:10.1016/j.cllc.2026.11.020"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43233749",
+    "doi": "10.1016/j.ejmp.2026.107357",
+    "pmcid": "",
+    "title": "CT and PET/CT radiomics for predicting PD-L1 expression status in non-small cell lung cancer: a review and meta-analysis.",
+    "authors": "Sun L, Zheng L",
+    "journal": "Phys Med",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "PURPOSE: This research sought to assess the effectiveness of computed tomography (CT) and [18F]-FDG positron emission tomography (PET)/CT radiomics in predicting the expression of programmed cell death protein ligand 1 (PD-L1) in non-small cell lung cancer (NSCLC).\nMETHODS: An initial search of Embase, PubMed and Web of Science databases was performed until November 22, 2024. Update search from November 23, 2024 to May 25, 2026 was performed to acquire most recent studies. The potential for bias and study quality were assessed using the Quality Assessment of Diagnostic Accuracy Studies (QUADAS-2) and Radiomics Quality Score (RQS) tools. For the meta-analysis, pooled sensitivity, specificity, and area under the curve (AUC) were determined independently for the validation and test cohorts.\nRESULTS: 12 studies, comprising 3365 patients were included in the analysis. In the validation cohorts, the meta-analytical average sensitivity and specificity of CT and [18F]-FDG PET/CT radiomics for predicting PD-L1 status in NSCLC were 0.73 (95% CI: 0.65-0.79) and 0.73 (95% CI: 0.64-0.81). The AUC, as derived from the summary receiver operating characteristic curve (SROC), was 0.79 (95% CI: 0.75-0.82), indicating acceptable predictive performance. In the test cohorts, the aggregated sensitivity, specificity, and AUC were 0.81 (95% CI: 0.66-0.90), 0.74 (95% CI: 0.57-0.86), and 0.85 (95% CI: 0.81-0.87), respectively, demonstrating preserved even increased predictive capability.\nCONCLUSION: CT and [18F]-FDG PET/CT radiomics demonstrate moderate to good potential as non-invasive approaches for predicting PD-L1 expression in non-small cell lung cancer, providing clinicians with an additional diagnostic tool to guide personalized treatment.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233749/",
+    "searches": [
+      "lung-key-evidence"
+    ],
+    "keys": [
+      "pmid:43233749",
+      "doi:10.1016/j.ejmp.2026.107357"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43238019",
+    "doi": "10.3390/curroncol33120747",
+    "pmcid": "",
+    "title": "Mental Health and Health-Related Quality of Life Before and After Lung Cancer Resection: A Prospective Cohort Study.",
+    "authors": "Le UT, Leber P, Kornyeva A et al.",
+    "journal": "Curr Oncol",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "Preoperative distress is associated with adverse postoperative outcomes in surgical populations. We prospectively evaluated the perioperative course of mental health and quality of life (QoL) in patients undergoing anatomic lung resection for lung cancer at a single center. All eligible patients undergoing surgery between April 2023 and June 2024 were included. Stress, anxiety, depression and QoL were assessed using PSS-10, the HADS, and EORTC-QLQ-C30/LC13 preoperatively, before discharge, and after 3, 6, and 12 months. Of 73 patients, 52-65 returned questionnaires per visit. Complications occurred in 26 patients (36%), major complications in 13 (18%), and median hospital stay was 10 days. Screen-positive anxiety remained stable among responders, while screen-positive depression increased slightly. Preoperative mental health and QoL were associated with corresponding predischarge scores. Preoperative anxiety was not significantly associated with major complications (28% vs. 13%; crude OR 2.72, 95% CI 0.76-9.80), and an association between complications and predischarge anxiety was unstable in sensitivity analyses. Group-level QoL declined postoperatively and recovered gradually; physical, role and social functioning, fatigue, dyspnea, and chest and shoulder pain did not fully recover within 12 months despite normalization of global health. Follow-up findings are descriptive and exploratory. Our findings support early psychological assessment and further study of perioperative psychosocial care.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238019/",
+    "searches": [
+      "lung-nonpharm"
+    ],
+    "keys": [
+      "pmid:43238019",
+      "doi:10.3390/curroncol33120747"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43237997",
+    "doi": "10.3390/curroncol33120725",
+    "pmcid": "",
+    "title": "Patient and Caregiver-Reported Acceptability and Uptake of an 'Automatic' Nurse-Led Early Supportive and Palliative Care Referral and Consultation Pathway for Stage IV Non-Small Cell Lung Cancer Patients: A Qualitative Patient-Oriented Study.",
+    "authors": "Paolucci A, Ahmed S, Santana MJ et al.",
+    "journal": "Curr Oncol",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "Early integration of palliative care (PC) into standard cancer care can improve patient quality of life and other outcomes. Given reported barriers to previous early PC efforts, we implemented an automatic early Supportive and Palliative Care (SPC) pathway (i.e., patient identification, initial phone call offering consultation visit, consultation visit) for the advanced lung cancer population. This pathway is \"automatic\" as nurses routinely call all patients, operating independently of oncologist referral. This qualitative interpretive description patient-oriented research study sought perspectives of acceptability and uptake from patients and caregivers who experienced our early SPC pathway. Patient-partners and researchers co-designed the semi-structured interview guide using the Theoretical Framework of Acceptability (TFA). Seven individual interviews with five patients and two caregivers were conducted and transcribed, and an abductive thematic analysis was performed. Three themes were identified (i.e., apprehension and uncertainty about SPC, pathway is acceptable, increased self-confidence) and six of the seven TFA components (i.e., affective attitude, burden, ethicality, intervention coherence, perceived effectiveness, and self-efficacy) were mapped onto the themes; however, opportunity costs were not explicitly explored or identified/mapped. Overall, participants perceived the pathway as acceptable, valued its timing and delivery, and would strongly recommend the pathway to others, with some suggesting an even earlier delivery. These findings inform ongoing utilization of our early SPC pathway.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237997/",
+    "searches": [
+      "lung-nonpharm"
+    ],
+    "keys": [
+      "pmid:43237997",
+      "doi:10.3390/curroncol33120725"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43235247",
+    "doi": "10.1186/s44215-026-00290-1",
+    "pmcid": "PMC13898079",
+    "title": "Individualized surgical decision-making after neoadjuvant chemo-immunotherapy: compromised S6 segmentectomy in a high-risk patient.",
+    "authors": "Takahashi N, Otani S, Kawakami N et al.",
+    "journal": "Gen Thorac Cardiovasc Surg Cases",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Neoadjuvant chemo-immunotherapy (NAC-ICI) is increasingly used for resectable non-small cell lung cancer, but treatment-related adverse events may complicate surgical decision-making.\nCASE PRESENTATION: A 72-year-old man with chronic obstructive pulmonary disease (COPD) and cT4N0M0 stage IIIA lung adenocarcinoma received four cycles of cisplatin, pemetrexed, and pembrolizumab and developed grade 2 immune-related pneumonitis. After recovery, nutritional status remained stable, basic and instrumental activities of daily living remained independent, and 6-minute walk performance was stable. However, ECOG performance status of 1, habitual physical activity had decreased, and COPD with impaired pulmonary reserve raised concern regarding standard right lower lobectomy. Following multidisciplinary discussion, compromised right S6 segmentectomy with lymph node dissection was performed as a parenchyma-sparing procedure. Pathological complete response was observed, and the patient remained recurrence-free at six months.\nCONCLUSIONS: In this highly selected patient, compromised S6 segmentectomy after NAC-ICI was technically feasible, with an acceptable short-term postoperative course. However, this single case does not establish the oncologic validity or general applicability of this approach, and long-term outcomes remain uncertain.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235247/",
+    "searches": [
+      "lung-nonpharm",
+      "nsclc-immunotherapy",
+      "lung-local-therapy",
+      "lung-toxicity"
+    ],
+    "keys": [
+      "pmid:43235247",
+      "doi:10.1186/s44215-026-00290-1"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43234427",
+    "doi": "10.3143/geriatrics.63.340",
+    "pmcid": "",
+    "title": "[The importance of an accurate diagnosis and treatment: diffuse large b-cell lymphoma in a very elderly patient initially suspected of having lung cancer and who is considered for palliative care].",
+    "authors": "Murayama R, Ishizawa Y, Nagano Y et al.",
+    "journal": "Nihon Ronen Igakkai Zasshi",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Case Reports",
+      "English Abstract"
+    ],
+    "abstract": "An 89-year-old woman presented with a mass in the right cervical region. Computed tomography at a previous hospital revealed generalized lymphadenopathy and right-sided pleural effusion, and she was clinically diagnosed with advanced lung cancer with multiple systemic metastases. Given her advanced age and disease extent, palliative care was recommended; however, she wished to undergo further diagnostic evaluation and treatment and was therefore referred to our hospital. A left axillary lymph node biopsy established a diagnosis of diffuse large B-cell lymphoma (DLBCL), stage IV. Her performance status prior to disease onset was preserved, and she was considered eligible for systemic therapy. She received six cycles of dose-reduced R-CHOP chemotherapy, with the CHOP components reduced to 50%, and she thus achieved a complete remission. Remission was subsequently maintained. Seven years later, she was emergently admitted because of difficulty in ambulation. Computed tomography revealed wall thickening of the ascending colon, intra-abdominal and mediastinal lymphadenopathy, and a hepatic mass. Elevated serum levels of CA19-9 and CEA were observed, and ascending colon cancer with multiple metastases was strongly suspected. As she was not a candidate for active treatment, she was discharged with arrangements for home-based care and she died on the same day that she left the hospital. Previous studies have reported 2-year overall survival and progression-free survival rates of 59% and 47%, respectively, in patients aged ≥ 80 years with DLBCL treated with dose-reduced R-CHOP therapy. This case emphasizes that DLBCL can be effectively treated even in very elderly patients, thus highlighting the importance of an accurate diagnosis and treatment considerations.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234427/",
+    "searches": [
+      "lung-nonpharm"
+    ],
+    "keys": [
+      "pmid:43234427",
+      "doi:10.3143/geriatrics.63.340"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43239694",
+    "doi": "10.1080/09205063.2026.2782839",
+    "pmcid": "",
+    "title": "Comparative cellular uptake and anticancer activity of D-mannose-stearylamine conjugation versus stearylamine surface functionalization in colchicine-loaded phospholipid-enriched polymeric mixed micelles: a comparative in vitro study in A549 lung cancer cells.",
+    "authors": "Gamil GH, Basalious EB, Latif R et al.",
+    "journal": "J Biomater Sci Polym Ed",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "Targeted nanocarrier systems have gained considerable attention for improving the therapeutic index of anticancer agents by enhancing tumor selectivity and reducing systemic toxicity. Colchicine exhibits promising anticancer activity; however, its clinical use is limited by poor selectivity and significant adverse effects. colchicine-loaded phospholipid-enriched polymeric mixed micelles (COL-PPM) was formulated for the active targeting of lung cancer. Owing to its positive charge, stearylamine was employed for the surface functionalization of the polymeric micelles to interact with negatively charged phosphatidylserine which is preferentially expressed on the surface of malignant cells.To target mannose receptor (CD206), mannose-stearylamine conjugate (NODM) was synthesized, where stearylamine served as a hydrophobic linker anchoring mannose onto the micellar surface. Formation of the conjugate was confirmed using FTIR,1H NMR, and DSC. Thus, two ligand-decorated micellar systems were prepared and characterized for particle size, polydispersity index, zeta potential, and in vitro drug release. The micelles exhibited nanoscale size, narrow distribution, plausible surface charge, and controlled drug release. A comparative in vitro evaluation using the A549 cell line demonstrated that stearylamine-decorated micelles (SA-PPM) and NODM-decorated micelles (NODM-PPM) exhibited significantly lower IC50 than free colchicine (14.6% and 40.1%, respectively). Both consolidated better cellular internalization and microtubule depolymerization, with NODM-PPM showing superior activity. SA-PPM and NODM-PPM increased Bax expression by 1.25- and 2.74-fold while reduced Bcl-2 expression by 1.4- and 4.21-fold, respectively. Although both systems affirmed enhanced apoptosis in A549 cells, however NODM-PPM showed superior activity. Thus, mannose might highly contribute in resuscitating colchicine repurposing for lung cancer through an efficient nanocarrier system.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239694/",
+    "searches": [
+      "lung-repurposed"
+    ],
+    "keys": [
+      "pmid:43239694",
+      "doi:10.1080/09205063.2026.2782839"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43238198",
+    "doi": "10.3390/cells15242296",
+    "pmcid": "",
+    "title": "Rethinking Therapeutic Strategies for KRAS-Mutant Cancers: The Promise of Drug Repurposing.",
+    "authors": "Larsen ME, Lyu H, Liu B",
+    "journal": "Cells",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "abstract": "KRAS is a major oncogenic driver in non-small cell lung, pancreatic, and colorectal cancers. Although KRAS G12C inhibitors represent a therapeutic advancement, responses remain modest and resistance commonly develops. Drug repurposing may offer a rapid strategy to expand treatment options. This review summarizes preclinical evidence for repurposed agents targeting KRAS signaling or KRAS-driven vulnerabilities, including metabolism, oxidative stress, autophagy, and immune signaling. Further, this review highlights artificial intelligence (AI)-based approaches for identifying potential candidates and critically evaluates the translational potential of each drug class, noting that computational predictions require experimental validation. Collectively, drug repurposing may provide a mechanistically diverse and clinically accessible strategy to address the persistent unmet need in KRAS-mutant cancers, with chloroquine/hydroxychloroquine, statins (prenylation inhibitors), and deubiquitinase inhibitors emerging as potential candidates for biomarker-driven, mutation-stratified clinical investigation; however, the supporting evidence is predominantly preclinical, and clinical validation in KRAS-mutant cancers is still lacking. This review is based on literature searches of PubMed using a combination of the terms \"KRAS,\" \"drug repurposing\", and the name of individual drugs or classes (e.g., metformin). Studies were included if they reported activity of an approved or experimental compound in KRAS-mutant cancer models or patients. Selection was guided by mechanistic relevance and strength of evidence, and some relevant studies may have been omitted.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238198/",
+    "searches": [
+      "lung-repurposed",
+      "nsclc-drivers"
+    ],
+    "keys": [
+      "pmid:43238198",
+      "doi:10.3390/cells15242296"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43238132",
+    "doi": "10.3390/antib15060116",
+    "pmcid": "",
+    "title": "Bispecific Antibody-Mediated Co-Phagocytosis: A Strategy to Remodel the Tumor Microenvironment and Augment Natural and Engineered T Cell Therapies for Solid Tumors.",
+    "authors": "Fan Z",
+    "journal": "Antibodies (Basel)",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Free-floating immunosuppressive soluble factors in the tumor microenvironment (TME) are major contributors to the inhibition of immune cell therapies. The conventional soluble factor-neutralizing antibody strategy is often limited in achieving sustained effects due to the continuous replenishment of these soluble factors within the TME and a lack of effective clearance mechanisms mediated by conventional neutralizing antibodies.\nOBJECTIVE: This perspective introduces a bispecific antibody (BsAb) strategy to drive a cellular process termed co-phagocytosis, converting nanometer-scale immunosuppressive soluble factors in the TME into cancer cell-associated targets for effective clearance via antibody-dependent cellular phagocytosis (ADCP). Methods/Discussion: By anchoring these soluble factors onto targeted cancer cell membranes, BsAbs induce robust Fc-receptor clustering on tumor-associated macrophages (TAMs) to initiate a phagocytic process. This unique ADCP mechanism leverages an overexpressed cancer cell target and the abundance of TAMs in the TME to degrade the co-targeted complexes, in addition to driving receptor-mediated internalization of the soluble factors through endocytosis. This localized dual-clearance can break the unproductive kinetic equilibrium between the antibody-bound and free-floating soluble factors, generating a \"sink effect\" that may enhance local clearance of these immunosuppressive soluble factors from the TME. Optimized structural configuration of the BsAb format, alongside strategic combination therapies targeting phagocytic checkpoints and sequential administration windows to potentiate engineered T cell therapies, such as CAR-T cell therapy, are discussed.\nCONCLUSIONS: Developing this molecular cleaner platform requires strategic bispecific formatting and Fc-engineering to maximize the intratumoral \"sink effect\" while minimizing systemic cytotoxicity. This BsAb strategy should be evaluated as a new approach to potentiate engineered T cell therapy and other cancer immunotherapies for solid tumors.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238132/",
+    "searches": [
+      "car-t-solid"
+    ],
+    "keys": [
+      "pmid:43238132",
+      "doi:10.3390/antib15060116"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43236479",
+    "doi": "10.3389/fimmu.2026.2031061",
+    "pmcid": "PMC13897143",
+    "title": "Antigen discovery for solid-tumor CAR-T cell therapy: from differential expression to tumor-specific biological identity.",
+    "authors": "Gao Y, Wang X, Gu B et al.",
+    "journal": "Front Immunol",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "abstract": "Chimeric antigen receptor T-cell (CAR-T) therapy has achieved substantial clinical success in hematological malignancies, but its application to solid tumors remains limited by several barriers, including the difficulty of identifying suitable target antigens. Conventional antigen discovery frequently begins with differential expression between malignant and normal tissues. Although this approach is valuable for candidate identification, expression abundance alone does not establish tumor-selective CAR recognition or an acceptable therapeutic window. Conversely, tumor-associated molecular abnormalities may provide greater biological specificity without necessarily generating accessible cell-surface epitopes. This Review examines antigen-discovery strategies spanning tumor-associated antigens, tumor-specific molecular alterations, and aberrant molecular states arising from RNA processing, post-translational modifications, and protein conformation. We critically discuss representative clinical evidence, including therapeutic responses and safety limitations, and distinguish molecular observations from preclinical CAR validation and clinical findings. We also consider how multi-omics and AI-assisted approaches may support candidate prioritization, while highlighting limitations in data integration, normal-tissue representation, and functional validation. Building on these observations, we present tumor-specific biological identity as an integrative framework encompassing cellular source, the biological basis of tumor selectivity, and CAR-relevant therapeutic properties. Rather than introducing a new antigen category or a validated predictive algorithm, this framework aims to organize evidence, identify validation gaps, and support more transparent assessment of candidate targets. Its incremental value over established selection approaches remains to be determined through independent and functional validation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236479/",
+    "searches": [
+      "car-t-solid"
+    ],
+    "keys": [
+      "pmid:43236479",
+      "doi:10.3389/fimmu.2026.2031061"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43236193",
+    "doi": "10.3389/fimmu.2026.2040458",
+    "pmcid": "PMC13896444",
+    "title": "Enhancing CAR-T cells against solid tumors through transcription factor engineering.",
+    "authors": "Ci M, Yuan J, Liu X et al.",
+    "journal": "Front Immunol",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "abstract": "Chimeric antigen receptor (CAR) T cell therapy has achieved notable breakthroughs in hematological malignancies. However, its application in solid tumors remains constrained by multiple obstacles, including the immunosuppressive tumor microenvironment (TME), T cell exhaustion, and inadequate persistence. Transcription factors act as central hubs in gene regulatory networks, orchestrating T cell fate and antitumor efficacy. Their pivotal role renders them attractive targets for overcoming current therapeutic bottlenecks. This review systematically examines the multifaceted regulatory functions of transcription factors in CAR-T cells, encompassing signal transduction, cell proliferation, and lineage specification. Importantly, we highlight that modulating these transcription factors holds great promise for enhancing CAR-T cell efficacy against solid tumors.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236193/",
+    "searches": [
+      "car-t-solid"
+    ],
+    "keys": [
+      "pmid:43236193",
+      "doi:10.3389/fimmu.2026.2040458"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43235413",
+    "doi": "10.1186/s12967-026-09032-x",
+    "pmcid": "",
+    "title": "Biparatopic CAR-T cells targeting full-length MUC1 and truncated MUC1β circumvent MUC1α shedding in ovarian cancer.",
+    "authors": "Ge Y, Zhang Y, Li X et al.",
+    "journal": "J Transl Med",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: MUC1 is a transmembrane protein consisting of α and β subunits and is overexpressed in many cancers. Most MUC1-targeted CAR-T strategies focus on the shed-prone MUC1α subunit, making them potentially vulnerable to epitope loss after MUC1α shedding. Meanwhile, neoepitopes on the membrane-retained truncated MUC1β exposed after MUC1α shedding have received relatively limited attention. Here, we report the first biparatopic CAR targeting both full-length MUC1 and truncated MUC1β.\nMETHODS: We screened alpaca immune antibody libraries to isolate an antibody targeting truncated MUC1β. We performed multiplex immunohistochemistry with two antibodies recognizing truncated MUC1β and tumor-associated MUC1α glycoforms respectively in ovarian cancer tissues, to define MUC1 forms in situ. We then engineered MUC1 biparatopic CAR-T cells targeting both full-length MUC1 and truncated MUC1β, and examined their functionality in ovarian cancer cell lines in vitro, in vivo xenograft models, and patient-derived tumor-like cell clusters. We also evaluated the impact of soluble MUC1α on MUC1 biparatopic CAR-T cells.\nRESULTS: We found that MUC1 commonly exists in a partially shed state, with co-occurrence of full-length MUC1 and truncated MUC1β in ovarian cancer tissue. In vitro, MUC1 biparatopic CAR-T cells showed broader target coverage, efficiently recognizing and killing MUC1-positive ovarian cancer cells regardless of whether MUC1 was present as full-length MUC1 alone, truncated MUC1β alone, or both, whereas monospecific CAR-T cell killed only target cells displaying its corresponding epitope. MUC1 biparatopic CAR-T cells also showed higher cytotoxicity and cytokine release against targets co-expressing full-length MUC1 and truncated MUC1β. Notably, soluble CA153 did not impair the killing ability of MUC1 biparatopic CAR-T cells and instead induced CAR-T activation. MUC1 biparatopic CAR-T cells exhibited superior tumor control in ovarian tumor xenografts and enhanced activity against ovarian cancer patient-derived tumor-like cell clusters.\nCONCLUSIONS: Our study establishes partial MUC1α shedding as a prevalent and exploitable feature of ovarian cancer, and supports biparatopic CAR targeting full-length MUC1 and shedding-exposed truncated MUC1β as a promising strategy to circumvent antigen shedding-mediated escape in MUC1-positive ovarian cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235413/",
+    "searches": [
+      "car-t-solid"
+    ],
+    "keys": [
+      "pmid:43235413",
+      "doi:10.1186/s12967-026-09032-x"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43233977",
+    "doi": "10.1016/j.cell.2026.11.036",
+    "pmcid": "",
+    "title": "Exhaustion-proof TCR-T cells for solid tumors through recalibration of TCR signaling.",
+    "authors": "Wang K, Li G, Huang W et al.",
+    "journal": "Cell",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "T cell receptor-engineered T cell (TCR-T) therapy holds great promise for treating solid tumors, highlighted by the FDA-approved Afami-cel, but its clinical efficacy remains hindered by T cell exhaustion driven by chronic antigen stimulation within the tumor microenvironment. Here, we present a strategy to optimize T cell antigen receptor (TCR) signaling by systematically engineering the diverse signaling modules of the CD3ζ chain, including immunoreceptor tyrosine-based activation motifs (ITAMs), basic-rich sequences (BRSs), and ubiquitination sites. Through in vivo high-throughput screening of primary TCR-T cells, we identified a CD3ζ variant with inactivation of the distal ITAM (ITAM M3) that achieves an optimal balance between effector function and exhaustion resistance. Under chronic antigen stimulation, ITAM M3 TCR-T cells exhibited enhanced proliferation, sustained cytotoxicity, and reduced exhaustion phenotypes. In multiple solid tumor models, ITAM M3 conferred superior antitumor efficacy compared with conventional TCR-T cells. Together, our findings establish a broadly applicable approach to enhance TCR-T cell functionality for improving TCR-T therapy across diverse solid tumor indications.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233977/",
+    "searches": [
+      "car-t-solid"
+    ],
+    "keys": [
+      "pmid:43233977",
+      "doi:10.1016/j.cell.2026.11.036"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43233967",
+    "doi": "10.1016/j.medj.2026.101391",
+    "pmcid": "",
+    "title": "Phase 1/2a trial of IMC002, VHH-based anti-CLDN18.2 CAR-T in advanced gastric/gastroesophageal junction adenocarcinoma and pancreatic cancers.",
+    "authors": "Li C, Gou H, Fang W et al.",
+    "journal": "Med",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Claudin 18.2 (CLDN18.2) is an established therapeutic target in gastric cancer/gastroesophageal junction (GC/GEJ) adenocarcinoma and pancreatic cancer (PC). We evaluated the safety and preliminary efficacy of IMC002, a CLDN18.2-targeted chimeric antigen receptor T cell therapy.\nMETHODS: This open-label, multicenter, phase 1/2a trial (NCT05946226) enrolled adults with previously treated, unresectable locally advanced or metastatic CLDN18.2-positive GC/GEJ or PC at eight hospitals in China. Following lymphodepletion, patients received one intravenous infusion of IMC002 (1.0 × 108, 2.5 × 108, or 5.0 × 108 cells). The primary outcome was dose-limiting toxicity within 28 days. Secondary outcomes included safety, antitumor activity, and cellular kinetics.\nFINDINGS: By December 31, 2025, 29 patients received IMC002 (18 with GC/GEJ; 11 with PC). The median follow-up was 7.1 months. No dose-limiting toxicities, grade ≥3 cytokine release syndrome, immune effector cell-associated neurotoxicity syndrome, or treatment-related deaths occurred. Grade ≥3 treatment-related adverse events were predominantly hematological. The objective response rate was 48.3% (95% confidence interval [CI], 29.4-67.5), and the disease control rate was 93.1% (77.2-99.2). Median progression-free survival was 4.3 months (95% CI, 3.9-5.8), and median overall survival was 10.3 months (6.6-not estimable). Among patients with GC/GEJ (n = 18), the objective response rate was 66.7% (95% CI, 41.0-86.7). The recommended phase 2 dose was 2.5 × 108 cells.\nCONCLUSIONS: In this non-randomized phase 1/2a study, IMC002 showed manageable safety and encouraging preliminary efficacy, particularly in CLDN18.2-positive GC/GEJ, warranting further investigation.\nFUNDING: This study was sponsored by Shenzhen Immunofoco Biotechnology Co., Ltd. This trial was funded by the Noncommunicable Chronic Diseases-National Science and Technology Major Project (no. 2024ZD0520600).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233967/",
+    "searches": [
+      "car-t-solid"
+    ],
+    "keys": [
+      "pmid:43233967",
+      "doi:10.1016/j.medj.2026.101391"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43233723",
+    "doi": "10.1016/j.mam.2026.101541",
+    "pmcid": "",
+    "title": "High-grade glioma in the era of precision oncology: Molecular classification, biology and therapeutic targeting.",
+    "authors": "Mattis NS, Hughes T, Wilson S et al.",
+    "journal": "Mol Aspects Med",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "abstract": "This review summarises the evolving molecular classification of high-grade glioma (HGG) and examines how advances in tumour biology are shaping precision oncology approaches for both adult- and paediatric-type disease. The 2021 World Health Organization classification of central nervous system tumours introduced an integrated molecular framework, redefining HGG into biologically-distinct entities, characterised by recurrent genomic and epigenetic alterations. Major molecular subgroups which affect adults are IDH-wildtype glioblastoma, IDH-mutant astrocytoma and IDH-mutant, 1p/19q-codeleted oligodendroglioma. The major subgroups which affect children and young adults are diffuse midline glioma (H3 K27-altered), diffuse hemispheric glioma (H3 G34-mutant), paediatric-type diffuse HGG (H3- and IDH-wildtype) and infant-type hemispheric glioma. We review the biological consequences of each defining molecular alterations, including dysregulated chromatin remodelling, aberrant telomere maintenance, metabolic reprogramming, and disruption of cell-cycle control. Emerging targeted therapeutic strategies are discussed, including novel small molecule inhibitors, epigenetic therapies, and immunotherapeutic approaches (such as chimeric antigen receptor T-cell therapy). The early clinical success and approval of dordaviprone (ONC201) for some H3K27M diffuse midline gliomas - as well as agents for some molecularly-defined low grade glioma subtypes - demonstrate the translational potential of molecularly-guided treatment. However, therapeutic resistance, tumour heterogeneity, and limited blood-brain barrier penetration remain major challenges. Continued integration of basic science research, genomic profiling, epigenetic analysis, and biomarker-driven clinical trials will be essential for developing subtype-specific treatment strategies and improving outcomes for patients affected by these highly aggressive brain tumours.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233723/",
+    "searches": [
+      "car-t-solid"
+    ],
+    "keys": [
+      "pmid:43233723",
+      "doi:10.1016/j.mam.2026.101541"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43233564",
+    "doi": "10.1016/j.biomaterials.2026.124842",
+    "pmcid": "",
+    "title": "In situ engineering of M-MDSCs into CAR-M-like myeloid cells by a transformable supramolecular nano-immunoengager for glioma therapy.",
+    "authors": "Chen Y, Xiong Y, Wang Y et al.",
+    "journal": "Biomaterials",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "Glioma remains highly resistant to immunotherapy, largely owing to the blood-brain tumor barrier, limited effector-cell infiltration, and a myeloid-dominated immunosuppressive microenvironment. Although monocytic myeloid-derived suppressor cells (M-MDSCs) are typically tumor-promoting, their intrinsic glioma-homing capacity makes them attractive substrates for in situ reprogramming. Here, we report a transformable nano-immunoengager (NIE) that converts suppressive M-MDSCs into chimeric antigen receptor macrophage (CAR-M)-like, tumor-engaging myeloid cells in situ, without genetic engineering. Constructed from peptide amphiphile modules, NIE self-assembles into nanoparticles and, upon exposure to tumor-associated protein cues, transformed into nanofibers. NIE efficiently coated M-MDSCs, displayed prolonged surface retention, and formed a bispecific interface that bridged M-MDSCs to IL-13Rα2-overexpressing GL261 glioma cells. Subsequent esterase-responsive release of the TLR7/8 agonist R848 reprogrammed M-MDSCs into F4/80+iNOShighCD86+ M1-like cells without upregulating ARG1. In an orthotopic GL261-luc glioma model, intravenously administered NIE accumulated and persisted in the tumor-bearing brain, significantly suppressed intracranial tumor growth, extended survival, and showed favorable systemic safety. Mechanistically, NIE reduced the immunosuppressive MDSC/M-MDSC burden in the blood, spleen, and tumor while enhancing M1-like tumor-associated macrophage (TAM) polarization, NK cell and CD8+ T cell infiltration, and pro-inflammatory cytokine production. Collectively, this study establishes a supramolecular, non-genetic CAR-M-like strategy that reprograms endogenous suppressive myeloid cells into tumor-reactive effectors, remodeling an immunologically cold glioma into an immune-activated microenvironment.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233564/",
+    "searches": [
+      "car-t-solid"
+    ],
+    "keys": [
+      "pmid:43233564",
+      "doi:10.1016/j.biomaterials.2026.124842"
+    ]
+  },
+  {
+    "source": "feed",
+    "feed": "http://connect.biorxiv.org/biorxiv_xml.php?subject=cancer_biology",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774269v1?rss=1",
+    "doi": "10.64898/2026.12.17.774269",
+    "title": "Dubermatinib radiosensitises tumour models through AXL-independent AURKB inhibition in a p53-dependent manner",
+    "summary": "Dubermatinib (TP-0903) is a clinical-stage inhibitor developed against AXL. Whether it modifies the cellular response to ionising radiation, and through which target, is unknown. Here we show that dubermatinib is a potent radiosensitiser whose activity tracks with TP53 status rather than tumour type. Dubermatinib reduced the surviving fraction at 2 Gy from 0.76 to 0.43 in TP53 wild-type colorectal HCT 116 cells and from 0.66 to 0.39 in lung A549 cells, while leaving TP53-mutant HT-29 and TP53-null H1299 cells, of the same two tissue origins, unaffected. shRNA-mediated AXL depletion did not abolish radiosensitisation, and neither the early DNA damage response nor the candidate off-target CDK7 was involved. Instead, dubermatinib produced an Aurora kinase B (AURKB) phenotype: G2/M arrest with polyploidy, loss of histone H3 phosphorylation with preserved phosphorylation of the AURKA substrate Merlin, and radiosensitisation quantitatively indistinguishable from the selective AURKB inhibitor barasertib. Using isogenic HCT 116 p53+/+ and p53-/- cells and TP53 silencing in A549, we establish that functional p53 is required. Dubermatinib raised p53 protein without altering TP53 mRNA, consistent with relief of AURKB-dependent p53 turnover. Activity was retained in an HCT 116 model of acquired radioresistance, in three-dimensional culture and in patient-derived colorectal organoids, where radiosensitisation was confined to the TP53 wild-type lines. Dubermatinib therefore behaves as an AURKB-directed rather than an AXL-directed radiosensitiser, and TP53 status is a candidate biomarker for selecting patients for its combination with radiotherapy.",
+    "published": "2026-12-23",
+    "searches": [
+      "preprints"
+    ],
+    "keys": [
+      "doi:10.64898/2026.12.17.774269",
+      "url:https://www.biorxiv.org/content/10.64898/2026.12.17.774269v1?rss=1"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43238031",
+    "doi": "10.3390/curroncol33120759",
+    "pmcid": "",
+    "title": "Rapid Crizotinib Response in Rare BAIAP2L1::MET Fusion-Positive Advanced Non-Small-Cell Lung Cancer with Concomitant TP53 Mutation: A Case Report.",
+    "authors": "Barkhouse K, Khan SR, Hadi DK et al.",
+    "journal": "Curr Oncol",
+    "year": "2026",
+    "pub_types": [
+      "Case Reports",
+      "Journal Article"
+    ],
+    "abstract": "Lung cancer is a leading cause of cancer-related mortality in Canada and globally. Non-small-cell lung cancer (NSCLC) represents most cases, with advanced NSCLC having a five-year net survival rate below 10%. Molecular testing is now standard at diagnosis to guide targeted therapy. Evidence supporting targeted treatment for rare mutations such as MET abnormalities remains limited. Among these, the rarest MET abnormalities driving NSCLCs are MET gene fusions, which are detectable in only about 0.2-0.5% of cases. This case report details a patient with stage IV lung adenocarcinoma harboring a rare BAIAP2L1::MET fusion and a TP53 mutation. The patient did not respond to chemo-immunotherapy but showed a rapid clinical response to crizotinib that lasted for three months before transitioning to palliative management and passing away from cardiopulmonary failure. This report highlights the importance of next-generation sequencing in identifying actionable mutations, adds to the literature on crizotinib use in rare MET fusion lung adenocarcinomas, and demonstrates the role of patient access programs and equitable drug access in promoting the humanistic values of equity, dignity, and right-to-care in oncologic treatment.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238031/",
+    "searches": [
+      "nsclc-drivers"
+    ],
+    "keys": [
+      "pmid:43238031",
+      "doi:10.3390/curroncol33120759"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43234833",
+    "doi": "10.1038/s41419-026-09321-9",
+    "pmcid": "",
+    "title": "BMF deficiency promotes drug-tolerant persister cell formation in ALK/ROS1-positive lung cancer.",
+    "authors": "Utsumi T, Nagasaka M, Azuma H et al.",
+    "journal": "Cell Death Dis",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "Non-small cell lung cancer (NSCLC) patients with anaplastic lymphoma kinase (ALK)-fusion oncogene respond remarkably well to ALK-tyrosine kinase inhibitor (ALK-TKI) therapies. However, the emergence of resistance remains a major challenge in long-term ALK-TKI treatment. The aim of this study was to elucidate the factors contributing to the formation of drug-tolerant persister cells (DTPs) in ALK-positive lung cancer and to explore therapeutic strategies for targeting these cells. To this end, we performed genome-wide CRISPR-Cas9 knockout screening using patient-derived ALK-positive NSCLC cells. This screening identified the apoptosis-associated factor BMF as a key regulator of DTP formation. BMF expression increased within 24 h of ALK-TKI treatment or dual ERK and PI3K pathway inhibition. BMF-knockout cells exhibited impaired apoptosis and an increased DTP population following ALK-TKI treatment. This suggests that BMF plays a pivotal role in ALK-TKI-induced apoptosis induction. Pharmacological inhibition or siRNA-mediated knockdown of MCL-1 with ALK-TKI treatment effectively induced apoptosis and eliminated BMF knocked-out cells. Furthermore, siRNA-mediated knockdown of the transcription factor FOXO1 increased BMF expression, suggesting that FOXO1-mediated signaling contributes to the suppression of BMF. Thus, FOXO1 inhibition could enhance the efficacy of ALK-targeted therapies. Notably, the role of BMF observed in ALK-positive lung cancer models was recapitulated in ROS1-positive cell lines. Overall, BMF plays a critical role in apoptosis induction and is upregulated during targeted therapy for ALK/ROS1-positive lung cancer. BMF loss promotes DTP formation and contributes to therapeutic resistance. Targeting MCL-1 or FOXO1 may be a promising strategy for eliminating DTP cells and enhancing the efficacy of ALK/ROS1-TKIs.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234833/",
+    "searches": [
+      "nsclc-drivers"
+    ],
+    "keys": [
+      "pmid:43234833",
+      "doi:10.1038/s41419-026-09321-9"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43239095",
+    "doi": "10.3390/nano16241641",
+    "pmcid": "",
+    "title": "Harnessing Trap States for Low-Voltage Resistive Switching in V-Doped MoS2 Synaptic Memristors.",
+    "authors": "Kim GB, Kang GH, Moon SH et al.",
+    "journal": "Nanomaterials (Basel)",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "Trap states in resistive switching devices are usually suppressed as sources of leakage and variability. Here, we deliberately introduce trap states into MoS2 via vanadium (V) doping to lower the operating voltage of resistive random-access memory (ReRAM). In solution-processed V-doped MoS2 films, X-ray photoelectron spectroscopy (XPS) and ultraviolet photoelectron spectroscopy (UPS) revealed a Fermi-level shift toward the valence band, and ultraviolet-visible (UV-Vis) and photoluminescence spectroscopy indicated V-related in-gap states. In Al/AlOx/MoS2/graphene devices, V doping reduced the SET and RESET voltages by 28% and 52%, respectively, and, together with the lower compliance current at which the doped device can be operated, lowered the switching energies by 96% and 98%. High-resistance-state conduction changed from Child's-law space-charge-limited conduction (SCLC) to trap-controlled SCLC, and the effective activation energy decreased from 0.11-0.18 to 0.02-0.06 eV. We attribute the low-voltage switching to this trap-mediated transport together with a defect environment favoring filament formation. The device also showed gradual potentiation and depression under 80 consecutive pulses, and a network simulation informed by the measured curve achieved 83.1% accuracy in Fashion-MNIST classification, with sensitivity analyses identifying update asymmetry as the main accuracy-limiting factor. Much as brain-derived neurotrophic factor strengthens existing synapses, V doping reshapes charge transport without altering the device architecture, offering a trap-harnessing strategy for low-power two-dimensional neuromorphic hardware.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239095/",
+    "searches": [
+      "sclc"
+    ],
+    "keys": [
+      "pmid:43239095",
+      "doi:10.3390/nano16241641"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43238044",
+    "doi": "10.3390/curroncol33120772",
+    "pmcid": "",
+    "title": "Complete Metabolic Response to FOLFOX-Nivolumab in Microsatellite-Stable Metastatic Gastric Adenocarcinoma.",
+    "authors": "Lima C, Simas A, Leite M et al.",
+    "journal": "Curr Oncol",
+    "year": "2026",
+    "pub_types": [
+      "Case Reports",
+      "Journal Article"
+    ],
+    "abstract": "Metastatic gastric adenocarcinoma has a poor prognosis, and complete responses are uncommon, particularly in mismatch repair-proficient (pMMR) tumors. We report the case of a 41-year-old woman, a survivor of childhood acute lymphoblastic leukemia and of a typical pulmonary carcinoid tumor treated with left pneumonectomy, who presented with leukocytosis, thrombocytosis, and abdominal lymphadenopathy. Workup revealed a stage IV poorly differentiated gastric adenocarcinoma with hepatic and extensive lymph node metastases. The tumor was human epidermal growth factor receptor 2 (HER2)-negative and pMMR on immunohistochemistry, and therefore considered microsatellite-stable, with a programmed death-ligand 1 (PD-L1) combined positive score (CPS) of 95. First-line FOLFOX (folinic acid, 5-fluorouracil, and oxaliplatin) was started, and nivolumab was added from cycle three. Treatment was complicated by grade two peripheral neuropathy, an infusion-related reaction, and immune-mediated central adrenal insufficiency. Positron emission tomography-computed tomography (PET-CT) at 12 months showed a complete metabolic response, and a biopsy of the gastric scar was negative. At 19 months from treatment initiation, the patient remains without evidence of disease on nivolumab maintenance. This case illustrates individualized decision-making after a profound response to chemoimmunotherapy, including the management of immune-related endocrine toxicity and the uncertain role of conversion surgery.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238044/",
+    "searches": [
+      "sclc"
+    ],
+    "keys": [
+      "pmid:43238044",
+      "doi:10.3390/curroncol33120772"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43238039",
+    "doi": "10.3390/curroncol33120767",
+    "pmcid": "",
+    "title": "Implementation of T-Cell-Engaging Antibody Therapy at a Regional Cancer Centre: A Quality Improvement Project to Improve Access for Patients in Northern Ontario.",
+    "authors": "Gopalakrishnan S, Jani P, Desmarais G et al.",
+    "journal": "Curr Oncol",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "T-cell-engaging antibody (TCEA) therapy is an effective off-the-shelf immunotherapy for relapsed/refractory multiple myeloma (MM), large B-cell lymphoma (LBCL), and small cell lung cancer (SCLC), but delivery in Canada has been centralized at tertiary academic centres, imposing major travel burdens on Northern Ontario patients. Using the Model for Improvement and iterative Plan-Do-Study-Act (PDSA) cycles (February 2024-February 2026), we implemented a standardized TCEA program at the Northeast Cancer Centre (NECC) in Sudbury, featuring ASTCT-aligned electronic order sets, a 48 h hold bed, direct admission bypassing the Emergency Department (ED), and satellite maintenance transitions. Twenty-seven patients initiated therapy: teclistamab (n = 9), glofitamab (n = 5), epcoritamab (n = 3), and tarlatamab (n = 10). Ramp-up completion was 85.2% (23/27). Cytokine release syndrome (CRS) occurred in 59.3% (Grade 1: 25.9%; Grade 2: 22.2%; Grade 3: 11.1%; Grade 4: 0%), and immune effector cell-associated neurotoxicity syndrome (ICANS) in 7.4% (all Grade 1), with zero ICU transfers or unplanned ED visits during ramp-up. Median decision-to-first-dose time was 15 days, and median inpatient stay was 10 days. Local delivery saved a median of 780 km round-trip per patient (17,560 km cumulative for Cycle 1), demonstrating safe, feasible regional TCEA care.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238039/",
+    "searches": [
+      "sclc"
+    ],
+    "keys": [
+      "pmid:43238039",
+      "doi:10.3390/curroncol33120767"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43236408",
+    "doi": "10.1093/pcmedi/pbag039",
+    "pmcid": "PMC13897114",
+    "title": "Histological transformation as a manifestation of lineage plasticity in cancer.",
+    "authors": "Li H, Zhang W, Li G et al.",
+    "journal": "Precis Clin Med",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "abstract": "Histological transformation, the most severe manifestation of lineage plasticity, drives resistance to targeted agents, androgen receptor pathway inhibitors, and immune checkpoint blockade. This review synthesizes cross-organ evidence on neuroendocrine transformation in lung, prostate, and gastrointestinal cancers, plus squamous, sarcomatoid, and large-cell neuroendocrine changes. We frame transformation as a continuum of phenotypic states from original histology through mixed tumors to fully converted states, whereas clonal origin, supported by shared truncal mutations, and systematic directional evidence define the path selected. Gastric mixed adeno-neuroendocrine carcinoma serves as a counterexample of dual histologies coexisting without therapeutic pressure. Functional loss of TP53 and Rb pathway provides permissive competence rather than deterministic commitment. Within this permissive state, convergent regulators, including MYC paralogs (MYC, MYCN, and MYCL), SOX, ASCL1/NEUROD1, FOXA2, YAP1, Notch, together with epigenetic modifiers and signaling/microenvironmental signals shape the eventual phenotype. We use a \"license versus execution\" framework to distinguish the permissive genotype that enables lineage exit from the events that determine the endpoint. Therapeutic strategies targeting epigenetic regulation, signaling, NE-specific vulnerabilities, differentiation, and immunity are discussed. Transformed tumors differ from de novo tumors in subtype composition and treatment response, requiring an integrated framework for interception and overcoming resistance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236408/",
+    "searches": [
+      "sclc"
+    ],
+    "keys": [
+      "pmid:43236408",
+      "doi:10.1093/pcmedi/pbag039"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43236353",
+    "doi": "10.1155/crh/1354638",
+    "pmcid": "PMC13896888",
+    "title": "Triple Primary Malignancies in a Patient With Multiple Myeloma: A Case Report of Subsequent Small-Cell Lung Cancer and Esophageal Squamous Cell Carcinoma.",
+    "authors": "Wang J, Zhang Y, You J et al.",
+    "journal": "Case Rep Hematol",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "We report a rare case of triple primary malignancies in a patient with multiple myeloma (MM), in whom small-cell lung cancer (SCLC) and esophageal squamous cell carcinoma (ESCC) developed sequentially within 6 months during maintenance therapy. After achieving a partial response to MM treatment, the patient continued oral thalidomide maintenance. During follow-up, extensive-stage SCLC was diagnosed in December 2019, followed within 6 months by poorly differentiated squamous cell carcinoma of the mid-esophagus. This case highlights the diagnostic challenges of distinguishing multiple primary malignancies from metastasis or relapse when lesions arise at different sites over a short interval. Integrated assessment of histopathology, immunophenotyping, and imaging findings was essential for diagnostic clarification and treatment planning. The occurrence of multiple primary malignancies in MM may be related to the combined effects of disease-related immune dysregulation and treatment exposure. Given the lack of standardized management, an individualized multidisciplinary approach is required, with priority given to symptom control, disease burden, and quality of life.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236353/",
+    "searches": [
+      "sclc"
+    ],
+    "keys": [
+      "pmid:43236353",
+      "doi:10.1155/crh/1354638"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43236330",
+    "doi": "10.1155/crid/9957222",
+    "pmcid": "PMC13896892",
+    "title": "Synchronous Brain and Gingival Metastases From Small Cell Lung Carcinoma Presenting as a Rapidly Growing Gingival Mass: A Case Report.",
+    "authors": "Doğan A, Naralan ME, Akın M et al.",
+    "journal": "Case Rep Dent",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "INTRODUCTION: Gingival metastasis from small-cell lung carcinoma (SCLC) may resemble a reactive lesion. Distinguishing it from a primary oral small-cell neuroendocrine carcinoma requires correlation of oral pathology with the prior pulmonary diagnosis and current imaging.\nCASE PRESENTATION: A 55-year-old man treated for SCLC 3 years earlier developed a painless, nonbleeding mass in the left mandibular canine-premolar gingiva over 3 weeks. Tooth extraction was deferred, and incisional biopsy revealed subepithelial infiltration by small atypical cells with nuclear molding and frequent mitoses. The tumoral cells were positive for pancytokeratin, chromogranin, synaptophysin, and thyroid transcription factor-1 (TTF-1), negative for p40, and had a Ki-67 labeling index above 80%. Review of the previous bronchoscopic specimen showed similar small-cell morphology with dense crushing artifact. Together with positron emission tomography/computed tomography showing active pulmonary disease, these findings supported gingival metastasis from SCLC. During the same diagnostic work-up, brain magnetic resonance imaging identified a frontal lobe lesion radiologically compatible with metastasis; it was not histologically confirmed. Rapid local regrowth was observed 3 weeks after biopsy. The patient was referred to Medical Oncology for evaluation of systemic therapy and to Radiation Oncology for consideration of palliative radiotherapy. He subsequently developed empyema and died 3 months after the gingival diagnosis; multiorgan failure was recorded as the cause of death.\nCONCLUSION: In this patient, biopsy before the contemplated tooth extraction established the malignant nature of a painless, nonbleeding gingival mass arising 3 years after SCLC diagnosis. Similar small-cell morphology in the gingival and previous bronchoscopic specimens, together with current imaging, supported a pulmonary origin for the oral tumor and prompted multidisciplinary assessment.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236330/",
+    "searches": [
+      "sclc"
+    ],
+    "keys": [
+      "pmid:43236330",
+      "doi:10.1155/crid/9957222"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43235682",
+    "doi": "10.3760/cma.j.cn112152-20260921-00435",
+    "pmcid": "",
+    "title": "[Protective effect of trilaciclib on chemotherapy-induced myelosuppression and its impact on healthcare resource utilization in patients with lung cancer receiving first-line chemotherapy].",
+    "authors": "Han L, Yan H, Cui XY et al.",
+    "journal": "Zhonghua Zhong Liu Za Zhi",
+    "year": "2026",
+    "pub_types": [
+      "English Abstract",
+      "Journal Article"
+    ],
+    "abstract": "Objective: To evaluate the protective effect of trilaciclib against myelosuppression and its impact on healthcare resource utilization among patients with different histologic subtypes of lung cancer receiving first-line chemotherapy. Methods: We retrospectively enrolled 79 lung cancer patients receiving first-line chemotherapy at The First Affiliated Hospital of Air Force Medical University between February 2023 and June 2024, including patients with limited-stage or extensive-stage small-cell lung cancer (SCLC) and stage Ⅲ-Ⅳ non-small-cell lung cancer (NSCLC). Patients were divided into the trilaciclib group (n=40) and control group (n=39) according to whether trilaciclib was administered before chemotherapy. The primary outcomes were the incidence and severity of chemotherapy-induced myelosuppression. Secondary outcomes included the number of hematopoietic growth factor doses [granulocyte colony-stimulating factor(G-CSF), erythropoietin, thrombopoietin], chemotherapy delay, additional hospitalization, and alopecia. Any-grade myelosuppression was defined as grade ≥1 abnormality in any of the three indicators: neutrophil count, hemoglobin or platelet. Grade ≥3 myelosuppression was defined as a grade ≥3 abnormality in any of the three indicators. Binary outcomes were analyzed using binary logistic regression to calculate odds ratio (OR). Count outcomes (number of doses of hematopoietic growth factor doses and days of chemotherapy delay) were tested and found to be overdispersed; therefore, negative binomial generalized linear regression with a log link was used to calculate incidence rate ratios (IRRs). Hospitalization costs were analyzed by Gamma generalized linear regression with a log link to calculate mean ratio. Results: Baseline hematologic parameters before chemotherapy were within the normal reference ranges in all participants. The incidence of any-grade myelosuppression was lower in the trilaciclib group than in the control group [65.0% (26/40) vs 94.9% (37/39), χ²=10.910, P＜0.001], and the advantage in reducing grade≥3 myelosuppression was more pronounced [12.5% (5/40) vs 74.4% (29/39), χ²=30.822, P＜0.001]. For individual hematologic parameters, the incidences of any-grade leukopenia, neutropenia, anemia and thrombocytopenia were all lower in the trilaciclib group than in the control group (all P＜0.05). In further analyses by histologic subtype, among SCLC patients (n=31), the incidences of any-grade and grade ≥3 myelosuppression were both lower in the trilaciclib group than in the control group (both P＜0.05). Among patients with NSCLC (n=48), the incidence of any-grade myelosuppression in the trilaciclib group was 69.2% (18/26), which was lower than 95.5% (21/22) in the control group, but the difference was not statistically significant (P=0.051); the incidence of grade≥3 myelosuppression was significantly lower in the trilaciclib group than in the control group [15.4% (4/26) vs 59.1% (13/22), χ²=9.952, P=0.002]. Patients in the trilaciclib group received fewer doses of G-CSF and thrombopoietin than those in the control group (U=467.5, P=0.001; U=613.5, P=0.020, respectively). The rate of additional hospitalization due to myelosuppression was lower in the trilaciclib group (5.0% vs 61.5%; OR=0.026, P＜0.001), and the associated hospitalization costs were significantly lower (median RMB 237.3 vs RMB 1 121.9; mean ratio=0.311, P=0.024). No significant differences were observed between the two groups in the incidence of chemotherapy delay due to myelosuppression, days of chemotherapy delay, or alopecia, nor between patients receiving primary prophylaxis and those receiving secondary prophylaxis within the trilaciclib group in the incidence of myelosuppression (all P＞0.05). Conclusions: Trilaciclib has a protective effect against myelosuppression in patients with SCLC and NSCLC receiving first-line chemotherapy, with a more prominent protective effect against severe myelosuppression, and it may reduce overall healthcare resource consumption. However, these findings require further validation in larger studies.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235682/",
+    "searches": [
+      "sclc",
+      "lung-toxicity"
+    ],
+    "keys": [
+      "pmid:43235682",
+      "doi:10.3760/cma.j.cn112152-20260921-00435"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43235327",
+    "doi": "10.1186/s12883-026-05457-5",
+    "pmcid": "PMC13897869",
+    "title": "A rapidly progressive neurological syndrome with ataxic and parkinsonian features in a patient with small-cell lung cancer and serum NFH/NFM reactivity: a case report.",
+    "authors": "Zhang H, Pang S, Zheng T et al.",
+    "journal": "BMC Neurol",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Case Reports"
+    ],
+    "abstract": "BACKGROUND: Paraneoplastic neurological syndromes are immune-mediated disorders associated with malignancy, whereas paraneoplastic parkinsonism is rare and may be misdiagnosed as idiopathic or atypical parkinsonism. The clinical significance of serum anti-neurofilament heavy chain (NFH) and anti-neurofilament medium chain (NFM) antibodies remains incompletely understood.\nCASE PRESENTATION: We report a woman in her late 60s with rapidly progressive parkinsonism who underwent clinical evaluation, serum and cerebrospinal fluid antibody testing, neuroimaging, lung biopsy, treatment, and follow-up assessment.\nRESULTS: The patient presented with gait instability, bradykinesia, rigidity, poor levodopa response, cerebellar ataxia, dysarthria, occasional choking, cognitive impairment, and behavioral abnormalities. Serum tissue-based assay showed weak, nonspecific cerebellar immunoreactivity and was interpreted as inconclusive. Cell-based assays detected serum NFH and NFM reactivity at titers of 1:100, whereas cerebrospinal fluid testing was negative. Chest CT revealed a right lower lobe mass, and lung biopsy confirmed limited-stage small-cell lung cancer. After corticosteroids, cyclophosphamide, and antitumor therapy, her neurological symptoms improved markedly, with the MDS-UPDRS Part III score decreasing from 55 to 21.\nCONCLUSIONS: Paraneoplastic parkinsonism should be considered in patients with subacute or rapidly progressive atypical parkinsonism, especially when levodopa response is poor and additional bulbar, cerebellar, or neuropsychiatric features are present. Serum NFH/NFM antibodies may provide a tumor-associated neuroimmunological clue, although their pathogenic significance remains uncertain.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235327/",
+    "searches": [
+      "sclc"
+    ],
+    "keys": [
+      "pmid:43235327",
+      "doi:10.1186/s12883-026-05457-5"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43236678",
+    "doi": "10.1016/j.xjon.2026.102117",
+    "pmcid": "PMC13898032",
+    "title": "Surgical and pathologic predictors of recurrence and survival after neoadjuvant chemoimmunotherapy and resection for non-small cell lung cancer.",
+    "authors": "Kneuertz PJ, Maréchal H, Altorki NK et al.",
+    "journal": "JTCVS Open",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "OBJECTIVE: To evaluate long-term outcomes after neoadjuvant chemoimmunotherapy (chemo-IO) for non-small cell lung cancer and define the relative impact of surgical and pathologic factors on recurrence and survival.\nMETHODS: Data from 6 centers in the United States, France, and Germany were combined for patients undergoing resection after neoadjuvant chemo-IO between 2019 and 2025. Recurrence patterns and survival were analyzed by surgical approach, extent of resection, perioperative outcomes, and pathologic response. Kaplan-Meier and Cox regression models identified factors associated with recurrence-free survival (RFS) and overall survival (OS).\nRESULTS: Among 320 patients, estimated 3-year RFS and OS were 69% (95% CI, 62-76%) and 82% (95% CI, 76-88%). Minimally invasive surgery (robotic/video-assisted thoracoscopic surgery) was used in 86%, and lobectomy was performed in 85%. A pathologic complete response occurred in 36% and was associated with excellent outcomes (3-year OS 96%). Recurrence was observed in 70 patients (21.9%), including 27 (8.5%) locoregional and 41 (12.9%) distant events. Risk increased with residual viable tumor (<5%: 13%, 5-40%: 22.5%, >40%: 35.1%; P = .001), nodal disease (40.7% vs 16%; P < .001), and positive margins (58.8% vs 19.8%; P < .001). Sublobar resection was associated with worse RFS (hazard ratio [HR], 3.3; 95% CI, 1.4-7.7). Open surgery (HR, 3.0; 95% CI, 1.5-6.1), and major complications (HR, 2.6; 95% CI, 1.3-5.2) were associated with worse OS, whereas pathologic stage remained the strongest predictor.\nCONCLUSIONS: Long-term outcomes after neoadjuvant chemo-IO are primarily driven by pathologic response. The association between open surgery and worse survival likely reflects greater residual disease burden, whereas increased recurrence after sublobar resection warrants further investigation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236678/",
+    "searches": [
+      "nsclc-immunotherapy",
+      "lung-local-therapy"
+    ],
+    "keys": [
+      "pmid:43236678",
+      "doi:10.1016/j.xjon.2026.102117"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43238982",
+    "doi": "10.3390/membranes16120424",
+    "pmcid": "",
+    "title": "Pulmonary and Tumor Membrane Barriers in Never-Smoker Lung Cancer: Structure, Transport Mechanisms and Implications for Precision Therapy.",
+    "authors": "Ramos R, Monteiro A, Sousa C et al.",
+    "journal": "Membranes (Basel)",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "abstract": "Lung cancer in never-smokers represents a distinct clinical and molecular entity, frequently associated with actionable oncogenic alterations that may guide targeted treatment. Despite substantial advances in precision oncology, therapeutic efficacy remains highly variable, highlighting the importance of factors beyond tumour genetics. Among these, membrane-dependent drug transport is emerging as a critical yet underexplored determinant of intracellular drug delivery and treatment response. This review provides an overview of the structural and functional properties of pulmonary epithelial and endothelial membranes that regulate lung cancer drug transport, with particular emphasis on never-smoker disease. Membrane composition, intercellular junctional complexes, adhesion molecules, transporter systems, endocytic pathways, and tumour microenvironment remodeling are discussed in the context of normal and malignant lung tissue. Whenever evidence is available, membrane-related differences between smoker- and never-smoker-associated tumours are highlighted, while acknowledging the current lack of comparative studies in this field. Selected small-molecule inhibitors, including saracatinib, imatinib, nilotinib, PP2, and tirbanibulin, are presented as representative compounds to illustrate membrane-dependent transport mechanisms. Finally, emerging experimental models, computational approaches, and nanotechnology-based delivery strategies are discussed as promising tools to improve intracellular drug delivery and support the development of more effective precision therapies for never-smoker NSCLC.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238982/",
+    "searches": [
+      "lung-screening"
+    ],
+    "keys": [
+      "pmid:43238982",
+      "doi:10.3390/membranes16120424"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43238898",
+    "doi": "10.3390/epidemiologia7060177",
+    "pmcid": "",
+    "title": "Chronic Respiratory Disease and Air Pollution in WHO Member States with Different Economies.",
+    "authors": "Khaltaev N, Axelrod S",
+    "journal": "Epidemiologia (Basel)",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "Background: Chronic obstructive pulmonary disease (COPD) and lung cancer are major noncommunicable diseases (NCDs) that have been addressed by the World Health Organization (WHO), with the purpose of achieving the United Nations Sustainable Development Goal 3.4: \"by the year 2030, reduce by 1/3 premature mortality from NCDs\". Air pollution control is an important factor related to chronic respiratory disease (CRD) mortality. The purpose of this study was to analyze CRD mortality attributed to air pollution globally. We also analyzed lower respiratory tract infection (LRTI) mortality since patients with CRD have a higher LRTI risk. Methods: CRD-attributed mortality assessment was undertaken using the World Bank classifications of 183 countries by income level. Results: There is a gradual increase in respiratory disease mortality attributed to air pollution from high- to lower-income countries. The highest mortality associated with household and ambient air pollution is registered for LRTI. COPD mortality associated with household air pollution is almost three times higher than that associated with ambient air pollution. Lung cancer mortality is much lower than LRTI and COPD mortalities, and that associated with household air pollution in particular is significantly higher than that associated with ambient air pollution. Conclusions: Air pollution control should be an essential component of the CRD prevention strategy. Better housing, less time outdoors during periods of high pollutant concentrations, filters in the household and proper ventilation, and better ambient air quality will improve global efforts toward reducing mortality due to CRD.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238898/",
+    "searches": [
+      "lung-screening"
+    ],
+    "keys": [
+      "pmid:43238898",
+      "doi:10.3390/epidemiologia7060177"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43238871",
+    "doi": "10.3390/jpm16120628",
+    "pmcid": "",
+    "title": "A Lung Cancer Screening Priority Index for Europe.",
+    "authors": "Barbadoro P, Battistelli L, Firmani G et al.",
+    "journal": "J Pers Med",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "Background: Low-dose computed tomography (LDCT) screening reduces lung cancer mortality and is endorsed at the European Union level, but no instrument indicates where in Europe organised programmes should start. We developed a Lung Cancer Screening Priority Index (LC-SPI) as a population-level complement to individual risk stratification. Methods: We conducted an ecological study of 29 countries (EU-27, Iceland, and Norway). Ten indicators from the Global Burden of Disease Study 2023 (GBD) and Eurostat formed three domains (burden at ages 50-74 years, risk exposure, and vulnerability and access barriers), normalised and aggregated with equal weights. Uncertainty in the GBD estimates and, in a sensitivity analysis, survey sampling error were propagated by Monte Carlo simulation; robustness was tested against an alternative burden data source; alternative weighting, aggregation, and normalisation; and age-aligned indicators. The social gradient in smoking and the attributable risk composition of lung cancer deaths were analysed separately. Results: Greece, Bulgaria, Croatia, Romania, and Latvia had the highest scores in the primary analysis; only Greece and Bulgaria were in the top five under all 15 alternative specifications. As of July 2025, only Croatia among the five had an organised national programme. Ten countries with need and absolute burden at or above the median accounted for 80.9% of lung cancer deaths at ages 50-74. The ranking was robust to an alternative burden specification (Spearman's rho = 0.974). The relative income gradient in smoking correlated inversely with the index (Spearman's rho = -0.49); in the lowest-priority countries, smoking is most concentrated, in relative terms, among the poor. Occupational carcinogens accounted for over a quarter of lung cancer deaths in nine countries. Conclusions: The LC-SPI provides a transparent, reproducible basis for sequencing lung cancer screening in Europe. Country-level prioritisation must be paired with socioeconomic targeting within countries and with an assessment of diagnostic and treatment capacity. Where occupational carcinogens account for a large share of the burden, the added value of occupational history in individual risk models should be evaluated.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238871/",
+    "searches": [
+      "lung-screening",
+      "lung-nordic"
+    ],
+    "keys": [
+      "pmid:43238871",
+      "doi:10.3390/jpm16120628"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43236824",
+    "doi": "10.1016/j.xjon.2026.102099",
+    "pmcid": "PMC13898628",
+    "title": "Clinical application of artificial intelligence imaging software for prediction of lung cancer.",
+    "authors": "Miller D, Kuckelman J, Sturdevant M et al.",
+    "journal": "JTCVS Open",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "OBJECTIVES: Low-dose computed tomography has revolutionized lung cancer screening, but interpretation of indeterminate pulmonary nodules remains challenging. Artificial intelligence software capable of predicting malignancy risk offers the potential to improve diagnostic precision. We evaluated the clinical application of an artificial intelligence lung cancer predictive scoring system for indeterminate pulmonary nodules.\nMETHODS: Patients with indeterminate pulmonary nodules less than 3 cm in size and no current cancer were prospectively enrolled into proprietary artificial intelligence software (licensed to the institution), which produced a lung cancer predictive score ranging from 1 (indicating a 0.2% risk of cancer) to 10 (indicating a 93% risk). Patient outcomes were correlated with traditional risk factors, Lung Reporting and Data System, and final pathology. Correlation analyses were performed for lung cancer predictive score, malignancy, and clinical intervention.\nRESULTS: Between 2023 and 2025, 187 patients were enrolled; 136 patients (72.7%) had 169 nodules undergoing lung cancer predictive scoring. Malignancy was confirmed in 39 patients (28.6%). Approximately 90% of malignant nodules demonstrated a lung cancer predictive score of 8 or greater. At this threshold, the model achieved a sensitivity of 81%, specificity of 93%, positive predictive value of 84%, negative predictive value of 93%, and overall accuracy of 90%. Lung cancer predictive score showed a strong correlation with malignancy (R = 0.69, P < .001) and clinical decision-making (R = 0.66, P < .001), whereas the Lung Reporting and Data System demonstrated only moderate correlation (R = 0.34, P < .01). Notably, only 31.4% of preoperative nonsurgical biopsies were malignant, whereas 90% of malignant cases, including 5 false-negative biopsies, were correctly identified using a lung cancer predictive score of 8 or more.\nCONCLUSIONS: High accuracy of artificial intelligence lung cancer predictive scoring (>8) decreases unnecessary imaging and diagnostic procedures before definitive surgical treatment for early-stage lung cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236824/",
+    "searches": [
+      "lung-screening"
+    ],
+    "keys": [
+      "pmid:43236824",
+      "doi:10.1016/j.xjon.2026.102099"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43236714",
+    "doi": "10.1016/j.xjon.2026.102198",
+    "pmcid": "PMC13898504",
+    "title": "Ultra-low-dose photon-counting computed tomography enables comparable lung nodule detection as low-dose computed tomography for lung nodule follow-up.",
+    "authors": "Chang CC, Li B, Lee JJ et al.",
+    "journal": "JTCVS Open",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "OBJECTIVES: Photon-counting computed tomography (PCCT) enables computed tomography (CT) imaging at ultra-low-dose (ULD) radiation. We compared lung nodule detection between ULD-PCCT and standard low-dose computed tomography (LDCT).\nMETHODS: In this prospective single-center study, participants were enrolled to undergo paired ULD-PCCT and LDCT on a photon-counting CT scanner (NAEOTOM Alpha, Siemens) for lung nodule follow-up. A senior thoracic radiologist interpreted the LDCT images to establish the reference standard, with clinically significant nodules classified as solid ≥4 mm and subsolid ≥6 mm. The Medical Open Network for Artificial Intelligence (MONAI) deep learning algorithm (v0.6.8; NVIDIA) was applied to both LDCT and ULD-PCCT as a standardized comparator. MONAI detection of radiologist-defined clinically significant nodules was compared between ULD-PCCT and LDCT.\nRESULTS: The LDCT reference standard identified 116 clinically significant nodules (92 solid, 24 subsolid/ground-glass) in 50 participants. MONAI detected 97.4% (113/116) clinically significant nodules on LDCT (sensitivity, 97.4%; 95% CI, 92.6%-99.5%) and 96.6% (112/116) on ULD-PCCT (sensitivity, 96.6%; 95% CI, 91.4%-99.1%), with no significant difference between protocols (P = 1.00). Median radiation dose was 0.13 ± 0.04 mSv for ULD-PCCT compared with 1.31 ± 0.42 mSv (P < .001), representing a 90% dose reduction.\nCONCLUSIONS: ULD-PCCT achieved comparable deep learning-based detection of clinically significant lung nodules with standard LDCT at a 90% lower radiation dose. These findings demonstrate the feasibility of ULD-PCCT for lung nodule surveillance while preserving compatibility with artificial intelligence-assisted image analysis and provide a foundation for further evaluation in dedicated lung cancer screening populations.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236714/",
+    "searches": [
+      "lung-screening"
+    ],
+    "keys": [
+      "pmid:43236714",
+      "doi:10.1016/j.xjon.2026.102198"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43235458",
+    "doi": "10.1186/s43058-026-01117-4",
+    "pmcid": "",
+    "title": "Barriers and facilitators of implementing a lung cancer screening initiative in Singapore: a mixed-methods implementation research study using the i-PARIHS framework.",
+    "authors": "Suresh H, Ng ZY, Lim DW et al.",
+    "journal": "Implement Sci Commun",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Lung cancer is a leading cause of cancer-related mortality in Singapore, with over 60% of cases diagnosed at advanced stages. The local epidemiology, characterised by a high proportion of never-smokers, highlights a significant gap in the applicability of Western-centric screening models. To address this, the SingapOre Lung cancer Screening Through Integrating CT with other biomarkErs (SOLSTICE) initiative was launched, adapting low-dose computed tomography (LDCT) screening for both smokers and at-risk never-smokers. This study evaluates the implementation of the SOLSTICE pilot programme, guided by the Integrated Promoting Action on Research Implementation in Health Services (i-PARIHS) framework. Objectives were to identify barriers and facilitators to implementation and determine strategies for national scale-up.\nMETHODS: A convergent mixed-methods study was conducted within SingHealth, a healthcare cluster in Singapore. Data collection included a stakeholder workshop (n = 17), key informant interviews (n = 10), a provider survey (n = 25) and a feedback survey with screening participants (n = 71). Qualitative data were thematically analysed, and quantitative data were analysed using descriptive statistics.\nRESULTS: LDCT screening was valued but operationally complex, with incidental findings in approximately 78% of participants, substantially increasing reporting and follow-up workload. To address these challenges, adaptations such as an internal standardised nodule management protocol and weekly multidisciplinary meetings were implemented. Participants reported high acceptability (96%) and increased knowledge, but cited cost and logistics as potential barriers. Providers supported screening but cited additional workload and inconsistent knowledge of eligibility criteria, highlighting the need for dedicated coordinators and greater primary care involvement. Supportive organisational culture and leadership facilitated implementation, but gaps in measurement systems and staffing persisted. Externally, the lack of national policy, sustainable funding, and low public awareness were seen as key obstacles to scaling up. Stakeholders prioritised subsidies, public awareness campaigns, policy endorsement, provider training, and stronger primary care referral pathways. Embedded facilitation enabled real-time feedback and adaptations, but could not substitute for absent policy and financing.\nCONCLUSIONS: The SOLSTICE pilot demonstrated acceptability and value for participants and providers, but systemic and structural barriers challenge sustainability. For lung cancer screening to become a sustainable public health service in Singapore, system-level changes, particularly in policy, financing, and delivery infrastructure, are essential.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235458/",
+    "searches": [
+      "lung-screening"
+    ],
+    "keys": [
+      "pmid:43235458",
+      "doi:10.1186/s43058-026-01117-4"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43239984",
+    "doi": "10.1177/15330338261521131",
+    "pmcid": "",
+    "title": "Predictors of Initial Setup Deviations in CBCT-Guided Thoracic Radiotherapy: A Retrospective Observational Study.",
+    "authors": "Liu Y, Wu X, Xie Z et al.",
+    "journal": "Technol Cancer Res Treat",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Observational Study"
+    ],
+    "abstract": "IntroductionAccurate and reproducible patient positioning is essential in thoracic radiotherapy, and cone-beam CT (CBCT) is used to identify and correct setup deviations before treatment. This study investigated the influence of tumor size, location, and patient characteristics on initial setup deviations in CBCT-guided thoracic radiotherapy to inform future evaluation of risk-adapted imaging strategies.MethodsIn this retrospective observational study, CBCT scans were acquired before treatment using the on-board imaging system of a Varian Clinac iX linear accelerator in patients receiving three-dimensional conformal radiotherapy or intensity-modulated radiotherapy. Setup deviations in the right-left (X), superior-inferior (Y), and anterior-posterior (Z) directions were obtained from image registration. The three-dimensional (3D) setup deviation was calculated as the Euclidean magnitude of the isocenter displacement vector. Multivariable logistic regression was used to identify independent predictors of large setup deviations (≥0.5 cm).ResultsA total of 200 patients with thoracic malignant tumors were included, comprising 139 patients with lung cancer and 61 patients with esophageal cancer. Setup deviations of ≥0.5 cm were observed in 6.0%, 14.5%, and 3.5% of patients in the X, Y, and Z directions, respectively. Overall, 46.5% of patients had a 3D setup deviation ≥0.5 cm. In multivariable analysis, height (OR = 0.935, 95% CI: 0.888 - 0.986, P = 0.012) and right lung volume (OR = 0.999, 95% CI: 0.998 - 1.000, P = 0.002) were identified as independent factors associated with large setup deviation. In the lung cancer subgroup, lower-lung tumors were additionally associated with large setup deviation (OR = 4.765, 95% CI: 1.744 - 13.020, P = 0.002).ConclusionsSetup deviation at the first treatment fraction in thoracic radiotherapy appears to have a patient-specific component. Shorter stature and smaller right lung volume were associated with large initial setup deviation in the overall cohort; lower-lung tumor location showed a strong association in the lung cancer subgroup.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239984/",
+    "searches": [
+      "lung-local-therapy"
+    ],
+    "keys": [
+      "pmid:43239984",
+      "doi:10.1177/15330338261521131"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43238034",
+    "doi": "10.3390/curroncol33120762",
+    "pmcid": "",
+    "title": "Interstitial Lung Diseases Associated with Lung Cancer: Histopathological and Molecular Presentation, with a Focus on Programmed-Death Ligand 1 (PD-L1): A Retrospective Case-Control Study.",
+    "authors": "Castelli G, Montanile M, Maggioni G et al.",
+    "journal": "Curr Oncol",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "The correlation between lung cancer (LC) and interstitial lung diseases (ILDs) is well known. LC molecular and immunological status has gained importance due to therapeutic implications. We aimed to describe ILD-LC patients to understand differences in programmed-death ligand-1 (PD-L1) and mutations, compared to LC patients, and different ILD diagnoses. We retrospectively gathered 49 ILD-LC patients and 132 LC patients without ILD (NON-ILD). We focused on LC histotype, staging, PD-L1 and mutations. ILD patients' most prevalent histotype was squamous cell carcinoma (SCC) (41%), with a high prevalence of small-cell LC, while for NON-ILD, the most prevalent histotype was adenocarcinoma (72%). ILD patients had lower-stage LC and similar survival. PD-L1 and mutations in ILD-LC patients were particularly low, although they were statistically similar. In a multivariable logistic regression analysis, SCC was independently associated with PD-L1 positivity (adjusted (a)OR 2.52; p = 0.03) while idiopathic pulmonary fibrosis (IPF) diagnoses nearly reached significance in a negative association (aOR = 0.28; p = 0.06) In the ILD group, PD-L1 was lower in IPF and was independently negatively associated with PD-L1 positivity (aOR = 0.10; p = 0.02). ILD patients had lower-stage and less mutated LC, with similar survival. IPF is negatively associated with the presence of PD-L1. Further studies are needed to understand the role of the microenvironment in ILD-LC.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238034/",
+    "searches": [
+      "lung-toxicity"
+    ],
+    "keys": [
+      "pmid:43238034",
+      "doi:10.3390/curroncol33120762"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43237132",
+    "doi": "10.1002/ame2.70291",
+    "pmcid": "",
+    "title": "Pemetrexed induces salivary gland dysfunction associated with acinar degeneration and altered macrophage markers in mice.",
+    "authors": "Kim HK, Abueva C, Padalhin A et al.",
+    "journal": "Animal Model Exp Med",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Pemetrexed (PMX) is a multitargeted antifolate chemotherapeutic agent widely used for the treatment of non-small cell lung cancer and malignant pleural mesothelioma; however, its effects on salivary gland structure and function remain poorly understood. This study investigated PMX-induced injury in the submandibular gland (SMG) and established an experimental model of chemotherapy-associated salivary gland dysfunction.\nMETHODS: Six-week-old BALB/c mice received daily intraperitoneal PMX injections (100 mg/kg) for 20 days, and SMG tissues were analyzed at days 13 and 20 to assess progressive injury. Salivary secretion was measured using pilocarpine stimulation, while histological alterations were evaluated by hematoxylin and eosin and Masson's trichrome staining. Immunofluorescence and Western blot analyses were performed to examine epithelial integrity, secretory protein expression, cellular turnover, and macrophage-associated markers.\nRESULTS: PMX treatment significantly reduced salivary secretion and SMG mass, with histological evidence of progressive acinar loss, cytoplasmic vacuolization, and increased fibrotic deposition. Expression of key salivary secretion proteins, including aquaporin-5 (Aqp5) and muscarinic acetylcholine receptor M3 (Chrm3), was markedly decreased. In addition, PMX suppressed epithelial proliferation while increasing apoptotic activity and reduced TNF-α expression and macrophage-associated markers at later stages.\nCONCLUSIONS: Overall, sustained PMX exposure induces progressive structural and functional damage in the SMG, providing a robust platform for investigating mechanisms of chemotherapy-associated xerostomia and for developing strategies to preserve salivary gland function.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237132/",
+    "searches": [
+      "thoracic-other"
+    ],
+    "keys": [
+      "pmid:43237132",
+      "doi:10.1002/ame2.70291"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43235093",
+    "doi": "10.1186/s12885-026-16317-3",
+    "pmcid": "",
+    "title": "Using network pharmacology to systematically deduce the molecular mechanism of the selective perinucleolar compartment inhibitor ML246.",
+    "authors": "Kashyap VK, Sharma BP, Singh HN et al.",
+    "journal": "BMC Cancer",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Metarrestin (ML246), an orally bioavailable synthetic molecule, selectively disrupts the perinucleolar compartment (PNC) structure and shows preclinical promise for metastatic cancer therapy. However, its precise molecular mechanism remains unclear.\nMETHODS: We employed network pharmacology analysis integrating topological assessments, protein-protein interaction (PPI) network construction, molecular docking, and molecular dynamics (MD) simulations to elucidate ML246's mechanistic actions. Reverse pharmacophore matching identified 25 oncogenic targets (fit score > 0.502). These targets were analyzed through STRING database integration and Cytoscape visualization for network topology analysis. Molecular Complex Detection (MCODE) clustering identified critical modules, followed by CytoHubba analysis for hub protein identification. Gene ontology (GO) enrichment analysis (ClueGO) revealed enriched signaling pathways.\nRESULTS: The ML246-rewired PPI network comprised 121 nodes and exhibited a scale-free topology and substantial, indicating high biological connectivity. Ten distinct sub-clusters functional modules were identified through MCODE analysis. Fourteen enriched signaling pathways were predominantly linked to cancer biology, particularly cell cycle regulation and transcription. The integration of topological, pathway, and molecular docking analyses identified eight key regulatory proteins: CDKN1B, CCND1, SMAD3, CCND3, FOXO1, CTNNB1, PCNA, and PIK3CA. Molecular docking identified CDKN1B as the highest-affinity ML246 target (ΔG = -7.87 kcal/mol, Ki = 1.70 µM), while 100 ns molecular dynamics simulation showed stable complex formation. Pan-cancer expression analysis demonstrated that CDKN1B elevated in low-grade gliomas, pancreatic adenocarcinoma, and thymoma.\nCONCLUSIONS: Our comprehensive network pharmacology study shows a robust mechanistic framework for ML246 action, identifying CDKN1B as a critical primary regulatory target. The findings combine computational predictions with experimental validation, advancing understanding of ML246's therapeutic potential and supporting rational drug development strategies for advanced cancer treatment and management.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235093/",
+    "searches": [
+      "thoracic-other"
+    ],
+    "keys": [
+      "pmid:43235093",
+      "doi:10.1186/s12885-026-16317-3"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43235062",
+    "doi": "10.1186/s12880-026-02924-w",
+    "pmcid": "PMC13898228",
+    "title": "Integrated tumor-peritumoral CT radiomics for perioperative event discrimination in thymoma-associated myasthenia gravis: a retrospective cohort study.",
+    "authors": "Chai Y, Lu C, Wang Z et al.",
+    "journal": "BMC Med Imaging",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "BACKGROUND: Perioperative risk stratification in thymoma-associated myasthenia gravis remains challenging, and the optimal spatial extent for preoperative computed tomography (CT) radiomics is uncertain. We compared five three-dimensional tumor and peritumoral radiomic representations for discrimination of an in-hospital perioperative composite outcome.\nMETHODS: This retrospective single-center study included 145 patients (37 events). Intratumoral, physical-distance peritumoral (1, 3, and 5 mm), and integrated tumor-plus-3-mm (VOIFusion3mm) representations were compared. Radiomic models used radial-basis-function support vector machines with five-fold nested cross-validation repeated 10 times. Prespecified paired comparisons used 2,000 patient-cluster bootstrap resamples with false-discovery-rate correction. Feature-exclusion, no-LASSO, boundary-perturbation, and clinical-increment analyses were also performed.\nRESULTS: The integrated tumor-plus-3-mm representation had the highest mean repeat-level out-of-fold area under the receiver operating characteristic curve (AUC) (0.628; 95% confidence interval (CI), 0.544-0.714), versus 0.536 for the intratumoral and 0.533 for the 3-mm peritumoral representation. AUC differences were 0.092 versus intratumoral (95% CI, 0.029-0.155; q = 0.009) and 0.095 versus 3-mm peritumoral (95% CI, 0.024-0.173; q = 0.015). VOIFusion3mm remained highest-ranked after feature exclusion and in the no-LASSO analysis. Mean AUC changed by - 0.093 after 1-mm inward erosion (95% CI, - 0.169 to - 0.015) and by - 0.004 after outward dilation (95% CI, - 0.028 to 0.019). Radiomics did not demonstrate incremental discrimination beyond the prespecified clinical model, and calibration was limited.\nCONCLUSIONS: VOIFusion3mm showed higher internally evaluated rank discrimination than the intratumoral and isolated 3-mm peritumoral representations, but absolute discrimination was modest. Radiomics did not demonstrate incremental discrimination beyond the evaluated clinical models, and calibration did not support individualized risk estimation. VOIFusion3mm remains a candidate spatial representation requiring external validation and should not guide individual perioperative decisions. Interpretation is limited by the small number of outcome events, single-center design, and lack of independent multi-reader assessment of segmentation reproducibility.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235062/",
+    "searches": [
+      "thoracic-other"
+    ],
+    "keys": [
+      "pmid:43235062",
+      "doi:10.1186/s12880-026-02924-w"
+    ]
+  },
+  {
+    "source": "pubmed",
+    "pmid": "43234258",
+    "doi": "10.1016/j.canlet.2026.219058",
+    "pmcid": "",
+    "title": "A Four-Tier Spatial Immune Classification Integrating Tertiary Lymphoid Structures Reveals Prognostic Heterogeneity in Mesothelioma: A 22-Year Retrospective Analysis from the National Cancer Center, China.",
+    "authors": "Tang X, Liu C, Yin E et al.",
+    "journal": "Cancer Lett",
+    "year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ],
+    "abstract": "Malignant mesothelioma is an aggressive malignancy with a dismal prognosis and limited therapeutic options. Tertiary lymphoid structures (TLSs) are emerging biomarkers of antitumor immunity and response to immune checkpoint blockade. However, TLSs alone do not capture the clinical heterogeneity among patients. We retrospectively analyzed 97 surgically treated mesothelioma cases, including 76 evaluable by multiplex immunofluorescence (mIF). In the 76-patient mIF cohort, we established a four-tier spatial immune classification by integrating TLS density, CD8+ T-cell infiltration, and PD-L1 expression, and evaluated its prognostic significance and associated immune phenotypes. Conventional clinicopathological variables and single immune markers provided incomplete prognostic stratification. High TLS density independently predicted favorable overall survival (HR = 0.45, 95% CI: 0.21-0.96, P = 0.039), yet heterogeneity persisted among TLS-high tumors. Among the 76 mIF cases, the four-tier classification revealed prognostic heterogeneity in overall survival (log-rank P = 0.039), whereas the difference in recurrence-free survival did not reach statistical significance (log-rank P = 0.055). Despite substantial immune infiltration, the TLS-high Group II exhibited unfavorable outcomes accompanied by distinct spatial CD8+ T-cell distribution and enrichment of exhaustion-associated phenotypes, particularly PD-1+TOX+ CD8+ T cells. We established a TLS-based four-tier spatial immune classification that links immune architecture to clinical outcome in malignant mesothelioma. Our findings highlight the importance of spatial immune organization and exhaustion-associated T-cell phenotypes beyond immune cell abundance alone. This framework provides a basis for further investigation of prognostic heterogeneity. Given the retrospective, single-center design and small subgroup sizes, validation in larger independent cohorts is warranted.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234258/",
+    "searches": [
+      "thoracic-other"
+    ],
+    "keys": [
+      "pmid:43234258",
+      "doi:10.1016/j.canlet.2026.219058"
+    ]
+  },
+  {
+    "source": "web",
+    "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications?randparam=624887",
+    "doi": "",
+    "title": "Oncology (Cancer)/Hematologic Malignancies Approval Notifications",
+    "summary": "Lists zidesamtinib (Jideytro) approved 2026-07-22 for ROS1-positive NSCLC after a prior ROS1 TKI",
+    "published": "2026-07-22",
+    "searches": [
+      "approvals-access"
+    ],
+    "keys": [
+      "url:https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications?randparam=624887"
+    ]
+  },
+  {
+    "source": "web",
+    "url": "https://www.fhi.no/kreft/kreftforskning/nyheter/lungekreft-ingen-klar-nedgang-for-etter-2040/",
+    "doi": "",
+    "title": "Lungekreft: Ingen klar nedgang før etter 2040",
+    "summary": "New Cancer Registry of Norway projections: the number of lung cancer patients will rise markedly until 2030, and a clear decline cannot be expected until after 2040",
+    "published": "",
+    "searches": [
+      "lung-nordic"
+    ],
+    "keys": [
+      "url:https://www.fhi.no/kreft/kreftforskning/nyheter/lungekreft-ingen-klar-nedgang-for-etter-2040"
+    ]
+  }
+]

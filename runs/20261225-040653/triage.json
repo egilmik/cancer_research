@@ -1,0 +1,266 @@
+{
+ "pmid:43239951": {
+  "relevance": "low",
+  "reason": "TCGA clustering; external validation failed."
+ },
+ "pmid:43237620": {
+  "relevance": "medium",
+  "reason": "Retrospective cohort (n=5,509, New York City): the most deprived neighbourhood tertile had higher mortality (aHR 1.14, 95% CI 1.01-1.29), with a borderline stronger association in EGFR-positive disease (interaction aHR 1.41, 95% CI 1.00-1.99)."
+ },
+ "pmid:43237269": {
+  "relevance": "low",
+  "reason": "Network pharmacology and animal work on a herbal extract for TKI diarrhoea."
+ },
+ "pmid:43237184": {
+  "relevance": "low",
+  "reason": "Computational and in vitro only."
+ },
+ "pmid:43237133": {
+  "relevance": "low",
+  "reason": "Biosensor method tested on 42 patients; no outcome data."
+ },
+ "pmid:43236801": {
+  "relevance": "medium",
+  "reason": "Preclinical: patient-specific signalling signatures (PaSSS) predicted combinations that suppressed tumours where EGFR inhibitor monotherapy failed, including in humanised mice; needs clinical validation."
+ },
+ "pmid:43235685": {
+  "relevance": "low",
+  "reason": "Analytical validation of a ddPCR assay in 34 tissue samples."
+ },
+ "pmid:43235676": {
+  "relevance": "low",
+  "reason": "Narrative review of sarcomatoid transformation."
+ },
+ "pmid:43234777": {
+  "relevance": "low",
+  "reason": "Retrospective Taiwanese cohort of early mortality; confirms known prognostic factors."
+ },
+ "pmid:43233922": {
+  "relevance": "low",
+  "reason": "Practical narrative review of bispecific antibody toxicity."
+ },
+ "pmid:43233720": {
+  "relevance": "medium",
+  "reason": "Multicentre retrospective review (3 academic centres) in EGFR-mutant NSCLC: preoperative PET-CT and brain MRI detected metastatic disease in 19%, relevant to the ADAURA staging debate; observational."
+ },
+ "pmid:43236462": {
+  "relevance": "low",
+  "reason": "Narrative review of DLL3 and other SCLC targets."
+ },
+ "pmid:43236442": {
+  "relevance": "low",
+  "reason": "Narrative review of ivonescimab."
+ },
+ "pmid:43235691": {
+  "relevance": "low",
+  "reason": "Historical review of leptomeningeal metastasis."
+ },
+ "pmid:43235677": {
+  "relevance": "low",
+  "reason": "Review of nanotechnology for ctDNA detection."
+ },
+ "pmid:43233930": {
+  "relevance": "low",
+  "reason": "Review of genitourinary cancers; lung only in passing."
+ },
+ "pmid:43238884": {
+  "relevance": "low",
+  "reason": "Registry analysis of extracellular vesicle studies in lung disease; no patient outcomes."
+ },
+ "pmid:43238000": {
+  "relevance": "low",
+  "reason": "Narrative review of cryoablation."
+ },
+ "pmid:43237759": {
+  "relevance": "medium",
+  "reason": "Meta-analysis of cohorts in resected NSCLC: muscle depletion stayed associated with worse OS after adjustment for inflammatory-nutritional markers (5 cohorts, n=3,934; HR 1.82, 95% CI 1.17-2.82); low certainty, retrospective."
+ },
+ "pmid:43237618": {
+  "relevance": "medium",
+  "reason": "Meta-analysis of 5 retrospective studies (n=446) of ICI patients on acid suppressants: probiotics associated with longer PFS (HR 0.66, 95% CI 0.51-0.84) but not OS (HR 0.65, 95% CI 0.28-1.53); very low certainty, high risk of bias."
+ },
+ "pmid:43236797": {
+  "relevance": "low",
+  "reason": "Radiomic subtypes (n=231) without external validation."
+ },
+ "pmid:43236459": {
+  "relevance": "low",
+  "reason": "Exploratory pharmacogenetic scores without external validation."
+ },
+ "pmid:43235681": {
+  "relevance": "medium",
+  "reason": "Meta-analysis of 3 RCTs (n=711) in SCLC: hippocampal-avoidance vs conventional PCI showed similar 2-year intracranial recurrence (RR 0.93, 95% CI 0.79-1.08) and OS (HR 0.89, 95% CI 0.74-1.09), with less global cognitive dysfunction (HR 0.78, 95% CI 0.61-0.99); individual tests not significant."
+ },
+ "pmid:43235307": {
+  "relevance": "low",
+  "reason": "Survey and record review of family physicians in Cuba."
+ },
+ "pmid:43233773": {
+  "relevance": "medium",
+  "reason": "Single-arm phase 2 (n=20, 19 evaluable) of atezolizumab + carboplatin/nab-paclitaxel in ECOG PS 2 non-squamous NSCLC: ORR 36.8% (90% CI 18.8-58.2), median PFS 3.5 and OS 9.6 months; very small."
+ },
+ "pmid:43233749": {
+  "relevance": "low",
+  "reason": "Meta-analysis of radiomics studies predicting PD-L1; no treatment outcomes."
+ },
+ "pmid:43238019": {
+  "relevance": "medium",
+  "reason": "Prospective single-centre cohort (n=73) after lung resection: physical, role and social functioning, fatigue, dyspnoea and pain had not fully recovered at 12 months; descriptive."
+ },
+ "pmid:43237997": {
+  "relevance": "low",
+  "reason": "Qualitative study with seven interviews."
+ },
+ "pmid:43235247": {
+  "relevance": "low",
+  "reason": "Single case report."
+ },
+ "pmid:43234427": {
+  "relevance": "low",
+  "reason": "Case report of lymphoma."
+ },
+ "pmid:43239694": {
+  "relevance": "low",
+  "reason": "In vitro only (A549 cells)."
+ },
+ "pmid:43238198": {
+  "relevance": "low",
+  "reason": "Narrative review of mainly preclinical repurposing evidence."
+ },
+ "pmid:43238132": {
+  "relevance": "low",
+  "reason": "Perspective article without data."
+ },
+ "pmid:43236479": {
+  "relevance": "low",
+  "reason": "Narrative review of CAR-T antigen discovery."
+ },
+ "pmid:43236193": {
+  "relevance": "low",
+  "reason": "Narrative review of transcription factor engineering."
+ },
+ "pmid:43235413": {
+  "relevance": "medium",
+  "reason": "Preclinical: biparatopic MUC1 CAR-T cells resisted antigen shedding and gave better tumour control in ovarian xenografts; no clinical data."
+ },
+ "pmid:43233977": {
+  "relevance": "medium",
+  "reason": "Preclinical (Cell): a CD3-zeta variant with the distal ITAM inactivated reduced TCR-T exhaustion and improved antitumour efficacy in several solid tumour models; no patient data."
+ },
+ "pmid:43233967": {
+  "relevance": "high",
+  "reason": "First-in-human phase 1/2a results (n=29) for a CLDN18.2 CAR-T in gastric/GEJ and pancreatic cancer: ORR 48.3%, no grade >=3 CRS; single-arm, median follow-up 7.1 months."
+ },
+ "pmid:43233723": {
+  "relevance": "low",
+  "reason": "Glioma review; CAR-T in passing."
+ },
+ "pmid:43233564": {
+  "relevance": "medium",
+  "reason": "Preclinical: a non-genetic nano-immunoengager turned myeloid suppressor cells into CAR-M-like effectors and extended survival in an orthotopic mouse glioma model; no clinical data."
+ },
+ "doi:10.64898/2026.12.17.774269": {
+  "relevance": "low",
+  "reason": "Preprint, no abstract in the feed; title describes preclinical radiosensitisation."
+ },
+ "pmid:43238031": {
+  "relevance": "low",
+  "reason": "Single case report."
+ },
+ "pmid:43234833": {
+  "relevance": "medium",
+  "reason": "Mechanistic: a CRISPR screen in patient-derived ALK-positive cells found that BMF loss promotes drug-tolerant persister cells, and MCL-1 inhibition with an ALK TKI eliminated them; cell-line work."
+ },
+ "pmid:43239095": {
+  "relevance": "low",
+  "reason": "Electronics paper; SCLC here means space-charge-limited conduction."
+ },
+ "pmid:43238044": {
+  "relevance": "low",
+  "reason": "Case report of gastric cancer."
+ },
+ "pmid:43238039": {
+  "relevance": "low",
+  "reason": "Quality improvement project (27 patients, 10 on tarlatamab), mostly haematological."
+ },
+ "pmid:43236408": {
+  "relevance": "low",
+  "reason": "Narrative review of histological transformation."
+ },
+ "pmid:43236353": {
+  "relevance": "low",
+  "reason": "Case report."
+ },
+ "pmid:43236330": {
+  "relevance": "low",
+  "reason": "Case report."
+ },
+ "pmid:43235682": {
+  "relevance": "low",
+  "reason": "Small single-centre retrospective study (n=79) of trilaciclib."
+ },
+ "pmid:43235327": {
+  "relevance": "low",
+  "reason": "Case report."
+ },
+ "pmid:43236678": {
+  "relevance": "medium",
+  "reason": "Retrospective 6-centre cohort (n=320) resected after neoadjuvant chemo-immunotherapy: 3-year RFS 69% and OS 82%, pCR 36% (3-year OS 96%); sublobar resection associated with worse RFS (HR 3.3, 95% CI 1.4-7.7); selection bias."
+ },
+ "pmid:43238982": {
+  "relevance": "low",
+  "reason": "Narrative review."
+ },
+ "pmid:43238898": {
+  "relevance": "low",
+  "reason": "Epidemiology of air pollution mortality by country income; no screening or never-smoker data."
+ },
+ "pmid:43238871": {
+  "relevance": "medium",
+  "reason": "Ecological index for 29 countries including Norway: Greece, Bulgaria, Croatia, Romania and Latvia ranked highest for lung cancer screening priority; country-level data only, no screening outcomes."
+ },
+ "pmid:43236824": {
+  "relevance": "medium",
+  "reason": "Prospective single-institution evaluation of a proprietary AI nodule score (169 nodules, 136 patients): sensitivity 81%, specificity 93% at score >=8; small, no external validation."
+ },
+ "pmid:43236714": {
+  "relevance": "medium",
+  "reason": "Prospective paired study (50 participants, 116 nodules): AI detected 96.6% of nodules on ultra-low-dose photon-counting CT vs 97.4% on LDCT at 90% lower dose; single centre, nodule follow-up rather than screening."
+ },
+ "pmid:43235458": {
+  "relevance": "medium",
+  "reason": "Mixed-methods implementation study of the SOLSTICE screening pilot in Singapore: acceptable to participants and providers, but limited by missing national policy, funding and awareness."
+ },
+ "pmid:43239984": {
+  "relevance": "low",
+  "reason": "Setup-deviation study without clinical outcomes."
+ },
+ "pmid:43238034": {
+  "relevance": "low",
+  "reason": "Retrospective case-control study of ILD and PD-L1; not treatment toxicity."
+ },
+ "pmid:43237132": {
+  "relevance": "low",
+  "reason": "Mouse study of pemetrexed salivary injury."
+ },
+ "pmid:43235093": {
+  "relevance": "low",
+  "reason": "Network pharmacology; thymoma only in an expression analysis."
+ },
+ "pmid:43235062": {
+  "relevance": "low",
+  "reason": "Single-centre radiomics; no gain over the clinical model."
+ },
+ "pmid:43234258": {
+  "relevance": "low",
+  "reason": "Single-centre retrospective tissue classification (n=97); needs validation."
+ },
+ "url:https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications?randparam=624887": {
+  "relevance": "low",
+  "reason": "FDA listing page already recorded under another URL; no new lung cancer approval identified."
+ },
+ "url:https://www.fhi.no/kreft/kreftforskning/nyheter/lungekreft-ingen-klar-nedgang-for-etter-2040": {
+  "relevance": "medium",
+  "reason": "Cancer Registry of Norway projection: lung cancer patient numbers rise markedly until 2030, with no clear decline before 2040; rated from the search snippet because the page could not be opened, publication date not verified."
+ }
+}
