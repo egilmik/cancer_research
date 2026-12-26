@@ -1,0 +1,98 @@
+{
+ "pmid:43241449": {
+  "relevance": "medium",
+  "reason": "Preclinical: ASKC202, a selective c-Met inhibitor, was active in c-Met-dysregulated and EGFR-TKI-resistant mouse models; in clinical development, but no patient data here."
+ },
+ "pmid:43240919": {
+  "relevance": "low",
+  "reason": "Narrative review."
+ },
+ "pmid:43240918": {
+  "relevance": "low",
+  "reason": "Narrative review of post-osimertinib resistance; no new data."
+ },
+ "pmid:43240916": {
+  "relevance": "low",
+  "reason": "Small single-centre retrospective study (n=65) of CSF molecular testing."
+ },
+ "pmid:43240325": {
+  "relevance": "low",
+  "reason": "Rat study of a green tea catechin for afatinib diarrhoea; no patient data."
+ },
+ "pmid:43240258": {
+  "relevance": "medium",
+  "reason": "Single-arm phase 1/2 (n=23 treated) of Z-100 plus radiotherapy with continued ICI after progression in NSCLC: 9-month PFS 15.2% (90% CI 6.3-36.2), median PFS 5.1 and OS 17.7 months; no objective response rate in the abstract."
+ },
+ "pmid:43240921": {
+  "relevance": "low",
+  "reason": "Case report."
+ },
+ "pmid:43240917": {
+  "relevance": "low",
+  "reason": "Narrative review of ADC resistance."
+ },
+ "pmid:43240145": {
+  "relevance": "medium",
+  "reason": "IHC study (14 ERBB2-mutated, 7 wild-type NSCLC): nectin-4 H-score >=15 in 9/14 vs 2/7; very small, and the reported p=0.0031 does not fit these counts (simple chi-squared gives about 0.12)."
+ },
+ "pmid:43240957": {
+  "relevance": "low",
+  "reason": "Case report of a benign condition."
+ },
+ "pmid:43240259": {
+  "relevance": "high",
+  "reason": "6-year phase 3 follow-up (EMPOWER-Lung 1): cemiplimab vs chemotherapy in PD-L1 >=50% NSCLC, median OS 26.1 vs 13.3 months (HR 0.60, 95% CI 0.49-0.74); confirms an established standard against a comparator that is no longer standard, so not practice-changing."
+ },
+ "pmid:43240146": {
+  "relevance": "medium",
+  "reason": "Prospective non-randomised implementation study (n=75) of preoperative exercise before lung resection: 67% uptake and 98% completion, but only 14 had the walk test repeated before surgery."
+ },
+ "pmid:43240987": {
+  "relevance": "medium",
+  "reason": "Single-group feasibility pilot (n=15) of a rehabilitation programme after lung cancer surgery: all completed it; anxiety and depression scores fell, with no control group."
+ },
+ "pmid:43240960": {
+  "relevance": "low",
+  "reason": "Case report."
+ },
+ "pmid:43241194": {
+  "relevance": "low",
+  "reason": "Editorial-type article without abstract."
+ },
+ "pmid:43241116": {
+  "relevance": "high",
+  "reason": "Phase 1 clinical data for allogeneic B7-H3 or IL-13Ralpha2 CAR-T in recurrent high-grade glioma (n=20): ORR 55.0% (95% CI 34.2-74.2), median PFS 9.7 weeks, adverse events grade <=3; small and uncontrolled."
+ },
+ "pmid:43240724": {
+  "relevance": "low",
+  "reason": "Narrative review; CAR-T mentioned in passing."
+ },
+ "pmid:43241326": {
+  "relevance": "low",
+  "reason": "In vitro only (KRAS base editing)."
+ },
+ "pmid:43241388": {
+  "relevance": "low",
+  "reason": "In vitro only (B7-H3 knockdown in SCLC cells)."
+ },
+ "pmid:43240913": {
+  "relevance": "low",
+  "reason": "Narrative review."
+ },
+ "pmid:43240920": {
+  "relevance": "low",
+  "reason": "Narrative review."
+ },
+ "pmid:43240801": {
+  "relevance": "medium",
+  "reason": "Longitudinal cohort (n=231) with stage III NSCLC on chemoradiotherapy plus immunotherapy: 18-month grade >=2 cardiotoxicity 11.0%, predicted by mean heart dose, BNP and resting stroke volume; no external validation reported."
+ },
+ "pmid:43240665": {
+  "relevance": "low",
+  "reason": "Melanocytic tumours; mesothelioma mentioned only in passing."
+ },
+ "url:https://www.cancernetwork.com/view/lung-cancer-at-the-esmo-congress-2026-standout-data-from-phase-1-to-phase-3": {
+  "relevance": "medium",
+  "reason": "CancerNetwork overview (23 Dec 2026) of ESMO 2026 lung cancer data; secondary report, rated from the search result only because the page could not be opened."
+ }
+}
