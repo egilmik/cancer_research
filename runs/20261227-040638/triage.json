@@ -1,0 +1,50 @@
+{
+ "pmid:43242578": {
+  "relevance": "low",
+  "reason": "Correction notice for a phase 1/2 study of aumolertinib plus icotinib; no abstract, so what was corrected is not known."
+ },
+ "pmid:43242608": {
+  "relevance": "low",
+  "reason": "Cross-sectional survey (n=197) plus interviews (n=12) on discharge readiness after lung cancer surgery; no intervention or clinical outcome."
+ },
+ "pmid:43242441": {
+  "relevance": "medium",
+  "reason": "National Delphi consensus (15 Serbian institutions) on implementing liquid biopsy; the abstract does not state the specific recommendations."
+ },
+ "pmid:43241769": {
+  "relevance": "medium",
+  "reason": "Meta-analysis (15 studies, n=3176) of lung resection in oligometastatic NSCLC: 3-year OS 49.0% (95% CI 39.8-58.3), aHR vs no surgery 0.664 (95% CI 0.644-0.685); the abstract does not state the study designs, and selection of fitter patients for surgery is a likely bias."
+ },
+ "pmid:43242214": {
+  "relevance": "low",
+  "reason": "General-population NHANES analysis of an inflammation index and mortality; not a study of people with lung cancer."
+ },
+ "pmid:43242534": {
+  "relevance": "medium",
+  "reason": "Multicentre retrospective cohort (n=217, 39.6% NSCLC) of checkpoint inhibitor-induced psoriasis: no systemic treatment was significantly associated with OS or PFS, but confidence intervals are wide (corticosteroids, OS HR 1.02, 95% CI 0.45-2.28)."
+ },
+ "pmid:43242263": {
+  "relevance": "low",
+  "reason": "In vitro myotube study of cachexia; chloroquine is used only as a proteolysis inhibitor."
+ },
+ "pmid:43242007": {
+  "relevance": "medium",
+  "reason": "Preclinical: CAR-T cells generated in vivo with a CD3-directed lentivirus plus transduction enhancers eradicated leukaemia, pancreatic and NSCLC xenografts in humanised mice; no patient data and no stated clinical plan in the abstract."
+ },
+ "pmid:43241996": {
+  "relevance": "low",
+  "reason": "Nanoparticle photothermal therapy in mouse liver cancer; the CAR is only a membrane targeting component, not a cell therapy."
+ },
+ "pmid:43241687": {
+  "relevance": "medium",
+  "reason": "US real-world cohort (n=135) of second-line or later sotorasib in KRAS G12C NSCLC with brain metastases: median OS 9.4 months (95% CI 7.0-11.2), rwPFS 4.5, intracranial PFS 7.0; retrospective, no comparator."
+ },
+ "pmid:43241706": {
+  "relevance": "low",
+  "reason": "Small retrospective surgical series (n=73, aged 15-39); no HPV activity found in the tested subsets (16 by RT-qPCR, 19 by in situ hybridisation)."
+ },
+ "pmid:43241654": {
+  "relevance": "medium",
+  "reason": "Three-hospital retrospective study (n=346) of a CT-plus-clinical model predicting checkpoint inhibitor pneumonitis at 4-6 weeks: external-test AUC 0.876; no prospective validation."
+ }
+}
