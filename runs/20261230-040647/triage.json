@@ -1,0 +1,122 @@
+{
+  "pmid:43252157": {
+    "relevance": "low",
+    "reason": "Case report."
+  },
+  "pmid:43251544": {
+    "relevance": "medium",
+    "reason": "Phosphoproteomic map of 74 NSCLC tumours (1,048 tyrosine phosphosites); combined EGFR and MEK inhibition was synergistic in engineered cell models only, and no patients were treated on the basis of the profiles."
+  },
+  "pmid:43251405": {
+    "relevance": "low",
+    "reason": "Narrative review (in French) of immunotherapy sequencing in locally advanced NSCLC; no new data."
+  },
+  "pmid:43251272": {
+    "relevance": "low",
+    "reason": "Small single-centre retrospective cohort (n=66) with 9 EGFR-altered and 7 KRAS-altered tumours; descriptive only."
+  },
+  "nct-results:NCT04965090": {
+    "relevance": "high",
+    "reason": "Phase 2 results just posted for amivantamab plus lazertinib in EGFR-mutant NSCLC with progressive or new CNS metastases (n=42): CNS response 50% in brain metastases and 33% in leptomeningeal disease; CNS efficacy is a HIGH criterion."
+  },
+  "pmid:43250642": {
+    "relevance": "low",
+    "reason": "Review of TDP2 inhibitors; none has reached clinical evaluation."
+  },
+  "pmid:43251574": {
+    "relevance": "medium",
+    "reason": "Cross-study analysis of tumour mutational burden cutoffs for immunotherapy: a replicable cutoff was found for response rate in lung cancer, but the FDA-recommended 10 mut/Mb was supported only in melanoma."
+  },
+  "pmid:43251276": {
+    "relevance": "low",
+    "reason": "Review of bendopnea and echocardiography; its relevance before lung cancer resection is untested."
+  },
+  "pmid:43250767": {
+    "relevance": "high",
+    "reason": "Final OS of the phase 3 eXalt3 trial of first-line ensartinib vs crizotinib in ALK-positive NSCLC: OS not significantly different (HR 0.89, 95% CI 0.63-1.26), PFS benefit maintained; not practice-changing because OS is not improved and crizotinib is no longer the preferred comparator."
+  },
+  "pmid:43250583": {
+    "relevance": "medium",
+    "reason": "US National Cancer Database cohort (20,536 resected stage IB-IIIB NSCLC): neoadjuvant immunotherapy was associated with better OS (adjusted HR 0.74, 95% CI 0.60-0.92); observational, resected patients only, short follow-up."
+  },
+  "pmid:43252747": {
+    "relevance": "low",
+    "reason": "Retrospective single-centre comparison of nursing models (n=104); not randomised."
+  },
+  "pmid:43252360": {
+    "relevance": "low",
+    "reason": "Single-centre retrospective prognostic score (n=156) without external validation."
+  },
+  "pmid:43250582": {
+    "relevance": "medium",
+    "reason": "Cohort of 76 patients with stage III-IV NSCLC starting immunotherapy: poorer nutritional status and higher inflammation were associated with no 12-month benefit; small, and no nutritional intervention was tested."
+  },
+  "pmid:43253498": {
+    "relevance": "medium",
+    "reason": "Preclinical: CD276 (B7-H3)-targeted CAR macrophages slowed tumour growth and prolonged survival in mouse models, more so with an antigen-matched vaccine; no patient data."
+  },
+  "pmid:43252078": {
+    "relevance": "low",
+    "reason": "Tissue-microarray study of NY-ESO-1 and MAGE-A4 expression in 64 sarcomas; no treatment data."
+  },
+  "pmid:43251991": {
+    "relevance": "low",
+    "reason": "Narrative review of CAR-T design; no new data."
+  },
+  "doi:10.64898/2026.12.18.775209": {
+    "relevance": "low",
+    "reason": "Computational preprint on predicting future genomic events across five cancer types; no lung-specific treatment finding."
+  },
+  "pmid:43253210": {
+    "relevance": "low",
+    "reason": "Case report."
+  },
+  "pmid:43253269": {
+    "relevance": "low",
+    "reason": "Small retrospective PET/CT study (n=50) of response prediction in resectable SCLC, without external validation."
+  },
+  "pmid:43253011": {
+    "relevance": "medium",
+    "reason": "Turkish multicentre retrospective cohort (n=197) of second-line treatment after atezolizumab-chemotherapy in extensive-stage SCLC: a platinum-free interval of 180 days or more was associated with longer OS (adjusted HR 0.42, 95% CI 0.24-0.73 vs under 90 days)."
+  },
+  "pmid:43252719": {
+    "relevance": "low",
+    "reason": "Not about cancer: SCLC here means space-charge-limited current."
+  },
+  "pmid:43253496": {
+    "relevance": "low",
+    "reason": "In silico and in vitro work only."
+  },
+  "pmid:43250416": {
+    "relevance": "low",
+    "reason": "Phantom study of bone density measurement; no lung cancer data."
+  },
+  "pmid:43251888": {
+    "relevance": "low",
+    "reason": "Technical image-registration study for SBRT; no clinical outcomes."
+  },
+  "pmid:43251252": {
+    "relevance": "low",
+    "reason": "Small single-centre retrospective SBRT series (n=49)."
+  },
+  "pmid:43251249": {
+    "relevance": "low",
+    "reason": "Retrospective dosimetry study (n=86) without cardiac outcomes."
+  },
+  "pmid:43252556": {
+    "relevance": "low",
+    "reason": "Review of viral infection of the thymus; not about thymic tumours."
+  },
+  "pmid:43251292": {
+    "relevance": "low",
+    "reason": "Small retrospective biomarker study (n=53) without external validation."
+  },
+  "nct:NCT08018062": {
+    "relevance": "low",
+    "reason": "Single-centre observational surgical registry in Slovenia (estimated n=210) without a comparator; no treatment is assigned."
+  },
+  "url:https://www.ema.europa.eu/mt/medicines/human/EPAR/aumseqa": {
+    "relevance": "low",
+    "reason": "Maltese-language copy of the Aumseqa (aumolertinib) EMA page already recorded in English on 2026-11-23; no new decision."
+  }
+}
