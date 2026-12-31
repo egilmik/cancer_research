@@ -1,0 +1,170 @@
+{
+ "pmid:43256444": {
+  "relevance": "low",
+  "reason": "Software pipeline tested on one synthetic patient."
+ },
+ "pmid:43255986": {
+  "relevance": "low",
+  "reason": "In vitro and network-pharmacology study of a plant extract."
+ },
+ "pmid:43255918": {
+  "relevance": "low",
+  "reason": "Case report."
+ },
+ "pmid:43253701": {
+  "relevance": "medium",
+  "reason": "Japanese nationwide database, 477 patients profiled after osimertinib: 15.3% had a potentially targetable non-EGFR alteration, but only 3.1% received genotype-matched therapy; retrospective."
+ },
+ "pmid:43258102": {
+  "relevance": "high",
+  "reason": "Registrational single-arm phase 1-2 trial (ARROS-1) in ROS1-positive NSCLC: 47% response in 118 TKI-pretreated patients, with intracranial and G2032R activity; not practice-changing because it is single-arm and the FDA approval is already recorded."
+ },
+ "pmid:43257417": {
+  "relevance": "medium",
+  "reason": "Randomised trial (n=80) of 8-week horticultural therapy: small gains in resilience and quality of life (+6.1 points) at week 8; retrospectively registered, per-protocol primary analysis, no later follow-up."
+ },
+ "pmid:43257213": {
+  "relevance": "low",
+  "reason": "Bioinformatic prognostic signature without prospective validation."
+ },
+ "pmid:43257192": {
+  "relevance": "low",
+  "reason": "Small single-centre retrospective comparison (n=60)."
+ },
+ "pmid:43256313": {
+  "relevance": "high",
+  "reason": "Prospective study (n=127) with ctDNA and outcome data: undetectable ctDNA before surgical consolidation marked patients with longer PFS, but treatment allocation was not randomised."
+ },
+ "pmid:43256280": {
+  "relevance": "medium",
+  "reason": "Network meta-analysis of 25 phase 3 trials (15,026 patients) of first-line PD-(L)1 combinations: penpulimab plus chemotherapy ranked highest for OS (HR 0.55, 95% CI 0.40-0.75 vs chemotherapy); indirect comparisons, search ended February 2024."
+ },
+ "pmid:43256151": {
+  "relevance": "low",
+  "reason": "Phase 2 study stopped after five patients for slow accrual; no objective responses."
+ },
+ "pmid:43255758": {
+  "relevance": "medium",
+  "reason": "Post-hoc analysis of the German LUSI screening trial (4,052 randomised): participation varied by age, sex, education and area; lung cancer mortality HR 0.74 (95% CI 0.51-1.06), not statistically significant."
+ },
+ "pmid:43253789": {
+  "relevance": "low",
+  "reason": "Systematic review of case reports on metastasis to renal tumours; not lung-focused."
+ },
+ "pmid:43257540": {
+  "relevance": "medium",
+  "reason": "Two-patient report: Hi-C sequencing found NRG1 rearrangements missed by standard DNA/RNA sequencing, and both patients responded clinically to zenocutuzumab; far too small to estimate yield."
+ },
+ "pmid:43254022": {
+  "relevance": "medium",
+  "reason": "Single-cell and T cell receptor profiling of 100 lung samples plus blood: expansion of progenitor-exhausted T cell clonotypes was associated with benefit from checkpoint blockade; a biomarker hypothesis, not a validated test."
+ },
+ "pmid:43257393": {
+  "relevance": "low",
+  "reason": "Narrative review of the microbiome and immunotherapy."
+ },
+ "pmid:43257203": {
+  "relevance": "low",
+  "reason": "Guinea pig study of electroacupuncture for cough; no patient data."
+ },
+ "pmid:43257141": {
+  "relevance": "low",
+  "reason": "Retrospective single-centre study of a nutrition workflow; no short-term clinical benefit shown."
+ },
+ "pmid:43255517": {
+  "relevance": "low",
+  "reason": "Cross-sectional biomarker profiles; no treatment outcomes."
+ },
+ "pmid:43254758": {
+  "relevance": "low",
+  "reason": "Scoping review of implementation barriers; no outcome data."
+ },
+ "pmid:43253874": {
+  "relevance": "low",
+  "reason": "Genetic association and cell-line study."
+ },
+ "pmid:43256004": {
+  "relevance": "low",
+  "reason": "Narrative review of tumour-nerve interaction."
+ },
+ "pmid:43256205": {
+  "relevance": "low",
+  "reason": "In vitro-only CAR construct study."
+ },
+ "pmid:43255377": {
+  "relevance": "medium",
+  "reason": "Preprint, not peer reviewed. IL-15-enhanced CAR-MAIT cells localised to tumour tissue and gave durable control in lung and ovarian cancer mouse models; no patient data."
+ },
+ "pmid:43253902": {
+  "relevance": "low",
+  "reason": "Narrative review of extracellular vesicles and CAR-T resistance."
+ },
+ "doi:10.64898/2026.12.26.776842": {
+  "relevance": "low",
+  "reason": "Preprint, not peer reviewed; mouse study of intratumoral immune agonists and cachexia, no patient data."
+ },
+ "pmid:43255301": {
+  "relevance": "medium",
+  "reason": "US decision-analytic model: an estimated 151 patients with NTRK fusion-positive advanced NSCLC are undertreated under current testing practice; modelled, not observed, outcomes."
+ },
+ "pmid:43254514": {
+  "relevance": "low",
+  "reason": "Two-hospital retrospective series; the link between toxicity and survival is prone to immortal-time bias."
+ },
+ "pmid:43254501": {
+  "relevance": "low",
+  "reason": "Two-institution retrospective cohort (n=301) of older patients on immunotherapy."
+ },
+ "pmid:43257730": {
+  "relevance": "low",
+  "reason": "Chart review of 45 patients."
+ },
+ "pmid:43256228": {
+  "relevance": "low",
+  "reason": "Air-pollution exposure model; no cancer outcomes."
+ },
+ "pmid:43254898": {
+  "relevance": "low",
+  "reason": "Ecological forecast of lung cancer incidence in India."
+ },
+ "pmid:43254248": {
+  "relevance": "low",
+  "reason": "Survey and interviews with 17 patients."
+ },
+ "pmid:43253721": {
+  "relevance": "low",
+  "reason": "Ecological spatial analysis of incidence in one city."
+ },
+ "pmid:43257740": {
+  "relevance": "low",
+  "reason": "Case report."
+ },
+ "pmid:43253913": {
+  "relevance": "low",
+  "reason": "Mechanistic study of microwave ablation and CD8+ T cells, with plasma from lung cancer patients but no clinical outcomes."
+ },
+ "pmid:43254503": {
+  "relevance": "low",
+  "reason": "Usability test of an app in 30 healthy volunteers."
+ },
+ "pmid:43257898": {
+  "relevance": "low",
+  "reason": "Systematic review of occupational health in shipbreaking; asbestos exposure, no treatment angle."
+ },
+ "pmid:43254326": {
+  "relevance": "medium",
+  "reason": "Retrospective surgical cohort (n=234) of pleural mesothelioma: the ninth TNM edition separated stage I better than the eighth, but did not distinguish stage II from IIIA (HR 1.00)."
+ },
+ "pmid:43253824": {
+  "relevance": "low",
+  "reason": "Single-centre retrospective prognostic study (n=60)."
+ },
+ "url:https://www.ema.europa.eu/el/medicines/human/EPAR/aumseqa": {
+  "relevance": "low",
+  "reason": "Greek version of an EMA page already recorded; no new decision."
+ },
+ "url:https://www.aacr.org/?p=974211": {
+  "relevance": "low",
+  "reason": "News page on engineered TCR therapy approvals in sarcoma; the page could not be opened, and the Tecelra approval is already recorded."
+ }
+}
