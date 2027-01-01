@@ -1,0 +1,250 @@
+{
+ "pmid:43262573": {
+  "relevance": "low",
+  "reason": "Computational docking only, no experimental validation."
+ },
+ "pmid:43262027": {
+  "relevance": "low",
+  "reason": "Mouse study of an essential oil, no clinical path."
+ },
+ "pmid:43261898": {
+  "relevance": "low",
+  "reason": "Herbal formula study with network pharmacology and xenografts."
+ },
+ "pmid:43261619": {
+  "relevance": "low",
+  "reason": "Heterogeneous systematic review across two unrelated diseases, no demonstrated clinical utility."
+ },
+ "pmid:43261592": {
+  "relevance": "low",
+  "reason": "Single case report of kidney injury during osimertinib plus chemotherapy."
+ },
+ "pmid:43261583": {
+  "relevance": "medium",
+  "reason": "Retrospective cohort of EGFR exon 20 insertion NSCLC (n=142, 67 with brain metastases): median OS 20.8 months from brain metastasis diagnosis; chemotherapy plus anti-angiogenic therapy was associated with longer OS, in small non-randomised groups."
+ },
+ "pmid:43261563": {
+  "relevance": "low",
+  "reason": "Narrative review of preclinical mechanisms."
+ },
+ "pmid:43261518": {
+  "relevance": "low",
+  "reason": "Small single-centre retrospective cohort (n=99)."
+ },
+ "pmid:43261202": {
+  "relevance": "low",
+  "reason": "Single case report."
+ },
+ "pmid:43261148": {
+  "relevance": "low",
+  "reason": "Narrative review without new data."
+ },
+ "pmid:43260733": {
+  "relevance": "medium",
+  "reason": "Retrospective cohort (n=244) of EGFR-mutant NSCLC with brain metastases at diagnosis: upfront radiosurgery before osimertinib was not associated with better OS or CNS control; whole-brain radiotherapy was associated with less CNS progression (HR 0.29, 95% CI 0.14-0.62)."
+ },
+ "pmid:43258780": {
+  "relevance": "medium",
+  "reason": "Preclinical: lipid nanoparticle CRISPR therapy directed at EGFR L858R (EDB-102) cut mean tumour weight by 78% in a T790M/C797S mouse model; informed the design of a phase 1 trial (NCT07461727), no patient data yet."
+ },
+ "pmid:43258438": {
+  "relevance": "low",
+  "reason": "No abstract available, so the content could not be judged."
+ },
+ "pmid:43261602": {
+  "relevance": "low",
+  "reason": "Commentary, no abstract."
+ },
+ "pmid:43261555": {
+  "relevance": "medium",
+  "reason": "Preclinical: HER3 overexpression caused resistance to ALK inhibitors in long-term assays, and a HER3 antibody-drug conjugate was active in some ALK-positive models."
+ },
+ "pmid:43258297": {
+  "relevance": "high",
+  "reason": "First clinical data on a new TROP2 antibody-drug conjugate in 22 patients with pretreated advanced lung cancer: 50% response among 12 evaluable patients at 8 mg/kg or higher; phase 1, single-arm."
+ },
+ "pmid:43261593": {
+  "relevance": "low",
+  "reason": "Narrative review."
+ },
+ "pmid:43261557": {
+  "relevance": "medium",
+  "reason": "Single-centre US cohort (n=34) of tarlatamab in extensive-stage SCLC, 62% with brain metastases: response 38%, median PFS 2.1 months, median OS 9.0 months, cytokine release syndrome 59% and ICANS 26%; small and retrospective."
+ },
+ "pmid:43261554": {
+  "relevance": "low",
+  "reason": "Narrative review."
+ },
+ "pmid:43261326": {
+  "relevance": "low",
+  "reason": "Methods study of a real-world endpoint; no treatment comparison."
+ },
+ "pmid:43261092": {
+  "relevance": "medium",
+  "reason": "Prospective Japanese pilot (n=24, closed early for slow accrual) of limb cryocompression during carboplatin-taxane immunochemotherapy: grade 2 or higher neuropathy in 8.3%; no control group, one grade 3 compression-related nerve palsy."
+ },
+ "pmid:43260379": {
+  "relevance": "medium",
+  "reason": "Systematic review of day surgery and day-1 discharge after lung cancer resection: adjusted readmission odds ratios 0.94 and 1.10, neither significant; observational, very low certainty."
+ },
+ "pmid:43260352": {
+  "relevance": "low",
+  "reason": "China-specific cost-effectiveness model."
+ },
+ "pmid:43260343": {
+  "relevance": "low",
+  "reason": "Broad review of AI diagnosis in respiratory disease, lung cancer a minority."
+ },
+ "pmid:43260330": {
+  "relevance": "low",
+  "reason": "Meta-analysis of retrospective prognostic studies."
+ },
+ "pmid:43260003": {
+  "relevance": "low",
+  "reason": "Meta-analysis of small observational studies, pooled estimate not significant with the adjusted interval."
+ },
+ "pmid:43258893": {
+  "relevance": "medium",
+  "reason": "Norwegian cost-effectiveness analysis of the BAReNikotin randomised trial: nicotine replacement within opioid agonist therapy cost about $1,715 per QALY gained over a lifetime; the lung cancer cases prevented are modelled, not observed."
+ },
+ "pmid:43258492": {
+  "relevance": "low",
+  "reason": "Narrative review of bone tumour pathology."
+ },
+ "pmid:43258439": {
+  "relevance": "high",
+  "reason": "Final analysis of a randomised phase 3 in ALK-positive NSCLC (n=376, follow-up >9 years): OS HR 0.76 (95% CI 0.59-0.99) for ceritinib vs chemotherapy; not practice-changing because chemotherapy is no longer a standard first-line comparator and it confirms an established benefit of ALK inhibition."
+ },
+ "pmid:43258688": {
+  "relevance": "medium",
+  "reason": "117 resected SCLC tumours: an immune-rich subgroup had better survival (HR 4.9, 95% CI 1.9-13, for the immune-poor group), and an RNA score for tertiary lymphoid structures suggested more atezolizumab benefit in IMpower133; retrospective, needs validation."
+ },
+ "pmid:43262065": {
+  "relevance": "medium",
+  "reason": "DNA methylation signatures of smoking and cessation in 10,571 US male physicians (median follow-up 16.5 years) were associated with mortality, including lung cancer mortality, beyond self-reported smoking; not tested for selecting people for screening."
+ },
+ "pmid:43260872": {
+  "relevance": "low",
+  "reason": "Review of heterogeneous studies across cancers; only four lung studies."
+ },
+ "pmid:43260168": {
+  "relevance": "low",
+  "reason": "Two case reports."
+ },
+ "pmid:43258981": {
+  "relevance": "low",
+  "reason": "Nasopharyngeal cancer, not lung cancer."
+ },
+ "pmid:43261584": {
+  "relevance": "low",
+  "reason": "Single case report."
+ },
+ "pmid:43259480": {
+  "relevance": "low",
+  "reason": "Small retrospective mixed-tumour comparison (n=94)."
+ },
+ "pmid:43258325": {
+  "relevance": "low",
+  "reason": "Cell-line mechanism study; matched only through the word doxycycline."
+ },
+ "pmid:43261842": {
+  "relevance": "low",
+  "reason": "Early preclinical nanomaterial study in mice."
+ },
+ "pmid:43260049": {
+  "relevance": "low",
+  "reason": "Early preclinical study of an add-on to CAR-T cells."
+ },
+ "pmid:43258838": {
+  "relevance": "low",
+  "reason": "Review without new data."
+ },
+ "doi:10.64898/2026.12.30.777616": {
+  "relevance": "low",
+  "reason": "Preprint; fibroblast mechanism study, mainly colorectal."
+ },
+ "doi:10.64898/2026.12.30.777496": {
+  "relevance": "low",
+  "reason": "Preprint; melanoma metastasis, not lung cancer."
+ },
+ "doi:10.64898/2026.12.19.774894": {
+  "relevance": "low",
+  "reason": "Preprint; tuberculosis mouse model, only indirectly related to lung cancer."
+ },
+ "pmid:43260328": {
+  "relevance": "low",
+  "reason": "Pharmacokinetic model, no clinical outcome."
+ },
+ "pmid:43260130": {
+  "relevance": "low",
+  "reason": "Bioinformatic marker study, no clinical utility shown."
+ },
+ "pmid:43261770": {
+  "relevance": "low",
+  "reason": "Plant fungus study, unrelated (false match)."
+ },
+ "pmid:43261560": {
+  "relevance": "low",
+  "reason": "Single case report."
+ },
+ "pmid:43262204": {
+  "relevance": "low",
+  "reason": "Narrative review without new data."
+ },
+ "pmid:43261571": {
+  "relevance": "low",
+  "reason": "Retrospective radiomics model without prospective validation."
+ },
+ "pmid:43261558": {
+  "relevance": "low",
+  "reason": "Commentary, no abstract."
+ },
+ "pmid:43260266": {
+  "relevance": "medium",
+  "reason": "Single-centre retrospective study: antiplatelet use at start of immunotherapy was associated with longer OS (HR 0.33, 95% CI 0.19-0.58), but only 30 of 258 patients were users, and interstitial lung disease was more frequent (36.7% vs 18.0%)."
+ },
+ "pmid:43260831": {
+  "relevance": "low",
+  "reason": "Service-efficiency study of subcutaneous atezolizumab; no clinical outcomes."
+ },
+ "pmid:43261582": {
+  "relevance": "low",
+  "reason": "Small radiomics model (n=119); no clear gain over the clinical and ctDNA model."
+ },
+ "pmid:43261140": {
+  "relevance": "medium",
+  "reason": "Prospective Welsh pilot (n=117) of ctDNA testing at first radiological suspicion: genomic report in a median of 25 vs 49 days for tissue; treatment started in 45 vs 98 days, but that comparison rests on only 11 vs 4 patients and there are no survival data."
+ },
+ "pmid:43260973": {
+  "relevance": "low",
+  "reason": "Narrative review."
+ },
+ "pmid:43261596": {
+  "relevance": "medium",
+  "reason": "Retrospective cohort (n=2,117) of small lung adenocarcinomas: with spread through air spaces, wedge resection was associated with more recurrence than lobectomy or segmentectomy (adjusted HR 3.21); the CT prediction model (AUC 0.77) had internal testing only."
+ },
+ "pmid:43261589": {
+  "relevance": "low",
+  "reason": "Erratum."
+ },
+ "pmid:43261549": {
+  "relevance": "low",
+  "reason": "Exploratory planning study without patient outcomes."
+ },
+ "pmid:43261540": {
+  "relevance": "low",
+  "reason": "Imaging study in six patients."
+ },
+ "pmid:43261633": {
+  "relevance": "low",
+  "reason": "Single case, letter."
+ },
+ "pmid:43260632": {
+  "relevance": "low",
+  "reason": "Review of thymic organoids, not thymic tumours."
+ },
+ "url:https://www.helsedirektoratet.no/retningslinjer/lungekreft-mesoteliom-og-thymom-handlingsprogram/ikke-kurativ-behandling-av-ikke-smacellet-lungekreft/malrettet-behandling": {
+  "relevance": "medium",
+  "reason": "Norwegian national guideline chapter on targeted therapy for NSCLC, recorded for the first time; seen only as a search result, which mentions no new decision."
+ }
+}
