@@ -1,0 +1,122 @@
+{
+ "pmid:43264870": {
+  "relevance": "low",
+  "reason": "Narrative review of CD73 in radiotherapy; restates known COAST and Neo-CheckRay results."
+ },
+ "pmid:43264368": {
+  "relevance": "low",
+  "reason": "Single case report (rare ERBB2 mutation, response to a second HER2 ADC after trastuzumab deruxtecan)."
+ },
+ "pmid:43264013": {
+  "relevance": "low",
+  "reason": "Single case report (EGFR L833V/H835L treated with afatinib)."
+ },
+ "pmid:43263794": {
+  "relevance": "low",
+  "reason": "Modelled cost-effectiveness analysis for China in a TP53 co-mutated subgroup; no new clinical data."
+ },
+ "pmid:43263777": {
+  "relevance": "low",
+  "reason": "Narrative review without new data."
+ },
+ "pmid:43263309": {
+  "relevance": "medium",
+  "reason": "Biomarker study of 547 NSCLC tumours: among 104 patients on immunotherapy alone, high CD8+ plus PD-1+ cell density was associated with longer PFS (adjusted HR 0.23) and OS (adjusted HR 0.20); retrospective, and the abstract reports no external validation."
+ },
+ "pmid:43263012": {
+  "relevance": "medium",
+  "reason": "Retrospective multicentre cohort of resected stage I EGFR-mutant NSCLC (91 matched pairs): 36-month relapse-free survival 96.4% with an adjuvant third-generation TKI vs 55.2% with surveillance; OS immature, treatment not randomised, so confounding is possible."
+ },
+ "pmid:43262861": {
+  "relevance": "low",
+  "reason": "Focused review of one group's own research; mentions the REGAIN phase 2 trial (osimertinib plus infliximab) without results."
+ },
+ "pmid:43264521": {
+  "relevance": "low",
+  "reason": "Evaluation of a language-model tool for chart review; no clinical outcomes."
+ },
+ "pmid:43263622": {
+  "relevance": "low",
+  "reason": "Asbestos exposure-response analysis for compensation thresholds; no treatment or screening angle."
+ },
+ "pmid:43263593": {
+  "relevance": "low",
+  "reason": "Narrative review without new data."
+ },
+ "pmid:43263306": {
+  "relevance": "low",
+  "reason": "Post hoc analysis of 30 older patients; descriptive nutrition and body composition data, no intervention."
+ },
+ "pmid:43263009": {
+  "relevance": "high",
+  "reason": "Norwegian-led secondary analysis of a randomised phase 2 trial in limited-stage SCLC (166 patients analysed): severe acute esophagitis after twice-daily chemoradiotherapy meant more patient-reported dysphagia but not shorter OS or PFS, which bears on a main barrier to twice-daily treatment."
+ },
+ "pmid:43262961": {
+  "relevance": "medium",
+  "reason": "Randomised trial (80 randomised, 65 analysed; lung and gastrointestinal cancer) of one radiation therapist-led education session: no difference in anxiety, but fewer procedural concerns and better treatment knowledge within the intervention group."
+ },
+ "pmid:43262908": {
+  "relevance": "low",
+  "reason": "Narrative review of plant nutraceuticals that mentions lung cancer only in passing."
+ },
+ "pmid:43262889": {
+  "relevance": "low",
+  "reason": "Small retrospective radiomics study (n=78) without external validation; added value over stage not shown."
+ },
+ "pmid:43264930": {
+  "relevance": "low",
+  "reason": "Review of a metabolic index across respiratory disease; lung cancer is a minor part."
+ },
+ "pmid:43264703": {
+  "relevance": "low",
+  "reason": "Correction notice."
+ },
+ "pmid:43265012": {
+  "relevance": "low",
+  "reason": "Narrative review without new data."
+ },
+ "pmid:43264784": {
+  "relevance": "low",
+  "reason": "Narrative review without new data."
+ },
+ "pmid:43264337": {
+  "relevance": "medium",
+  "reason": "Meta-analysis of 36 CAR-T studies in advanced solid tumours (690 patients): pooled response rate 13.4% (95% CI 8.4-19.2%), with substantial heterogeneity (I2 65.5%); the apparent advantage in neuroblastoma and with GD2 or CLDN18.2 targets comes from subgroup comparisons."
+ },
+ "pmid:43263291": {
+  "relevance": "low",
+  "reason": "Narrative review of TIL, TCR-T and CAR-T therapy in lung cancer, no new data."
+ },
+ "doi:10.64898/2026.12.21.775120": {
+  "relevance": "low",
+  "reason": "Preprint: mouse study of engineered vesicles in syngeneic tumour models; not lung cancer specific."
+ },
+ "pmid:43263323": {
+  "relevance": "low",
+  "reason": "Laboratory validation of a smoking-related methylation test in 7 people; no screening outcome data."
+ },
+ "pmid:43265115": {
+  "relevance": "low",
+  "reason": "Single case report."
+ },
+ "pmid:43264241": {
+  "relevance": "low",
+  "reason": "Single case report."
+ },
+ "pmid:43263011": {
+  "relevance": "medium",
+  "reason": "Canadian provincial cohort of thymoma (238 cases, median follow-up 8.7 years): 10-year OS 72.2%, 10-year recurrence 11.9% after complete resection, and 11 of 31 recurrences came after 5 years; cause of death was missing for 37% of deaths."
+ },
+ "pmid:43262772": {
+  "relevance": "medium",
+  "reason": "Serum autoantibodies in 145 resected patients with thymic lesions: found in 64.1% of those without overt autoimmune disease vs 26.7% of healthy donors; whether this predicts immunotherapy toxicity was not tested."
+ },
+ "doi:10.64898/2026.12.21.775774": {
+  "relevance": "low",
+  "reason": "Preprint: laboratory characterisation of a T-cell subset in healthy donors; no engineered cells or tumour data."
+ },
+ "url:https://www.helsedirektoratet.no/retningslinjer/lungekreft-mesoteliom-og-thymom-handlingsprogram/diagnostikk-og-utredning/screening-for-lungekreft": {
+  "relevance": "low",
+  "reason": "Chapter page of the Norwegian guideline saying screening is under assessment; no decision, and the 2025 screening report is already recorded."
+ }
+}
